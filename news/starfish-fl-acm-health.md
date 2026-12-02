@@ -6,7 +6,7 @@ permalink: /news/starfish-fl-acm-health/
 date: 2026-08-25
 display_date: Aug 25, 2026
 description: DENOS Lab's paper Starfish-FL, Harnessing Agentic Federated Analytics, is published in ACM Transactions on Computing for Healthcare, with the open source framework available on GitHub.
-hero: /images/news/starfish-fl-acm-health/starfish-fl-logo.png
+hero: /images/news/20260825-starfish-fl-acm-health/starfish-fl-logo.png
 hero_alt: The Starfish-FL logo, agentic federated learning in Python and R
 hero_link: none
 ---

@@ -5,7 +5,7 @@ permalink: /news/2026-raj-visit/
 date: 2026-08-31
 display_date: Aug 31, 2026
 description: Raj Rajarajan of City St George's, University of London visited the University of Calgary and DENOS Lab, meeting Dr. Steve Drew to talk through research interests on both sides and future collaborations.
-hero: /images/news/2026-raj-visit/raj-visit-20260831.jpg
+hero: /images/news/20260831-raj-visit/raj-visit-20260831.jpg
 hero_alt: Raj Rajarajan and Dr. Steve Drew outside the Schulich School of Engineering at the University of Calgary
 hero_caption: Raj Rajarajan and Dr. Steve Drew at the Schulich School of Engineering, University of Calgary.
 hero_class: event-figure--portrait
