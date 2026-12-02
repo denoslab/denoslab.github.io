@@ -1,4 +1,4 @@
-{%- assign src_url = page.url | remove_first: '/zh' -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign src_prefix = '/' | append: page.lang -%}{%- assign src_url = page.url | remove_first: src_prefix -%}{%- else -%}{%- assign src_url = page.url -%}{%- endif -%}
 {%- assign src = site.projects | where: "url", src_url | first -%}
 {%- assign links = page.links | default: src.links -%}
 <script type="application/ld+json">

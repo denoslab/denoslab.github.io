@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   联邦学习
   <br/>
+summary_fr: "<br/>\nApprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAprendizaje federado\n<br/>"
+summary_ko: "<br/>\n연합 학습\n<br/>"
+summary_ar: "<br/>\nالتعلّم الاتحادي\n<br/>"
+summary_hi: "<br/>\nफ़ेडरेटेड लर्निंग\n<br/>"
+summary_ja: "<br/>\n連合学習\n<br/>"
 links:
   linkedin: https://ca.linkedin.com/in/guojuntang
 projects:
@@ -37,6 +43,12 @@ publications:
     authors: "Guojun Tang, et al."
     venue: "AMIA"
     url: "https://amia.secure-platform.com/symposium/gallery/rounds/82001/details/10668"
+title_fr: "Doctorant en génie électrique et logiciel, Université de Calgary"
+title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 박사과정"
+title_ar: "طالب دكتوراه في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD छात्र, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課程学生"
 ---
 
 Guojun Tang is a PhD student at DENOS Lab working on federated learning for health data. He is a co-author of COLA-GLM, the lab's collaborative one-shot and lossless algorithm for generalized linear models on decentralized healthcare data, and his research addresses robustness under non-IID data and adversarial clients through adaptive aggregation and efficient client contribution computation. His work also spans blockchain-based federated learning.

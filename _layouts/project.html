@@ -2,14 +2,14 @@
 layout: page
 ---
 {%- comment -%}
-  A Chinese project page (_projects_zh, lang: zh) carries only translated text:
+  A translated project page (_projects_<lang>, lang: <lang>) carries only translated text:
   title, card_description, description, lead, links, collaborators, and the body.
   Everything shared with the English original, the logo, people, capstone teams,
   publications, and news, is read from that original, `src`, so it is never
   copied twice.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- assign src_url = page.url | remove_first: '/zh' -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign src_prefix = '/' | append: page.lang -%}{%- assign src_url = page.url | remove_first: src_prefix -%}{%- else -%}{%- assign src_url = page.url -%}{%- endif -%}
 {%- assign src = site.projects | where: "url", src_url | first -%}
 {%- assign links = page.links | default: src.links -%}
 {%- assign collaborators = page.collaborators | default: src.collaborators -%}
@@ -48,12 +48,7 @@ layout: page
   <h2 class="profile-heading">{{ t.project_researchers }}</h2>
   <ul class="project-people">
     {%- for m in roster %}
-    {%- assign member_url = m.url -%}
-    {%- if page.lang == 'zh' -%}
-      {%- assign zh_member = '/zh' | append: m.url -%}
-      {%- assign zh_hits = site.team_zh | where: "url", zh_member -%}
-      {%- if zh_hits.size > 0 -%}{%- assign member_url = zh_member -%}{%- endif -%}
-    {%- endif -%}
+    {%- include local-url.html url=m.url -%}{%- assign member_url = local_url -%}
     <li class="project-person">
       <a class="project-person-link" href="{{ member_url | relative_url }}">
         <img class="project-person-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name | escape }}, DENOS Lab">
@@ -114,7 +109,7 @@ layout: page
       <p class="pub-title">{{ pub.title }}</p>
       {%- if pub.authors %}<p class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
       {%- if pub.url %}
-      <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if page.lang == 'zh' and pub_first == '/' -%}{%- assign pub_url = '/zh' | append: pub.url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
+      <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if pub_first == '/' -%}{%- include local-url.html url=pub.url -%}{%- assign pub_url = local_url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
       {%- endif %}
     </li>
     {%- endfor %}
@@ -125,12 +120,8 @@ layout: page
 {%- if src.news %}
 {%- assign stories = '' | split: '' -%}
 {%- for story in src.news -%}
-  {%- assign found = site.pages | where: "url", story -%}
-  {%- if page.lang == 'zh' -%}
-    {%- assign zh_story = '/zh' | append: story -%}
-    {%- assign zh_found = site.pages | where: "url", zh_story -%}
-    {%- if zh_found.size > 0 -%}{%- assign found = zh_found -%}{%- endif -%}
-  {%- endif -%}
+  {%- include local-url.html url=story -%}
+  {%- assign found = site.pages | where: "url", local_url -%}
   {%- assign stories = stories | concat: found -%}
 {%- endfor %}
 {%- if stories.size > 0 %}

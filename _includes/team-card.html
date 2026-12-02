@@ -1,10 +1,5 @@
 {%- assign m = include.member -%}
-{%- assign member_url = m.url -%}
-{%- if page.lang == 'zh' -%}
-  {%- assign zh_member = '/zh' | append: m.url -%}
-  {%- assign zh_hits = site.team_zh | where: "url", zh_member -%}
-  {%- if zh_hits.size > 0 -%}{%- assign member_url = zh_member -%}{%- endif -%}
-{%- endif -%}
+{%- include local-url.html url=m.url -%}{%- assign member_url = local_url -%}
 {%- assign role_key = 'title_' | append: page.lang -%}{%- assign summary_key = 'summary_' | append: page.lang -%}
 {%- assign role = m[role_key] | default: m.title -%}{%- assign summary = m[summary_key] | default: m.summary -%}
 {%- if m.category == 0 or m.category == 5 -%}

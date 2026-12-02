@@ -1,0 +1,19 @@
+---
+layout: page
+lang: fr
+title: Anciens membres
+seo_title: Anciens membres | DENOS Lab, Université de Calgary
+permalink: /fr/alumni/
+description: Anciens étudiants, stagiaires et chercheurs du DENOS Lab de l’Université de Calgary, qui ont travaillé avec le Dr Steve Drew sur l’apprentissage distribué, la simulation agentique et le raisonnement.
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  Anciens étudiants, stagiaires et chercheurs du DENOS Lab à l’Université de Calgary. Sélectionnez un nom pour en savoir plus sur leur parcours au laboratoire, leurs projets et leurs publications. Certains anciens membres ne figurent qu’avec leur nom et leur photo.
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

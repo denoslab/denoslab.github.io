@@ -39,37 +39,20 @@ sitemap: false
     <priority>0.8</priority>
   </url>
 {%- endfor %}
-{%- for pr in site.projects_zh %}
+{%- for l in site.data.languages %}{%- if l.code != 'en' %}
+{%- assign c1 = 'projects_' | append: l.code -%}{%- assign c2 = 'team_' | append: l.code -%}{%- assign c3 = 'blog_' | append: l.code -%}{%- assign c4 = 'team_building_' | append: l.code -%}
+{%- assign tr_docs = site[c1] | concat: site[c2] | concat: site[c3] | concat: site[c4] -%}
+{%- for d in tr_docs %}
   <url>
-    <loc>{{ pr.url | absolute_url }}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-{%- endfor %}
-{%- for m in site.team_zh %}
-  <url>
-    <loc>{{ m.url | absolute_url }}</loc>
+    <loc>{{ d.url | absolute_url }}</loc>
+    {%- if d.date and d.collection != c1 and d.collection != c2 %}
+    <lastmod>{{ d.date | date_to_xmlschema }}</lastmod>
+    {%- endif %}
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 {%- endfor %}
-{%- for b in site.blog_zh %}
-  <url>
-    <loc>{{ b.url | absolute_url }}</loc>
-    {%- if b.date %}
-    <lastmod>{{ b.date | date_to_xmlschema }}</lastmod>
-    {%- endif %}
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-{%- endfor %}
-{%- for e in site.team_building_zh %}
-  <url>
-    <loc>{{ e.url | absolute_url }}</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-{%- endfor %}
+{%- endif %}{%- endfor %}
 {%- for m in site.team %}
   <url>
     <loc>{{ m.url | absolute_url }}</loc>

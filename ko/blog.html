@@ -1,0 +1,16 @@
+---
+layout: page
+lang: ko
+title: 블로그
+seo_title: 블로그 | 캘거리 대학교 DENOS Lab
+permalink: /ko/blog/
+description: 대학원 생활, 연구 실무, 그리고 연구실이 만드는 시스템에 관한 캘거리 대학교 DENOS Lab의 글과 안내서.
+schema_type: Blog
+---
+<p class="section-lead">
+  {{ site.data.i18n.ko.blog_lead }}
+</p>
+
+{% include blog-list.html %}
+
+<script defer src="{{ '/js/blog.js' | relative_url }}"></script>

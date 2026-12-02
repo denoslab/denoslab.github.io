@@ -1,0 +1,167 @@
+# Interface strings for Arabic pages (`lang: ar`). Every key here has a twin
+# in en.yml. Layouts and includes read them as `t.<key>`, where `t` is
+# site.data.i18n[page.lang]. Names of people, venues, and paper titles stay in
+# English, as do postal addresses. Arrows are flipped for right-to-left text.
+
+# Locale
+html_lang: ar
+og_locale: ar_AR
+dir: rtl
+home: /ar/
+# Accessible name of the language menu.
+lang_menu_label: "اللغة"
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M] [Y]"
+month_format: "[M] [Y]"
+months: [يناير, فبراير, مارس, أبريل, مايو, يونيو, يوليو, أغسطس, سبتمبر, أكتوبر, نوفمبر, ديسمبر]
+# Separator between a member's name and role in the page title.
+name_sep: "، "
+
+# Home page head
+home_title: "DENOS Lab | التعلّم الموزّع والتنسيق | جامعة كالغاري"
+home_description: "يبني مختبر التعلّم الموزّع والتنسيق (DENOS Lab) في جامعة كالغاري، بقيادة الدكتور Steve Drew، أنظمة ذكية تحفظ الخصوصية للتعلّم الموزّع والمحاكاة القائمة على الوكلاء والاستدلال عبر البنى التحتية السحابية والطرفية، مع تطبيقات في المعلوماتية الصحية والذكاء الاصطناعي الجدير بالثقة."
+home_keywords: "DENOS Lab, Steve Drew, جامعة كالغاري, كلية شوليك للهندسة, التعلّم الموزّع, المحاكاة القائمة على الوكلاء, الاستدلال, الحوسبة الطرفية, التعلّم الاتحادي, وكلاء النماذج اللغوية الكبيرة, سلسلة الكتل, المعلوماتية الصحية, الذكاء الاصطناعي الجدير بالثقة"
+home_og_title: "DENOS Lab في جامعة كالغاري"
+home_og_description: "مختبر التعلّم الموزّع والتنسيق (DENOS Lab) بقيادة الدكتور Steve Drew في جامعة كالغاري. أبحاث في التعلّم الموزّع والمحاكاة القائمة على الوكلاء والاستدلال."
+home_h1: "DENOS Lab، مختبر التعلّم الموزّع والتنسيق في جامعة كالغاري"
+logo_alt_home: "مختبر التعلّم الموزّع والتنسيق (DENOS Lab)، جامعة كالغاري"
+logo_alt: "DENOS Lab، جامعة كالغاري"
+logo_alt_og: "شعار DENOS Lab"
+default_description: "DENOS Lab في جامعة كالغاري، بقيادة الدكتور Steve Drew."
+
+# Menu button
+menu_open: "فتح القائمة"
+menu_close: "إغلاق القائمة"
+submenu_suffix: "، الأقسام الفرعية"
+
+# Home section titles
+section_about: "عن المختبر"
+section_news: "الأخبار"
+section_research: "البحث"
+section_team: "الفريق"
+section_team_building: "الأنشطة الجماعية"
+section_partnerships: "الشراكات"
+section_publications: "منشورات مختارة"
+section_calendar: "التقويم"
+
+# About
+intro: >-
+  أسّس الدكتور Steve Drew، الأستاذ المشارك في قسم الهندسة الكهربائية وهندسة البرمجيات، مختبر التعلّم الموزّع والتنسيق (DENOS Lab) في جامعة كالغاري عام 2021. نعمل في مجالات التعلّم الموزّع والمحاكاة القائمة على الوكلاء والاستدلال، ونبني أنظمة ذكية تحفظ الخصوصية وتمتد عبر البنى التحتية السحابية والطرفية.
+join_title: "انضم إلى المختبر"
+join_text: >-
+  نستقطب حاليًا طلاب دكتوراه متحمّسين في مجالات الذكاء الاصطناعي الوكيلي والأنظمة الموزّعة والذكاء الاصطناعي&nbsp;+&nbsp;الصحة. لن ننظر إلا في طلبات المتقدّمين إلى برنامج الدكتوراه أو من يخطّطون لمتابعة الدكتوراه بعد برنامج الماجستير.
+join_profile: "الملف التعريفي للمشرف"
+join_apply: "طريقة التقديم"
+
+# News and team building
+news_note: ""
+news_more: "مزيد من الأخبار ←"
+read_story: "اقرأ الخبر ←"
+team_building_more: "مزيد من الأنشطة الجماعية ←"
+view_photos: "عرض الصور ←"
+
+# Research
+research_lead: >-
+  يسعى DENOS Lab إلى بناء أنظمة مرنة تحفظ الخصوصية للتعلّم الموزّع والمحاكاة القائمة على الوكلاء والاستدلال. وترتكز أعمالنا الحالية على ستة اتجاهات رئيسية.
+project_details: "تفاصيل المشروع ←"
+
+# Team groups
+team_director: "المدير"
+team_postdocs: "باحثو ما بعد الدكتوراه"
+team_phds: "طلاب الدكتوراه"
+team_mscs: "طلاب الماجستير"
+team_undergrad: "طلاب البكالوريوس والمتدرّبون"
+team_visitors: "الزوّار"
+team_alumni: "الخرّيجون"
+team_friends: "الأصدقاء"
+meet_alumni: "تعرّف إلى خرّيجينا ←"
+
+# Partnerships, publications, calendar
+partnerships_lead: "نتعاون عبر التخصصات والمؤسسات لننقل أبحاثنا إلى حيّز التطبيق."
+publications_lead: >-
+  أعمال مختارة من DENOS Lab خلال السنوات الخمس الأخيرة في التعلّم الاتحادي والحوسبة الطرفية والذكاء الاصطناعي الجدير بالثقة والمعلوماتية الصحية. القائمة الكاملة والمحدّثة متاحة على Google Scholar.
+publications_scholar: "عرض جميع المنشورات على Google Scholar"
+calendar_lead: "العطل الرسمية والتواريخ المهمة للعام الأكاديمي 2026 في كندا."
+calendar_alt: "تقويم كندا 2026"
+calendar_caption: "كندا · 2026"
+
+# Footer
+footer_sub: "مختبر التعلّم الموزّع والتنسيق"
+footer_school: "كلية شوليك للهندسة، جامعة كالغاري"
+footer_contact: "تواصل معنا"
+footer_room: "ICT 539، جامعة كالغاري"
+footer_explore: "استكشف"
+footer_about: "عن المختبر"
+footer_research: "البحث"
+footer_news: "الأخبار"
+footer_blog: "المدوّنة"
+footer_team: "الفريق"
+footer_alumni: "الخرّيجون"
+footer_publications: "منشورات مختارة"
+footer_links: "روابط"
+footer_profile: "الملف التعريفي في جامعة كالغاري"
+footer_rights: "&copy; 2015-2026 DENOS Lab. جميع الحقوق محفوظة."
+
+# Sub-page header links
+back_home: "→ العودة إلى الصفحة الرئيسية"
+back_research: "→ العودة إلى البحث"
+back_news: "→ العودة إلى الأخبار"
+back_blog: "→ العودة إلى المدوّنة"
+back_team: "→ العودة إلى الفريق"
+back_team_building: "→ العودة إلى الأنشطة الجماعية"
+
+# Project pages
+project_overview: "نظرة عامة"
+project_researchers: "الباحثون"
+project_capstone: "فرق مشاريع التخرّج المدعومة"
+project_capstone_alt: "فريق مشروع التخرّج"
+project_collaborators: "المتعاونون"
+project_publications: "المنشورات"
+project_news: "في الأخبار"
+project_paper: "ورقة بحثية"
+project_all: "→ جميع المشاريع البحثية"
+
+# Breadcrumbs in JSON-LD
+crumb_home: "الرئيسية"
+crumb_research: "البحث"
+
+# News and team building pages
+news_lead: "قصص وجوائز وإنجازات من DENOS Lab."
+news_earlier: "أخبار سابقة"
+all_news: "→ جميع أخبار DENOS Lab"
+all_team_building: "→ جميع الأنشطة الجماعية"
+team_building_lead: "غداءات ورحلات واحتفالات من DENOS Lab، الأحدث أولًا."
+
+# Blog
+blog_lead: >-
+  مقالات مطوّلة من المختبر عن الدراسات العليا والممارسة البحثية والأنظمة التي نبنيها. صفِّ المقالات حسب الفئة لتجد ما تحتاج إليه.
+blog_filter_label: "تصفية المقالات حسب الفئة"
+blog_all: "جميع المقالات"
+blog_read: "اقرأ المقال ←"
+blog_empty: "لا توجد مقالات في هذه الفئة."
+all_blog: "→ جميع مقالات مدوّنة DENOS Lab"
+
+# Profiles
+profile_biography: "السيرة الذاتية"
+profile_projects: "المشاريع"
+profile_publications: "المنشورات"
+profile_achievements: "الإنجازات"
+profile_website: "الموقع الإلكتروني"
+profile_all: "→ جميع أعضاء الفريق"
+profile_suffix: ". DENOS Lab، جامعة كالغاري."
+
+# Breadcrumbs
+crumb_news: "الأخبار"
+crumb_blog: "المدوّنة"
+crumb_team_building: "الأنشطة الجماعية"
+crumb_team: "الفريق"
+
+# Partner names
+partner_cemdl: "مختبر كالغاري لبيانات طب الطوارئ (CEMDL)"
+partner_taih_title: "المركز متعدد التخصصات للذكاء الاصطناعي"
+partner_taih: "المركز متعدد التخصصات للذكاء الاصطناعي (TAIH)"
+partner_illidan: "مختبر تحليلات البيانات الذكية (ILLIDAN)، جامعة ميشيغان"
+partner_geo_name: "مختبر التنقيب الذكي في البيانات الجغرافية المكانية"
+partner_geo_sub: "جامعة كالغاري"
+partner_geo_title: "مختبر التنقيب الذكي في البيانات الجغرافية المكانية، جامعة كالغاري"

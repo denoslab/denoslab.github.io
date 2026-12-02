@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   联邦学习
   <br/>
+summary_fr: "<br/>\nApprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAprendizaje federado\n<br/>"
+summary_ko: "<br/>\n연합 학습\n<br/>"
+summary_ar: "<br/>\nالتعلّم الاتحادي\n<br/>"
+summary_hi: "<br/>\nफ़ेडरेटेड लर्निंग\n<br/>"
+summary_ja: "<br/>\n連合学習\n<br/>"
 links:
   scholar: https://scholar.google.com/citations?user=jsUlx6YAAAAJ&hl=en
 projects:
@@ -43,6 +49,12 @@ publications:
   - title: "Privacy-Preserving Federated Analysis Reproduces Non-Inferiority Results from the AcT Multicentre Stroke Trial"
     authors: "Yunkai Bao, Zainab Saad, K. Duarte, Farhan Abbas, T. Sajobi, Jessalyn K. Holodinsky, Bijoy K. Menon, et al."
     venue: "SSRN"
+title_fr: "Doctorant en génie électrique et logiciel, Université de Calgary"
+title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 박사과정"
+title_ar: "طالب دكتوراه في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD छात्र, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課程学生"
 achievements:
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Leo Wei and Jiajun Wu."
 ---

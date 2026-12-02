@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   大语言模型应用、联邦学习
   <br/>
+summary_fr: "<br/>\nApplications des grands modèles de langage, apprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAplicaciones de grandes modelos de lenguaje, aprendizaje federado\n<br/>"
+summary_ko: "<br/>\n대규모 언어 모델 응용, 연합 학습\n<br/>"
+summary_ar: "<br/>\nتطبيقات النماذج اللغوية الكبيرة، التعلّم الاتحادي\n<br/>"
+summary_hi: "<br/>\nलार्ज लैंग्वेज मॉडल अनुप्रयोग, फ़ेडरेटेड लर्निंग\n<br/>"
+summary_ja: "<br/>\n大規模言語モデルの応用、連合学習\n<br/>"
 links:
   scholar: https://scholar.google.com/citations?user=Hg2xYIoAAAAJ&hl=en
 projects:
@@ -67,6 +73,12 @@ publications:
     authors: "Jiajun Wu, Jiayu Zhou, and **Steve Drew**"
     venue: "NeurIPS SLM-Agents Workshop"
     year: 2026
+title_fr: "Candidat au doctorat en génie électrique et logiciel, Université de Calgary"
+title_es: "Candidato a doctor en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 박사 후보생"
+title_ar: "مرشّح لنيل الدكتوراه في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD उम्मीदवार, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士候補者"
 achievements:
   - "Topology-aware Federated Learning in Edge Computing selected for the [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Leo Wei and Yunkai Bao."

@@ -7,10 +7,15 @@
 html_lang: en-CA
 og_locale: en_CA
 home: /
-# The switch shown on an English page points at the Chinese twin.
-switch_label: 中文
-switch_lang: zh-Hans
-switch_title: 切换到简体中文
+# Accessible name of the language menu.
+lang_menu_label: Language
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[M] [d], [Y]"
+month_format: "[M] [Y]"
+months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
 
 # Home page head
 home_title: DENOS Lab | Distributed Learning and Orchestration | University of Calgary

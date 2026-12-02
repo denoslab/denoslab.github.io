@@ -2,7 +2,8 @@
 layout: page
 ---
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- if page.lang == 'zh' -%}{%- assign blog_url = '/zh/blog/' -%}{%- else -%}{%- assign blog_url = '/blog/' -%}{%- endif -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign prefix = '/' | append: page.lang -%}{%- else -%}{%- assign prefix = '' -%}{%- endif -%}
+{%- assign blog_url = prefix | append: '/blog/' -%}
 <p class="post-meta">
   {%- if page.date %}<time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.display_date | default: page.date | date: "%b %-d, %Y" }}</time>{% endif %}
   {%- if page.author %}<span class="post-author">{{ page.author }}</span>{% endif %}
@@ -14,7 +15,7 @@ layout: page
 
 {%- if page.categories %}
 <p class="post-tags">
-  {%- for category in page.categories %}<a class="post-tag" href="{{ blog_url | relative_url }}?category={{ category | slugify }}">{{ category }}</a>{% endfor %}
+  {%- for category in page.categories %}<a class="post-tag" href="{{ blog_url | relative_url }}?category={{ category | slugify: 'raw' }}">{{ category }}</a>{% endfor %}
 </p>
 {%- endif %}
 

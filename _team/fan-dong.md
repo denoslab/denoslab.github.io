@@ -13,6 +13,12 @@ summary: |
 summary_zh: |
   <br/>
   联邦学习
+summary_fr: "<br/>\nApprentissage fédéré"
+summary_ja: "<br/>\n連合学習"
+summary_es: "<br/>\nAprendizaje federado"
+summary_ko: "<br/>\n연합 학습"
+summary_ar: "<br/>\nالتعلّم الاتحادي"
+summary_hi: "<br/>\nफ़ेडरेटेड लर्निंग"
 links:
   scholar: https://scholar.google.com/citations?user=oEXMEtIAAAAJ&hl=en
   linkedin: https://www.linkedin.com/in/fan-dong-1203b9147/
@@ -45,6 +51,12 @@ publications:
   - title: "WeiAvg: Federated Learning Model Aggregation Promoting Data Diversity"
     authors: "Fan Dong, Henry Leung, and **Steve Drew**"
     year: 2023
+title_fr: "Étudiant à la maîtrise de 2022 à 2024"
+title_ja: "修士課程学生（2022–2024 年）"
+title_es: "Estudiante de maestría, 2022-2024."
+title_ko: "석사과정, 2022 - 2024."
+title_ar: "طالب ماجستير 2022 - 2024."
+title_hi: "MSc छात्र, 2022-2024"
 achievements:
   - "Third place in the Privacy-Enhancing Technologies (PETs) Prize Challenge at the 2023 Summit for Democracy, with a UCalgary and Michigan State University team, for federated detection of financial crime across banks without exposing personal data."
 ---

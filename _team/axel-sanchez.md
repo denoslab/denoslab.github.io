@@ -4,6 +4,12 @@ name: Axel Sanchez
 last_name: Sanchez
 title: Undergraduate Intern, University of Calgary
 title_zh: "卡尔加里大学本科实习生"
+title_fr: "Stagiaire de premier cycle, Université de Calgary"
+title_ja: "カルガリー大学 学部生インターン"
+title_es: "Estudiante de grado en prácticas, Universidad de Calgary"
+title_ko: "캘거리 대학교 학부 인턴"
+title_ar: "متدرّب من طلاب البكالوريوس، جامعة كالغاري"
+title_hi: "स्नातक इंटर्न, कैलगरी विश्वविद्यालय"
 picture: /images/profile/axel-sanchez.jpg
 category: 8
 badges: [intern]

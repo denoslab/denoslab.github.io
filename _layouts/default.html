@@ -1,9 +1,9 @@
 {%- include i18n.html -%}
 {%- assign label_key = 'label_' | append: lang -%}
-{%- comment -%} Menu entries with `url` point at standalone pages, which all have a /zh twin. {%- endcomment -%}
-{%- if lang == 'zh' -%}{%- assign url_prefix = '/zh' -%}{%- else -%}{%- assign url_prefix = '' -%}{%- endif -%}
+{%- comment -%} Menu entries with `url` point at standalone pages, which exist in every language. {%- endcomment -%}
+{%- assign url_prefix = prefix -%}
 <!DOCTYPE html>
-<html lang="{{ t.html_lang }}">
+<html lang="{{ t.html_lang }}"{% if t.dir %} dir="{{ t.dir }}"{% endif %}>
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,6 +45,7 @@
     <!-- Scripts -->
     <script defer src="{{ '/js/vendor/jquery-2.1.1.min.js' | relative_url }}"></script>
     <script defer src="{{ '/js/site.js' | relative_url }}"></script>
+    <script defer src="{{ '/js/lang-menu.js' | relative_url }}"></script>
 
     <!-- Favicon -->
     <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
@@ -79,7 +80,7 @@
       <div class="navbar-drawer" id="site-nav-drawer" aria-hidden="true">
         {% for item in site.data.nav %}<a class="navbar-drawer-link" href="{% if item.url %}{{ url_prefix | append: item.url | relative_url }}{% else %}#{{ item.id }}{% endif %}">{{ item[label_key] | default: item.label }}</a>
         {% for child in item.children %}<a class="navbar-drawer-link navbar-drawer-link--sub" href="{% if child.url %}{{ url_prefix | append: child.url | relative_url }}{% else %}#{{ child.id }}{% endif %}">{{ child[label_key] | default: child.label }}</a>
-        {% endfor %}{% endfor %}{% include lang-switch.html class="navbar-drawer-link navbar-drawer-link--lang" %}
+        {% endfor %}{% endfor %}{% include lang-switch.html class="navbar-drawer-langs" flat=true %}
       </div>
     </nav>
 

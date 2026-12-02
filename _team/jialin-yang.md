@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   大语言模型应用、知识蒸馏、联邦学习
   <br/>
+summary_fr: "<br/>\nApplications des grands modèles de langage, distillation des connaissances, apprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAplicaciones de grandes modelos de lenguaje, destilación de conocimiento, aprendizaje federado\n<br/>"
+summary_ko: "<br/>\n대규모 언어 모델 응용, 지식 증류, 연합 학습\n<br/>"
+summary_ar: "<br/>\nتطبيقات النماذج اللغوية الكبيرة، تقطير المعرفة، التعلّم الاتحادي\n<br/>"
+summary_hi: "<br/>\nलार्ज लैंग्वेज मॉडल अनुप्रयोग, नॉलेज डिस्टिलेशन, फ़ेडरेटेड लर्निंग\n<br/>"
+summary_ja: "<br/>\n大規模言語モデルの応用、知識蒸留、連合学習\n<br/>"
 links:
   scholar: https://scholar.google.com/citations?user=yJUkQHAAAAAJ&hl=en
 projects:
@@ -48,6 +54,12 @@ publications:
     venue: "NeurIPS"
     year: 2026
     url: "https://arxiv.org/abs/2605.07139"
+title_fr: "Doctorant en génie électrique et logiciel, Université de Calgary"
+title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 박사과정"
+title_ar: "طالب دكتوراه في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD छात्र, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課程学生"
 ---
 
 Jialin Yang is a PhD student at DENOS Lab working on large language models, knowledge distillation, and federated learning. His work runs from carbon-aware container orchestration, where he surveys task scheduling and predicts workload energy consumption, through to compressing the reasoning of large models into smaller ones.

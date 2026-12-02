@@ -1,0 +1,19 @@
+---
+layout: page
+lang: ja
+title: 修了生
+seo_title: 修了生 | DENOS Lab、カルガリー大学
+permalink: /ja/alumni/
+description: カルガリー大学 DENOS Lab のかつての学生、インターン、研究者です。Steve Drew 博士とともに分散学習、エージェント型シミュレーションと推論の研究に取り組みました。
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  カルガリー大学 DENOS Lab のかつての学生、インターン、研究者です。名前を選ぶと、研究室での活動、プロジェクト、論文をご覧いただけます。一部の修了生は名前と写真のみを掲載しています。
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

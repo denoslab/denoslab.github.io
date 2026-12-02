@@ -1,0 +1,16 @@
+---
+layout: page
+lang: es
+title: Blog
+seo_title: Blog | DENOS Lab, Universidad de Calgary
+permalink: /es/blog/
+description: Artículos y guías del DENOS Lab de la Universidad de Calgary sobre los estudios de posgrado, la práctica de la investigación y los sistemas que construye el laboratorio.
+schema_type: Blog
+---
+<p class="section-lead">
+  {{ site.data.i18n.es.blog_lead }}
+</p>
+
+{% include blog-list.html %}
+
+<script defer src="{{ '/js/blog.js' | relative_url }}"></script>

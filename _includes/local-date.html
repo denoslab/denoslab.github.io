@@ -1,0 +1,15 @@
+{%- comment -%}
+  Renders an English date string from _data/news.yml ("Nov 24, 2026" or
+  "Jun 2026") in the page's language, using `date_format` (day precision) or
+  `month_format` (month precision) and `months` from the i18n table. Tokens are
+  {d} day, {m} month number, {M} month name, {Y} year.
+{%- endcomment -%}
+{%- assign ld_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign ld_parts = include.date | replace: ',', '' | split: ' ' -%}
+{%- if ld_parts.size == 3 -%}{%- assign ld_fmt = ld_t.date_format -%}{%- assign ld_full = include.date -%}{%- else -%}{%- assign ld_fmt = ld_t.month_format -%}{%- assign ld_full = ld_parts[0] | append: ' 1, ' | append: ld_parts[1] -%}{%- endif -%}
+{%- assign ld_m = ld_full | date: "%-m" -%}
+{%- assign ld_i = ld_m | minus: 1 -%}
+{%- assign ld_d = ld_full | date: "%-d" -%}
+{%- assign ld_y = ld_full | date: "%Y" -%}
+{%- assign ld_name = ld_t.months[ld_i] -%}
+{{- ld_fmt | replace: '[d]', ld_d | replace: '[m]', ld_m | replace: '[M]', ld_name | replace: '[Y]', ld_y -}}

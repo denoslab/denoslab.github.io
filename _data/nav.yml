@@ -7,25 +7,73 @@
 - id: about
   label: About
   label_zh: 关于
+  label_fr: "À propos"
+  label_ja: "研究室について"
+  label_es: "Sobre nosotros"
+  label_ko: "소개"
+  label_ar: "عن المختبر"
+  label_hi: "परिचय"
 - id: news
   label: News
   label_zh: 新闻
+  label_fr: "Actualités"
+  label_ja: "ニュース"
+  label_es: "Noticias"
+  label_ko: "소식"
+  label_ar: "الأخبار"
+  label_hi: "समाचार"
   children:
     - id: news
       label: Lab News
       label_zh: 实验室新闻
+      label_fr: "Nouvelles du labo"
+      label_ja: "研究室ニュース"
+      label_es: "Noticias del laboratorio"
+      label_ko: "연구실 소식"
+      label_ar: "أخبار المختبر"
+      label_hi: "लैब समाचार"
     - id: team-building
       label: Team Building
       label_zh: 团队活动
+      label_fr: "Vie d’équipe"
+      label_ja: "チームビルディング"
+      label_es: "Actividades de equipo"
+      label_ko: "팀 빌딩"
+      label_ar: "الأنشطة الجماعية"
+      label_hi: "टीम गतिविधियाँ"
 - id: research
   label: Research
   label_zh: 研究
+  label_fr: "Recherche"
+  label_ja: "研究"
+  label_es: "Investigación"
+  label_ko: "연구"
+  label_ar: "البحث"
+  label_hi: "शोध"
 - url: /blog/
   label: Blog
   label_zh: 博客
+  label_fr: "Blogue"
+  label_ja: "ブログ"
+  label_es: "Blog"
+  label_ko: "블로그"
+  label_ar: "المدوّنة"
+  label_hi: "ब्लॉग"
 - id: team
   label: Team
   label_zh: 团队
+  label_fr: "Équipe"
+  label_ja: "メンバー"
+  label_es: "Equipo"
+  label_ko: "구성원"
+  label_ar: "الفريق"
+  label_hi: "टीम"
 - id: partnerships
   label: Partnerships
   label_zh: 合作
+  label_fr: "Partenariats"
+  label_ja: "パートナーシップ"
+  label_es: "Colaboraciones"
+  label_ko: "협력"
+  label_ar: "الشراكات"
+  label_hi: "साझेदारियाँ"

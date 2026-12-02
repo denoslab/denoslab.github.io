@@ -5,12 +5,13 @@
 <div class="research-grid">
 {% assign projects = site.projects | sort: 'order' %}
 {% for p in projects %}
-  {%- comment -%} English projects own the order and logo. On a Chinese page the text comes from the projects_zh twin at /zh + the same URL, when one exists. {%- endcomment -%}
+  {%- comment -%} English projects own the order and logo. On a translated page the text comes from the projects_<lang> twin at /<lang> + the same URL, when one exists. {%- endcomment -%}
   {%- assign tp = p -%}
-  {%- if lang == 'zh' -%}
-    {%- assign zh_url = '/zh' | append: p.url -%}
-    {%- assign zh_doc = site.projects_zh | where: "url", zh_url | first -%}
-    {%- if zh_doc -%}{%- assign tp = zh_doc -%}{%- endif -%}
+  {%- if lang != 'en' -%}
+    {%- assign tr_url = prefix | append: p.url -%}
+    {%- assign tr_coll = 'projects_' | append: lang -%}
+    {%- assign tr_doc = site[tr_coll] | where: "url", tr_url | first -%}
+    {%- if tr_doc -%}{%- assign tp = tr_doc -%}{%- endif -%}
   {%- endif %}
   <article class="research-card">
     {% if p.logo %}<img loading="lazy" decoding="async" class="research-logo{% if p.logo_class %} {{ p.logo_class }}{% endif %}" src="{{ p.logo | relative_url }}" alt="{{ p.logo_alt | default: tp.title | escape }}">{% endif %}

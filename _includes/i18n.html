@@ -1,29 +1,48 @@
 {%- comment -%}
-  Language context for a layout. Sets `lang` (en or zh), `t` (the interface
-  strings from _data/i18n/<lang>.yml), `twin` (the same page in the other
-  language), and `has_twin`.
+  Language context for a layout. Sets `lang` (a code from _data/languages.yml),
+  `t` (the interface strings from _data/i18n/<lang>.yml), `prefix` ('' for
+  English, '/fr' and so on otherwise), `base_url` (the English path of this
+  page), and two parallel arrays in languages.yml order, `alt_urls` (this page
+  in each language) and `alt_found` ('y' where that translation exists).
 
-  A Chinese page lives at /zh + the English URL, so its twin is that URL with
-  /zh removed and always exists. An English page's twin exists only once it has
-  been translated, as a page in site.pages or a document in a *_zh collection, and
-  until then the switch falls back to the Chinese home page.
+  A translation lives at /<code> + the English URL, as a page in site.pages or a
+  document in one of that language's collections (projects_<code>, team_<code>,
+  blog_<code>, team_building_<code>). Where it does not exist yet, the language
+  menu falls back to that language's home page and no hreflang link is emitted.
 
   Includes that render inside page content (team-list, team-card, badges) run
-  before the layout, so they set `t` themselves with a one-line assign.
+  before the layout, so they set `t` and `prefix` themselves.
 {%- endcomment -%}
 {%- assign lang = page.lang | default: 'en' -%}
 {%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
-{%- if lang == 'zh' -%}
-  {%- assign twin = page.url | remove_first: '/zh' -%}
-  {%- assign has_twin = true -%}
+{%- if lang == 'en' -%}
+  {%- assign prefix = '' -%}
+  {%- assign base_url = page.url -%}
 {%- else -%}
-  {%- assign twin = '/zh' | append: page.url -%}
-  {%- assign twin_pages = site.pages | where: "url", twin -%}
-  {%- assign twin_docs = site.projects_zh | concat: site.team_zh | concat: site.blog_zh | concat: site.team_building_zh | where: "url", twin -%}
-  {%- if twin_pages.size > 0 or twin_docs.size > 0 -%}
-    {%- assign has_twin = true -%}
-  {%- else -%}
-    {%- assign twin = '/zh/' -%}
-    {%- assign has_twin = false -%}
-  {%- endif -%}
+  {%- assign prefix = '/' | append: lang -%}
+  {%- assign base_url = page.url | remove_first: prefix -%}
 {%- endif -%}
+{%- assign alt_urls = '' -%}
+{%- assign alt_found = '' -%}
+{%- assign alt_count = 0 -%}
+{%- for l in site.data.languages -%}
+  {%- if l.code == lang -%}
+    {%- assign u = page.url -%}{%- assign ok = 'y' -%}
+  {%- elsif l.code == 'en' -%}
+    {%- assign u = base_url -%}{%- assign ok = 'y' -%}
+  {%- else -%}
+    {%- assign u = '/' | append: l.code | append: base_url -%}
+    {%- assign hits = site.pages | where: "url", u -%}
+    {%- if hits.size == 0 -%}
+      {%- assign c1 = 'projects_' | append: l.code -%}{%- assign c2 = 'team_' | append: l.code -%}
+      {%- assign c3 = 'blog_' | append: l.code -%}{%- assign c4 = 'team_building_' | append: l.code -%}
+      {%- assign hits = site[c1] | concat: site[c2] | concat: site[c3] | concat: site[c4] | where: "url", u -%}
+    {%- endif -%}
+    {%- if hits.size > 0 -%}{%- assign ok = 'y' -%}{%- else -%}{%- assign ok = 'n' -%}{%- assign u = '/' | append: l.code | append: '/' -%}{%- endif -%}
+  {%- endif -%}
+  {%- if ok == 'y' -%}{%- assign alt_count = alt_count | plus: 1 -%}{%- endif -%}
+  {%- assign alt_urls = alt_urls | append: u | append: '|' -%}
+  {%- assign alt_found = alt_found | append: ok | append: '|' -%}
+{%- endfor -%}
+{%- assign alt_urls = alt_urls | split: '|' -%}
+{%- assign alt_found = alt_found | split: '|' -%}

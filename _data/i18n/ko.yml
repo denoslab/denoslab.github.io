@@ -1,0 +1,166 @@
+# Interface strings for Korean pages (`lang: ko`). Every key here has a twin in en.yml.
+# Layouts and includes read them as `t.<key>`, where `t` is
+# site.data.i18n[page.lang], defaulting to en.yml when a page has no `lang`.
+# Long passages (intro, join) are Markdown or inline HTML.
+
+# Locale
+html_lang: ko-KR
+og_locale: ko_KR
+home: /ko/
+# Accessible name of the language menu.
+lang_menu_label: 언어
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[Y]년 [m]월 [d]일"
+month_format: "[Y]년 [m]월"
+months: [1월, 2월, 3월, 4월, 5월, 6월, 7월, 8월, 9월, 10월, 11월, 12월]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
+
+# Home page head
+home_title: DENOS Lab | 분산 학습 및 오케스트레이션 연구실 | 캘거리 대학교
+home_description: 캘거리 대학교 분산 학습 및 오케스트레이션(DENOS) 연구실은 Steve Drew 박사가 이끌며, 클라우드-엣지 인프라 전반에 걸쳐 분산 학습, 에이전트 시뮬레이션 및 추론을 위한 지능형 프라이버시 보호 시스템을 구축하고 이를 헬스 인포매틱스와 신뢰할 수 있는 AI에 적용합니다.
+home_keywords: DENOS Lab, Steve Drew, 캘거리 대학교, 슐릭 공과대학, 분산 학습, 에이전트 시뮬레이션, 추론, 엣지 컴퓨팅, 연합 학습, 대규모 언어 모델 에이전트, 블록체인, 헬스 인포매틱스, 신뢰할 수 있는 AI
+home_og_title: 캘거리 대학교 DENOS Lab
+home_og_description: Steve Drew 박사가 이끄는 캘거리 대학교 분산 학습 및 오케스트레이션(DENOS) 연구실. 분산 학습, 에이전트 시뮬레이션 및 추론을 연구합니다.
+home_h1: 캘거리 대학교 분산 학습 및 오케스트레이션 연구실, DENOS Lab
+logo_alt_home: 캘거리 대학교 분산 학습 및 오케스트레이션(DENOS) 연구실
+logo_alt: 캘거리 대학교 DENOS Lab
+logo_alt_og: DENOS Lab 로고
+default_description: Steve Drew 박사가 이끄는 캘거리 대학교 DENOS Lab.
+
+# Menu button
+menu_open: 메뉴 열기
+menu_close: 메뉴 닫기
+submenu_suffix: " 섹션"
+
+# Home section titles
+section_about: 연구실 소개
+section_news: 소식
+section_research: 연구
+section_team: 구성원
+section_team_building: 팀 빌딩
+section_partnerships: 협력 기관
+section_publications: 주요 논문
+section_calendar: 캘린더
+
+# About
+intro: >-
+  캘거리 대학교 분산 학습 및 오케스트레이션(DENOS) 연구실은 전기 및 소프트웨어 공학과 부교수인 Steve Drew 박사가 2021년에 설립했습니다. 저희는 분산 학습, 에이전트 시뮬레이션 및 추론을 연구하며, 클라우드-엣지 인프라를 아우르는 지능형 프라이버시 보호 시스템을 구축합니다.
+join_title: 연구실 지원
+join_text: >-
+  현재 에이전트 AI, 분산 시스템, AI&nbsp;+&nbsp;헬스 분야에서 열정적인 박사과정 학생을 모집하고 있습니다. 박사과정에 지원하거나 석사과정 이후 박사과정 진학을 계획하는 지원자만 검토합니다.
+join_profile: 지도교수 프로필
+join_apply: 지원 방법
+
+# News and team building
+news_note: ""
+news_more: 소식 더 보기 →
+read_story: 기사 읽기 →
+team_building_more: 팀 빌딩 더 보기 →
+view_photos: 사진 보기 →
+
+# Research
+research_lead: >-
+  DENOS Lab은 분산 학습, 에이전트 시뮬레이션 및 추론을 위한 회복탄력적이고 프라이버시를 보호하는 시스템을 연구합니다. 여섯 가지 대표 연구 방향이 현재 연구의 중심을 이룹니다.
+project_details: 프로젝트 자세히 보기 →
+
+# Team groups
+team_director: 연구실장
+team_postdocs: 박사후연구원
+team_phds: 박사과정
+team_mscs: 석사과정
+team_undergrad: 학부생 및 인턴
+team_visitors: 방문 연구자
+team_alumni: 졸업생
+team_friends: 협력자
+meet_alumni: 졸업생 소개 →
+
+# Partnerships, publications, calendar
+partnerships_lead: 저희는 학문과 기관의 경계를 넘어 협력하며 연구 성과를 현장에 적용합니다.
+publications_lead: >-
+  지난 5년간 DENOS Lab이 연합 학습, 엣지 컴퓨팅, 신뢰할 수 있는 AI, 헬스 인포매틱스 분야에서 발표한 주요 연구입니다. 전체 최신 목록은 Google Scholar에서 확인하실 수 있습니다.
+publications_scholar: Google Scholar에서 전체 논문 보기
+calendar_lead: 캐나다 2026학년도 법정 공휴일 및 주요 일정입니다.
+calendar_alt: 캐나다 2026년 캘린더
+calendar_caption: 캐나다 · 2026
+
+# Footer
+footer_sub: 분산 학습 및 오케스트레이션 연구실
+footer_school: 캘거리 대학교 슐릭 공과대학
+footer_contact: 연락처
+footer_room: 캘거리 대학교 ICT 539
+footer_explore: 둘러보기
+footer_about: 연구실 소개
+footer_research: 연구
+footer_news: 소식
+footer_blog: 블로그
+footer_team: 구성원
+footer_alumni: 졸업생
+footer_publications: 주요 논문
+footer_links: 링크
+footer_profile: 캘거리 대학교 프로필
+footer_rights: "&copy; 2015-2026 DENOS Lab. 모든 권리 보유."
+
+# Sub-page header links
+back_home: ← 홈으로
+back_research: ← 연구로 돌아가기
+back_news: ← 소식으로 돌아가기
+back_blog: ← 블로그로 돌아가기
+back_team: ← 구성원으로 돌아가기
+back_team_building: ← 팀 빌딩으로 돌아가기
+
+# Project pages
+project_overview: 개요
+project_researchers: 연구진
+project_capstone: 후원 캡스톤 팀
+project_capstone_alt: 캡스톤 팀
+project_collaborators: 협력 연구자
+project_publications: 논문
+project_news: 관련 소식
+project_paper: 논문
+project_all: ← 전체 연구 프로젝트
+
+# Breadcrumbs in JSON-LD
+crumb_home: 홈
+crumb_research: 연구
+
+# News and team building pages
+news_lead: DENOS Lab의 소식, 수상 및 주요 성과.
+news_earlier: 지난 소식
+all_news: ← DENOS Lab 전체 소식
+all_team_building: ← 전체 팀 빌딩 행사
+team_building_lead: DENOS Lab의 점심 모임, 야외 활동, 축하 행사를 최신순으로 소개합니다.
+
+# Blog
+blog_lead: >-
+  대학원 생활, 연구 실무, 그리고 저희가 만드는 시스템에 관한 연구실의 긴 글을 모았습니다. 카테고리별로 필터링하여 필요한 글을 찾아보세요.
+blog_filter_label: 카테고리별 글 필터
+blog_all: 전체 글
+blog_read: 글 읽기 →
+blog_empty: 해당 카테고리에 글이 없습니다.
+all_blog: ← DENOS Lab 전체 블로그 글
+
+# Profiles
+profile_biography: 약력
+profile_projects: 프로젝트
+profile_publications: 논문
+profile_achievements: 성과
+profile_website: 웹사이트
+profile_all: ← 전체 구성원
+profile_suffix: ". 캘거리 대학교 DENOS Lab."
+
+# Breadcrumbs
+crumb_news: 소식
+crumb_blog: 블로그
+crumb_team_building: 팀 빌딩
+crumb_team: 구성원
+
+# Partner names
+partner_cemdl: 캘거리 응급의학 데이터 연구실(CEMDL)
+partner_taih_title: 학제 간 인공지능 허브
+partner_taih: 학제 간 인공지능 허브(TAIH)
+partner_illidan: 미시간 대학교 지능형 데이터 분석(ILLIDAN) 연구실
+partner_geo_name: 지능형 지리공간 데이터 마이닝 연구실
+partner_geo_sub: 캘거리 대학교
+partner_geo_title: 캘거리 대학교 지능형 지리공간 데이터 마이닝 연구실

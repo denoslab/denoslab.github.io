@@ -4,6 +4,12 @@ name: Eldar Ibrahimov
 last_name: Ibrahimov
 title: Alberta Innovates High School Intern, Summer 2025
 title_zh: "Alberta Innovates 高中实习生，2025 年夏"
+title_fr: "Stagiaire d’école secondaire d’Alberta Innovates, été 2025"
+title_ja: "Alberta Innovates 高校生インターン、2025 年夏"
+title_es: "Estudiante de secundaria en prácticas de Alberta Innovates, verano de 2025"
+title_ko: "Alberta Innovates 고등학생 인턴, 2025년 여름"
+title_ar: "متدرّب من طلاب المرحلة الثانوية ضمن برنامج Alberta Innovates، صيف 2025"
+title_hi: "Alberta Innovates हाई स्कूल इंटर्न, ग्रीष्म 2025"
 picture: /images/profile/eldar-ibrahimov.jpg
 category: 8
 badges: [intern]
@@ -13,6 +19,12 @@ summary: |
 summary_zh: |
   <br/>
   开发了一款收集医生对患者病历摘要评分的[工具](https://www.youtube.com/watch?v=ajVXeJ8y0h8)
+summary_fr: "<br/>\nA conçu un [outil](https://www.youtube.com/watch?v=ajVXeJ8y0h8) qui recueille l’évaluation, par des médecins, de résumés de dossiers de patients"
+summary_ja: "<br/>\n要約された患者カルテに対する医師の評価を収集する[ツール](https://www.youtube.com/watch?v=ajVXeJ8y0h8)を開発"
+summary_es: "<br/>\nDesarrolló una [herramienta](https://www.youtube.com/watch?v=ajVXeJ8y0h8) que recopila las valoraciones de los médicos sobre resúmenes de historias clínicas"
+summary_ko: "<br/>\n요약된 환자 차트에 대한 의사 평가를 수집하는 [도구](https://www.youtube.com/watch?v=ajVXeJ8y0h8) 개발"
+summary_ar: "<br/>\nطوّر [أداة](https://www.youtube.com/watch?v=ajVXeJ8y0h8) لجمع تقييمات الأطباء لملخصات السجلات الطبية للمرضى"
+summary_hi: "<br/>\nमरीज़ों के चार्ट के सारांशों पर चिकित्सकों की रेटिंग एकत्र करने वाला एक [टूल](https://www.youtube.com/watch?v=ajVXeJ8y0h8) विकसित किया"
 projects:
   - name: "Physician rating tool"
     url: "https://www.youtube.com/watch?v=ajVXeJ8y0h8"

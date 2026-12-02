@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   大语言模型应用、联邦学习
   <br/>
+summary_fr: "<br/>\nApplications des grands modèles de langage, apprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAplicaciones de grandes modelos de lenguaje, aprendizaje federado\n<br/>"
+summary_ko: "<br/>\n대규모 언어 모델 응용, 연합 학습\n<br/>"
+summary_ar: "<br/>\nتطبيقات النماذج اللغوية الكبيرة، التعلّم الاتحادي\n<br/>"
+summary_ja: "<br/>\n大規模言語モデルの応用、連合学習\n<br/>"
+summary_hi: "<br/>\nलार्ज लैंग्वेज मॉडल अनुप्रयोग, फ़ेडरेटेड लर्निंग\n<br/>"
 projects:
   - name: "Carbon-aware container orchestration"
     url: "https://arxiv.org/html/2510.03970v1"
@@ -38,6 +44,12 @@ publications:
   - title: "Privacy-Preserving Federated Analysis Reproduces Non-Inferiority Results from the AcT Multicentre Stroke Trial"
     authors: "Yunkai Bao, Zainab Saad, K. Duarte, Farhan Abbas, T. Sajobi, Jessalyn K. Holodinsky, Bijoy K. Menon, et al."
     venue: "SSRN"
+title_fr: "Étudiante à la maîtrise en génie électrique et logiciel, Université de Calgary"
+title_es: "Estudiante de maestría en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 석사과정"
+title_ar: "طالبة ماجستير في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課程学生"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में MSc छात्रा, कैलगरी विश्वविद्यालय"
 ---
 
 Zainab Saad is a Master's student at DENOS Lab working on large language model applications and federated learning. Her research builds a federated learning framework for carbon-aware container orchestration, predicting workload energy consumption while keeping sensitive operational data inside each enterprise, and she also contributes to the lab's privacy-preserving federated analysis of clinical trial data.
