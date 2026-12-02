@@ -115,7 +115,7 @@
     summaries, Priority-Conditioned Clinical Alignment, and the EDSim agentic simulator.
 
 - url: /news/2026-raj-visit/
-  image: /images/news/2026-raj-visit/raj-visit-20260831.jpg
+  image: /images/news/20260831-raj-visit/raj-visit-20260831.jpg
   alt: Raj Rajarajan and Dr. Steve Drew outside the Schulich School of Engineering
   date: Aug 31, 2026
   title: City St George's Professor Raj Rajarajan visits DENOS
@@ -126,7 +126,7 @@
     on both sides and future collaborations.
 
 - url: /news/starfish-fl-acm-health/
-  image: /images/news/starfish-fl-acm-health/starfish-fl-logo.png
+  image: /images/news/20260825-starfish-fl-acm-health/starfish-fl-logo.png
   image_class: news-feature-img--logo
   alt: The Starfish-FL logo, agentic federated learning in Python and R
   date: Aug 25, 2026
@@ -144,7 +144,7 @@
       external: true
 
 - url: /news/2026-isha-wise/
-  image: /images/news/2026-isha-wise/2026-isha-wise.jpg
+  image: /images/news/20260820-isha-wise/2026-isha-wise.jpg
   alt: Isha Goyal with DENOS Lab members at the University of Calgary
   date: Aug 20, 2026
   title: WISE intern Isha Goyal builds CardiCare, an on-device AI patient assistant
@@ -156,7 +156,7 @@
     size made two.
 
 - url: /news/ieee-stablecoin-forum/
-  image: /images/news/ieee-stablecoin-forum/speakers.jpg
+  image: /images/news/20260728-ieee-stablecoin-forum/speakers.jpg
   alt: Speakers at the IEEE Stablecoin and Agentic AI Forum in Calgary
   date: Jul 28, 2026
   title: DENOS Lab organizes the IEEE Stablecoin and Agentic AI Forum
@@ -173,7 +173,7 @@
       external: true
 
 - url: /news/leo-wei-new-job-toronto/
-  image: /images/news/leo-wei-new-job-toronto/leo-msc-defense.jpg
+  image: /images/news/20260709-leo-wei-new-job-toronto/leo-msc-defense.jpg
   alt: Leo Wei at his MSc thesis defense
   date: Jul 9, 2026
   title: Leo Wei joins Citizen Relations as AI Technical Lead in Toronto
@@ -185,7 +185,7 @@
 
 - url: https://cumming.ucalgary.ca/focus-impact/harnessing-data-research
   external: true
-  image: /images/news/harnessing-data-research/cover.jpg
+  image: /images/news/20260601-harnessing-data-research/cover.jpg
   alt: Dr. Steve Drew and Dr. Jessalyn Holodinsky at the emergency department
   date: Jun 2026
   title: "Harnessing data research: AI in the emergency department"
