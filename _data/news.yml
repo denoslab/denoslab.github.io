@@ -3,6 +3,16 @@
 # _includes/news-card.html. `url` is a site path unless `external: true`.
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
+- url: /news/2026-neurofus-lab-visit/
+  image: /images/news/20261124-visit-neurofus-lab/neurofus-visit.jpg
+  alt: Dr. Steve Drew and Yunkai Bao with members of the NeuroFUS Laboratory beside a transcranial focused ultrasound setup
+  date: Nov 24, 2026
+  title: DENOS Lab visits the NeuroFUS Laboratory to explore federated learning for brain research
+  text: >-
+    Dr. Steve Drew and Yunkai Bao toured Dr. Samuel Pichardo's NeuroFUS Laboratory, which studies
+    non-invasive brain modulation with transcranial focused ultrasound, and discussed how federated
+    learning could let multi-site brain studies learn together while each site keeps its data.
+
 - url: /news/2026-jiajun-wu-phd-defense/
   image: /images/news/20261123-gerry-phd-defence/defense-committee.jpg
   alt: Jiajun Wu giving a thumbs up beside Dr. Steve Drew and the examining committee after his PhD defense
