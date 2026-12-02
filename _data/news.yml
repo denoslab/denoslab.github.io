@@ -3,6 +3,16 @@
 # _includes/news-card.html. `url` is a site path unless `external: true`.
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
+- url: /news/2026-jiajun-wu-phd-defense/
+  image: /images/news/20261123-gerry-phd-defence/defense-committee.jpg
+  alt: Jiajun Wu giving a thumbs up beside Dr. Steve Drew and the examining committee after his PhD defense
+  date: Nov 23, 2026
+  title: Jiajun Wu successfully defends his PhD thesis
+  text: >-
+    Jiajun Wu defended his thesis on budget-aware federated learning for Internet of Things devices,
+    from FedLE and FedSlack, which keep training going as battery-limited devices drop out, to
+    FL-MAESTRO and LegitOnEdge, which keep the model reliable on the device that serves it.
+
 - url: /news/2026-ieee-sas-agm/
   image: /images/news/20261119-ieee-sas-agm/agm-group-photo.png
   alt: Attendees of the 2026 IEEE Southern Alberta Section Annual General Meeting waving for a group photo
