@@ -5,7 +5,7 @@
 
   A Chinese page lives at /zh + the English URL, so its twin is that URL with
   /zh removed and always exists. An English page's twin exists only once it has
-  been translated, as a page in site.pages or a document in projects_zh, and
+  been translated, as a page in site.pages or a document in a *_zh collection, and
   until then the switch falls back to the Chinese home page.
 
   Includes that render inside page content (team-list, team-card, badges) run
@@ -19,7 +19,7 @@
 {%- else -%}
   {%- assign twin = '/zh' | append: page.url -%}
   {%- assign twin_pages = site.pages | where: "url", twin -%}
-  {%- assign twin_docs = site.projects_zh | where: "url", twin -%}
+  {%- assign twin_docs = site.projects_zh | concat: site.team_zh | concat: site.blog_zh | concat: site.team_building_zh | where: "url", twin -%}
   {%- if twin_pages.size > 0 or twin_docs.size > 0 -%}
     {%- assign has_twin = true -%}
   {%- else -%}

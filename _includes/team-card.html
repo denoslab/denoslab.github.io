@@ -1,20 +1,26 @@
 {%- assign m = include.member -%}
+{%- assign member_url = m.url -%}
+{%- if page.lang == 'zh' -%}
+  {%- assign zh_member = '/zh' | append: m.url -%}
+  {%- assign zh_hits = site.team_zh | where: "url", zh_member -%}
+  {%- if zh_hits.size > 0 -%}{%- assign member_url = zh_member -%}{%- endif -%}
+{%- endif -%}
 {%- assign role_key = 'title_' | append: page.lang -%}{%- assign summary_key = 'summary_' | append: page.lang -%}
 {%- assign role = m[role_key] | default: m.title -%}{%- assign summary = m[summary_key] | default: m.summary -%}
 {%- if m.category == 0 or m.category == 5 -%}
 <article class="member-card member-card--lead">
-  <a class="member-photo-link" href="{{ m.url | relative_url }}"><img class="member-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name }}, {{ role | split: ',' | first | strip | escape }}, DENOS Lab"></a>
+  <a class="member-photo-link" href="{{ member_url | relative_url }}"><img class="member-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name }}, {{ role | split: ',' | first | strip | escape }}, DENOS Lab"></a>
   <div class="member-info">
-    <h3 class="member-name"><a href="{{ m.url | relative_url }}">{{ m.name }}</a>{% include badges.html member=m %}</h3>
+    <h3 class="member-name"><a href="{{ member_url | relative_url }}">{{ m.name }}</a>{% include badges.html member=m %}</h3>
     <p class="member-role">{{ role }}</p>
     <div class="member-bio">{{ summary | markdownify }}</div>
   </div>
 </article>
 {%- else -%}
 <article class="member-card">
-  <a class="member-photo-link" href="{{ m.url | relative_url }}"><img class="member-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name }}, {{ role | split: ',' | first | strip | escape }}, DENOS Lab"></a>
+  <a class="member-photo-link" href="{{ member_url | relative_url }}"><img class="member-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name }}, {{ role | split: ',' | first | strip | escape }}, DENOS Lab"></a>
   <div class="member-info">
-    <h3 class="member-name"><a href="{{ m.url | relative_url }}">{{ m.name }}</a>{% include badges.html member=m %}</h3>
+    <h3 class="member-name"><a href="{{ member_url | relative_url }}">{{ m.name }}</a>{% include badges.html member=m %}</h3>
     <p class="member-role">{{ role }}</p>
     <div class="member-tags">{{ summary | markdownify }}</div>
   </div>

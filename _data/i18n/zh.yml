@@ -48,7 +48,7 @@ join_profile: 导师主页
 join_apply: 申请指南
 
 # News and team building
-news_note: 新闻报道目前以英文发布。
+news_note: ""
 news_more: 更多新闻 →
 read_story: 阅读全文 →
 team_building_more: 更多团队活动 →
@@ -118,3 +118,34 @@ project_all: ← 全部研究项目
 # Breadcrumbs in JSON-LD
 crumb_home: 首页
 crumb_research: 研究方向
+
+# News and team building pages
+news_lead: DENOS Lab 的新闻、奖项与里程碑。
+news_earlier: 往期新闻
+all_news: ← 全部 DENOS Lab 新闻
+all_team_building: ← 全部团队活动
+team_building_lead: DENOS Lab 的聚餐、外出与庆祝活动，按时间由近及远排列。
+
+# Blog
+blog_lead: >-
+  实验室关于研究生学习、科研实践以及我们所构建系统的长篇文章。可按类别筛选，快速找到所需内容。
+blog_filter_label: 按类别筛选文章
+blog_all: 全部文章
+blog_read: 阅读文章 →
+blog_empty: 该类别下暂无文章。
+all_blog: ← 全部 DENOS Lab 博客文章
+
+# Profiles
+profile_biography: 个人简介
+profile_projects: 项目
+profile_publications: 论文
+profile_achievements: 成就
+profile_website: 个人网站
+profile_all: ← 全部团队成员
+profile_suffix: "。卡尔加里大学 DENOS Lab。"
+
+# Breadcrumbs
+crumb_news: 新闻
+crumb_blog: 博客
+crumb_team_building: 团队活动
+crumb_team: 团队

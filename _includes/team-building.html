@@ -1,5 +1,5 @@
 {% include team-building-list.html limit=5 %}
 
 <p class="news-more">
-  <a class="btn btn--ghost" href="{{ '/team-building/' | relative_url }}">{{ t.team_building_more }}</a>
+  <a class="btn btn--ghost" href="{{ t.home | append: 'team-building/' | relative_url }}">{{ t.team_building_more }}</a>
 </p>

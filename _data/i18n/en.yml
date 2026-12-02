@@ -127,3 +127,35 @@ project_all: ← All research projects
 # Breadcrumbs in JSON-LD
 crumb_home: Home
 crumb_research: Research
+
+# News and team building pages
+news_lead: Stories, awards, and milestones from DENOS Lab.
+news_earlier: Earlier news
+all_news: ← All DENOS Lab news
+all_team_building: ← All team building events
+team_building_lead: Lunches, outings, and celebrations from DENOS Lab, newest first.
+
+# Blog
+blog_lead: >-
+  Longer notes from the lab on graduate study, research practice, and the systems we build.
+  Filter by category to find what you need.
+blog_filter_label: Filter posts by category
+blog_all: All posts
+blog_read: Read the post →
+blog_empty: No posts in that category.
+all_blog: ← All DENOS Lab blog posts
+
+# Profiles
+profile_biography: Biography
+profile_projects: Projects
+profile_publications: Publications
+profile_achievements: Achievements
+profile_website: Website
+profile_all: ← All team members
+profile_suffix: ". DENOS Lab, University of Calgary."
+
+# Breadcrumbs
+crumb_news: News
+crumb_blog: Blog
+crumb_team_building: Team Building
+crumb_team: Team

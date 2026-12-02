@@ -46,6 +46,30 @@ sitemap: false
     <priority>0.6</priority>
   </url>
 {%- endfor %}
+{%- for m in site.team_zh %}
+  <url>
+    <loc>{{ m.url | absolute_url }}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+{%- endfor %}
+{%- for b in site.blog_zh %}
+  <url>
+    <loc>{{ b.url | absolute_url }}</loc>
+    {%- if b.date %}
+    <lastmod>{{ b.date | date_to_xmlschema }}</lastmod>
+    {%- endif %}
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+{%- endfor %}
+{%- for e in site.team_building_zh %}
+  <url>
+    <loc>{{ e.url | absolute_url }}</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+{%- endfor %}
 {%- for m in site.team %}
   <url>
     <loc>{{ m.url | absolute_url }}</loc>

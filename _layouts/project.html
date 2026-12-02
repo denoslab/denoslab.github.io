@@ -48,8 +48,14 @@ layout: page
   <h2 class="profile-heading">{{ t.project_researchers }}</h2>
   <ul class="project-people">
     {%- for m in roster %}
+    {%- assign member_url = m.url -%}
+    {%- if page.lang == 'zh' -%}
+      {%- assign zh_member = '/zh' | append: m.url -%}
+      {%- assign zh_hits = site.team_zh | where: "url", zh_member -%}
+      {%- if zh_hits.size > 0 -%}{%- assign member_url = zh_member -%}{%- endif -%}
+    {%- endif -%}
     <li class="project-person">
-      <a class="project-person-link" href="{{ m.url | relative_url }}">
+      <a class="project-person-link" href="{{ member_url | relative_url }}">
         <img class="project-person-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name | escape }}, DENOS Lab">
         <span class="project-person-info">
           <span class="project-person-name">{{ m.name }}</span>
@@ -108,7 +114,7 @@ layout: page
       <p class="pub-title">{{ pub.title }}</p>
       {%- if pub.authors %}<p class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
       {%- if pub.url %}
-      <p class="pub-links"><a href="{{ pub.url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
+      <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if page.lang == 'zh' and pub_first == '/' -%}{%- assign pub_url = '/zh' | append: pub.url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
       {%- endif %}
     </li>
     {%- endfor %}
@@ -120,6 +126,11 @@ layout: page
 {%- assign stories = '' | split: '' -%}
 {%- for story in src.news -%}
   {%- assign found = site.pages | where: "url", story -%}
+  {%- if page.lang == 'zh' -%}
+    {%- assign zh_story = '/zh' | append: story -%}
+    {%- assign zh_found = site.pages | where: "url", zh_story -%}
+    {%- if zh_found.size > 0 -%}{%- assign found = zh_found -%}{%- endif -%}
+  {%- endif -%}
   {%- assign stories = stories | concat: found -%}
 {%- endfor %}
 {%- if stories.size > 0 %}

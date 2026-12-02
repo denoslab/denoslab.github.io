@@ -1,5 +1,5 @@
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- comment -%} Explore links stay in the page's language where a translation exists. News and the blog are English only for now. {%- endcomment -%}
+{%- comment -%} Explore links stay in the page's language. {%- endcomment -%}
 {%- if page.lang == 'zh' -%}{%- assign zh_prefix = '/zh' -%}{%- else -%}{%- assign zh_prefix = '' -%}{%- endif -%}
 <footer class="site-footer">
   <div class="wrap footer-grid">
@@ -17,8 +17,8 @@
       <p class="footer-head">{{ t.footer_explore }}</p>
       <a href="{{ zh_prefix | append: '/#about' | relative_url }}">{{ t.footer_about }}</a>
       <a href="{{ zh_prefix | append: '/#research' | relative_url }}">{{ t.footer_research }}</a>
-      <a href="{{ '/news/' | relative_url }}">{{ t.footer_news }}</a>
-      <a href="{{ '/blog/' | relative_url }}">{{ t.footer_blog }}</a>
+      <a href="{{ zh_prefix | append: '/news/' | relative_url }}">{{ t.footer_news }}</a>
+      <a href="{{ zh_prefix | append: '/blog/' | relative_url }}">{{ t.footer_blog }}</a>
       <a href="{{ zh_prefix | append: '/team/' | relative_url }}">{{ t.footer_team }}</a>
       <a href="{{ zh_prefix | append: '/alumni/' | relative_url }}">{{ t.footer_alumni }}</a>
       <a href="{{ zh_prefix | append: '/#publications' | relative_url }}">{{ t.footer_publications }}</a>
