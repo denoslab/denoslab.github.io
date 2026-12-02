@@ -6,16 +6,16 @@
 - url: /news/2026-neurofus-lab-visit/
   image: /images/news/20261124-visit-neurofus-lab/neurofus-visit.jpg
   alt: Dr. Steve Drew and Yunkai Bao with members of the NeuroFUS Laboratory beside a transcranial focused ultrasound setup
-  alt_zh: "Steve Drew 博士与 Yunkai Bao 和 NeuroFUS Laboratory 成员站在一套经颅聚焦超声装置旁"
+  alt_zh: "Steve Drew 博士与 Yunkai Bao 和 NeuroFUS 实验室成员站在一套经颅聚焦超声装置旁"
   date: Nov 24, 2026
   title: DENOS Lab visits the NeuroFUS Laboratory to explore federated learning for brain research
-  title_zh: "DENOS Lab 参观 NeuroFUS Laboratory，探索联邦学习在脑科学研究中的应用"
+  title_zh: "DENOS Lab 参观 NeuroFUS 实验室，探索联邦学习在脑科学研究中的应用"
   text: >-
     Dr. Steve Drew and Yunkai Bao toured Dr. Samuel Pichardo's NeuroFUS Laboratory, which studies
     non-invasive brain modulation with transcranial focused ultrasound, and discussed how federated
     learning could let multi-site brain studies learn together while each site keeps its data.
   text_zh: >-
-    Steve Drew 博士与 Yunkai Bao 参观了 Samuel Pichardo 博士的 NeuroFUS Laboratory，该实验室利用经颅聚焦超声研究无创脑调控。双方探讨了联邦学习如何让多中心脑科学研究在各中心保留自身数据的同时实现共同学习。
+    Steve Drew 博士与 Yunkai Bao 参观了 Samuel Pichardo 博士的 NeuroFUS 实验室，该实验室利用经颅聚焦超声研究无创脑调控。双方探讨了联邦学习如何让多中心脑科学研究在各中心保留自身数据的同时实现共同学习。
 
 - url: /news/2026-jiajun-wu-phd-defense/
   image: /images/news/20261123-gerry-phd-defence/defense-committee.jpg
@@ -48,7 +48,7 @@
 - url: /news/2026-calgary-stroke-program-visit/
   image: /images/news/20261102-visit-bijoy/neurosciences-group.jpg
   alt: Researchers from the Calgary Stroke Program, DENOS Lab, and Dr. Bo Hu's visiting team from Wuhan under the Department of Neurosciences sign
-  alt_zh: "来自 Calgary Stroke Program、DENOS Lab 以及 Bo Hu 博士率领的武汉来访团队的研究人员站在神经科学系标牌下"
+  alt_zh: "来自卡尔加里卒中项目、DENOS Lab 以及 Bo Hu 博士率领的武汉来访团队的研究人员站在神经科学系标牌下"
   date: Nov 2, 2026
   title: Calgary and international stroke researchers look to federated learning to work across borders
   title_zh: "卡尔加里与国际卒中研究人员寄望联邦学习，推动跨境合作"
@@ -58,7 +58,7 @@
     data across countries, building on a Scientific Reports study in which federated analysis
     reproduced the AcT stroke trial without pooling patient records.
   text_zh: >-
-    Steve Drew 博士拜访了 Calgary Stroke Program 的 Bijoy Menon 博士团队，并与武汉协和医院的 Bo Hu 博士及其团队成员 Wu Qiu 博士会面，探讨跨国卒中数据的联邦化。此前一项发表于 Scientific Reports 的研究已通过联邦分析，在不汇集患者记录的情况下复现了 AcT 卒中试验。
+    Steve Drew 博士拜访了卡尔加里卒中项目的 Bijoy Menon 博士团队，并与武汉协和医院的 Bo Hu 博士及其团队成员 Wu Qiu 博士会面，探讨跨国卒中数据的联邦化。此前一项发表于 Scientific Reports 的研究已通过联邦分析，在不汇集患者记录的情况下复现了 AcT 卒中试验。
 
 - url: /news/2026-ieee-aiot/
   image: /images/news/20261016-ieee-aiot/aiot-2026-logo.jpg
@@ -170,17 +170,17 @@
 - url: /news/2026-future-or/
   image: /images/news/20260915-future-OR/IMG_8696.jpeg
   alt: Dr. Jessalyn Holodinsky with Calgary Emergency Medicine Data Lab and DENOS Lab members at the CEMDL booth at The Future of the OR
-  alt_zh: "Jessalyn Holodinsky 博士与 Calgary Emergency Medicine Data Lab 和 DENOS Lab 成员在 The Future of the OR 活动的 CEMDL 展位前"
+  alt_zh: "Jessalyn Holodinsky 博士与卡尔加里急诊医学数据实验室和 DENOS Lab 成员在 The Future of the OR 活动的 CEMDL 展位前"
   date: Sep 15, 2026
   title: Working with Calgary Emergency Medicine Data Lab to Showcase Our Research
-  title_zh: "携手 Calgary Emergency Medicine Data Lab 展示我们的研究成果"
+  title_zh: "携手卡尔加里急诊医学数据实验室展示我们的研究成果"
   text: >-
     Gerry Wu, Alexander Burn, and Samuel Wang joined the Calgary Emergency Medicine Data Lab,
     directed by Dr. Jessalyn Holodinsky, at the UCalgary Foothills Campus to show three systems the
     two labs are building together, the LENS role-aware multi-agent grader for clinical
     summaries, Priority-Conditioned Clinical Alignment, and the EDSim agentic simulator.
   text_zh: >-
-    Gerry Wu、Alexander Burn 与 Samuel Wang 和 Jessalyn Holodinsky 博士领导的 Calgary Emergency Medicine Data Lab 一起来到卡尔加里大学 Foothills 校区，展示两个实验室共同打造的三个系统，分别是面向临床摘要、具备角色感知能力的多智能体评分系统 LENS，优先级条件化临床对齐方法，以及智能体仿真平台 EDSim。
+    Gerry Wu、Alexander Burn 与 Samuel Wang 和 Jessalyn Holodinsky 博士领导的卡尔加里急诊医学数据实验室一起来到卡尔加里大学 Foothills 校区，展示两个实验室共同打造的三个系统，分别是面向临床摘要、具备角色感知能力的多智能体评分系统 LENS，优先级条件化临床对齐方法，以及智能体仿真平台 EDSim。
 
 - url: /news/2026-raj-visit/
   image: /images/news/20260831-raj-visit/raj-visit-20260831.jpg

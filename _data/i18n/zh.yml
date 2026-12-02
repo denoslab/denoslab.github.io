@@ -149,3 +149,12 @@ crumb_news: 新闻
 crumb_blog: 博客
 crumb_team_building: 团队活动
 crumb_team: 团队
+
+# Partner names
+partner_cemdl: 卡尔加里急诊医学数据实验室（CEMDL）
+partner_taih_title: 跨学科人工智能中心
+partner_taih: 跨学科人工智能中心（TAIH）
+partner_illidan: 密歇根大学智能数据分析（ILLIDAN）实验室
+partner_geo_name: 智能地理空间数据挖掘实验室
+partner_geo_sub: 卡尔加里大学
+partner_geo_title: 卡尔加里大学智能地理空间数据挖掘实验室

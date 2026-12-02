@@ -31,6 +31,6 @@ hero_class: event-figure--portrait
 
 {% include figure.html src="/images/news/20260928-quan-summit/gerry-wu-banff.jpg" alt="Gerry Wu 站在班夫艺术与创意中心的卡尔加里大学 Discovery Exchange Series 横幅前" caption="DENOS Lab 博士候选人 Gerry Wu 在班夫的 Discovery Exchange Series 横幅前。" class="event-figure--portrait" %}
 
-对 DENOS Lab 来说，这次峰会是一次近距离审视其健康研究所依赖的数据的机会。实验室研究分布式学习、智能体仿真与推理，而其中很大一部分工作如今都基于临床数据开展。Wu 参与构建了 [EDSim](/zh/projects/edsim/)，这是一个与 Holodinsky 博士领导的 Calgary Emergency Medicine Data Lab 合作开发的急诊科运营智能体仿真平台，本月早些时候两个实验室还[联合展示](/zh/news/2026-future-or/)了这项合作成果。Drew 博士领导的 [STARFISH](/zh/projects/starfish/) 让患者能够自主决定自己的健康数据如何共享以及如何获得报酬，实验室的[联邦学习研究](/zh/projects/federated-learning-edge-orchestration/)则探讨医院和各省如何从不允许离开本地的记录中共同学习。这个问题在班夫的日程上同样出现了。来自卡明医学院的报告人 Megan Harmon 在硕士论文中研究了一种联邦似然方法，让不同辖区无需跨境转移敏感的患者记录，就能共同分析健康数据。
+对 DENOS Lab 来说，这次峰会是一次近距离审视其健康研究所依赖的数据的机会。实验室研究分布式学习、智能体仿真与推理，而其中很大一部分工作如今都基于临床数据开展。Wu 参与构建了 [EDSim](/zh/projects/edsim/)，这是一个与 Holodinsky 博士领导的卡尔加里急诊医学数据实验室合作开发的急诊科运营智能体仿真平台，本月早些时候两个实验室还[联合展示](/zh/news/2026-future-or/)了这项合作成果。Drew 博士领导的 [STARFISH](/zh/projects/starfish/) 让患者能够自主决定自己的健康数据如何共享以及如何获得报酬，实验室的[联邦学习研究](/zh/projects/federated-learning-edge-orchestration/)则探讨医院和各省如何从不允许离开本地的记录中共同学习。这个问题在班夫的日程上同样出现了。来自卡明医学院的报告人 Megan Harmon 在硕士论文中研究了一种联邦似然方法，让不同辖区无需跨境转移敏感的患者记录，就能共同分析健康数据。
 
 Hude Quan 博士常说，每一个学生项目都应当达到可以发表的水平，峰会正是秉持这一精神打造的，研讨会结束时大家都写出了可运行的代码，研究设计诊所则让参与者带着更清晰的研究问题回家。DENOS Lab 回到卡尔加里，不仅结识了 CHI 的众多新同仁，也更深刻地认识到，健康数据的编码、验证与治理方式，决定了任何学习系统能够安全地用这些数据做什么。

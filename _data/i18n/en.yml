@@ -159,3 +159,12 @@ crumb_news: News
 crumb_blog: Blog
 crumb_team_building: Team Building
 crumb_team: Team
+
+# Partner names
+partner_cemdl: Calgary Emergency Medicine Data Lab (CEMDL)
+partner_taih_title: Transdisciplinary Artificial Intelligence Hub
+partner_taih: Transdisciplinary Artificial Intelligence Hub (TAIH)
+partner_illidan: Intelligent Data Analytics (ILLIDAN) Lab, University of Michigan
+partner_geo_name: Intelligent Geospatial Data Mining Lab
+partner_geo_sub: University of Calgary
+partner_geo_title: Intelligent Geospatial Data Mining Lab, University of Calgary
