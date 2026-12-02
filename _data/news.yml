@@ -3,6 +3,20 @@
 # _includes/news-card.html. `url` is a site path unless `external: true`.
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
+- url: /news/2026-hossein-khademsohi-phd-defense/
+  image: /images/news/20261126-hossein-phd-defence/defense-committee.jpg
+  alt: Hossein KhademSohi smiling beside Dr. Steve Drew and lab members after his PhD defense, with remote examiners on Zoom behind them
+  alt_zh: "Hossein KhademSohi 博士论文答辩后面带微笑，身旁是 Steve Drew 博士与实验室成员，身后是 Zoom 上的远程考官"
+  date: Nov 26, 2026
+  title: Hossein KhademSohi successfully defends his PhD thesis
+  title_zh: "Hossein KhademSohi 顺利通过博士论文答辩"
+  text: >-
+    Hossein KhademSohi defended his thesis on efficient client contribution evaluation in heterogeneous
+    federated learning, from SelfXit, which learns early exits without labels, to FedOwen and SNOWFL,
+    which let measured contribution decide who trains and at which model size.
+  text_zh: >-
+    Hossein KhademSohi 的博士论文研究异构联邦学习中高效的客户端贡献度评估，从无需标注即可学习提前退出的 SelfXit，到让实测贡献度决定由谁训练、训练何种规模模型的 FedOwen 与 SNOWFL。
+
 - url: /news/2026-neurofus-lab-visit/
   image: /images/news/20261124-visit-neurofus-lab/neurofus-visit.jpg
   alt: Dr. Steve Drew and Yunkai Bao with members of the NeuroFUS Laboratory beside a transcranial focused ultrasound setup
