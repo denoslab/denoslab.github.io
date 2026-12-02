@@ -1,3 +1,6 @@
+{%- assign src_url = page.url | remove_first: '/zh' -%}
+{%- assign src = site.projects | where: "url", src_url | first -%}
+{%- assign links = page.links | default: src.links -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -6,25 +9,25 @@
       "@type": "ResearchProject",
       "@id": "{{ page.url | absolute_url }}#project",
       "name": {{ page.title | strip_newlines | strip | jsonify }},
-      {%- if page.short_name %}
-      "alternateName": {{ page.short_name | jsonify }},
+      {%- if src.short_name %}
+      "alternateName": {{ src.short_name | jsonify }},
       {%- endif %}
       {%- if page.description %}
       "description": {{ page.description | strip_newlines | strip | jsonify }},
       {%- endif %}
       "url": "{{ page.url | absolute_url }}",
-      {%- if page.logo %}
-      "image": "{{ page.logo | absolute_url }}",
+      {%- if src.logo %}
+      "image": "{{ src.logo | absolute_url }}",
       {%- endif %}
-      {%- if page.links %}
+      {%- if links %}
       "sameAs": [
-        {%- for link in page.links %}{% if link.url contains 'http' %}"{{ link.url }}"{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}
+        {%- for link in links %}{% if link.url contains 'http' %}"{{ link.url }}"{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}
       ],
       {%- endif %}
-      {%- if page.people %}
+      {%- if src.people %}
       "member": [
         {%- assign roster = '' | split: '' -%}
-        {%- for person in page.people -%}
+        {%- for person in src.people -%}
           {%- assign found = site.team | where: "url", person -%}
           {%- assign roster = roster | concat: found -%}
         {%- endfor -%}
@@ -43,7 +46,7 @@
       {%- if page.description %}
       "description": {{ page.description | strip_newlines | strip | jsonify }},
       {%- endif %}
-      "inLanguage": "en-CA",
+      "inLanguage": {{ t.html_lang | jsonify }},
       "isPartOf": { "@id": "{{ '/#website' | absolute_url }}" },
       "about": { "@id": "{{ page.url | absolute_url }}#project" },
       "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" }
@@ -52,8 +55,8 @@
       "@type": "BreadcrumbList",
       "@id": "{{ page.url | absolute_url }}#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
-        { "@type": "ListItem", "position": 2, "name": "Research", "item": "{{ '/#research' | absolute_url }}" },
+        { "@type": "ListItem", "position": 1, "name": {{ t.crumb_home | jsonify }}, "item": "{{ t.home | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ t.crumb_research | jsonify }}, "item": "{{ t.home | append: '#research' | absolute_url }}" },
         { "@type": "ListItem", "position": 3, "name": {{ page.title | strip_newlines | strip | jsonify }} }
       ]
     },

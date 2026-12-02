@@ -3,12 +3,17 @@ layout: profile
 name: Bart Maciszewski
 last_name: Maciszewski
 title: PhD Student in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程博士研究生"
 picture: /images/profile/bart-maciszewski.jpg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Data Science Lead at Imperial Oil
+  <br/>
+summary_zh: |
+  <br/>
+  Imperial Oil 数据科学负责人
   <br/>
 projects:
   - name: "LLMs for data engineering"

@@ -3,6 +3,7 @@ layout: profile
 name: Axel Sanchez
 last_name: Sanchez
 title: Undergraduate Intern, University of Calgary
+title_zh: "卡尔加里大学本科实习生"
 picture: /images/profile/axel-sanchez.jpg
 category: 8
 badges: [intern]

@@ -1,33 +1,36 @@
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- comment -%} Explore links stay in the page's language where a translation exists. News and the blog are English only for now. {%- endcomment -%}
+{%- if page.lang == 'zh' -%}{%- assign zh_prefix = '/zh' -%}{%- else -%}{%- assign zh_prefix = '' -%}{%- endif -%}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <p class="footer-name">DENOS Lab</p>
-      <p class="footer-sub">Distributed Learning and Orchestration</p>
-      <p class="footer-sub">Schulich School of Engineering, University of Calgary</p>
+      <p class="footer-sub">{{ t.footer_sub }}</p>
+      <p class="footer-sub">{{ t.footer_school }}</p>
     </div>
     <div class="footer-col">
-      <p class="footer-head">Contact</p>
-      <span>ICT 539, University of Calgary</span>
+      <p class="footer-head">{{ t.footer_contact }}</p>
+      <span>{{ t.footer_room }}</span>
       <span>2500 University Dr NW, Calgary, AB</span>
     </div>
     <div class="footer-col">
-      <p class="footer-head">Explore</p>
-      <a href="{{ '/#about' | relative_url }}">About the lab</a>
-      <a href="{{ '/#research' | relative_url }}">Research</a>
-      <a href="{{ '/news/' | relative_url }}">News</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
-      <a href="{{ '/team/' | relative_url }}">Team</a>
-      <a href="{{ '/alumni/' | relative_url }}">Alumni</a>
-      <a href="{{ '/#publications' | relative_url }}">Selected publications</a>
+      <p class="footer-head">{{ t.footer_explore }}</p>
+      <a href="{{ zh_prefix | append: '/#about' | relative_url }}">{{ t.footer_about }}</a>
+      <a href="{{ zh_prefix | append: '/#research' | relative_url }}">{{ t.footer_research }}</a>
+      <a href="{{ '/news/' | relative_url }}">{{ t.footer_news }}</a>
+      <a href="{{ '/blog/' | relative_url }}">{{ t.footer_blog }}</a>
+      <a href="{{ zh_prefix | append: '/team/' | relative_url }}">{{ t.footer_team }}</a>
+      <a href="{{ zh_prefix | append: '/alumni/' | relative_url }}">{{ t.footer_alumni }}</a>
+      <a href="{{ zh_prefix | append: '/#publications' | relative_url }}">{{ t.footer_publications }}</a>
     </div>
     <div class="footer-col">
-      <p class="footer-head">Links</p>
+      <p class="footer-head">{{ t.footer_links }}</p>
       <a href="https://github.com/DENOSlab/" target="_blank" rel="noopener">GitHub</a>
       <a href="https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="https://profiles.ucalgary.ca/steve-drew" target="_blank" rel="noopener">UCalgary Profile</a>
+      <a href="https://profiles.ucalgary.ca/steve-drew" target="_blank" rel="noopener">{{ t.footer_profile }}</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2015-2026 DENOS Lab. All rights reserved.</span>
+    <span>{{ t.footer_rights }}</span>
   </div>
 </footer>

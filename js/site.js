@@ -39,7 +39,7 @@ $(document).ready(function() {
     function setOpen(open) {
       $nav.toggleClass('nav-open', open)
       $toggle.attr('aria-expanded', String(open))
-      $toggle.attr('aria-label', open ? 'Close menu' : 'Open menu')
+      $toggle.attr('aria-label', open ? ($toggle.data('label-close') || 'Close menu') : ($toggle.data('label-open') || 'Open menu'))
       $drawer.attr('aria-hidden', String(!open))
     }
 

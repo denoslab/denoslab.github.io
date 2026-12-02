@@ -1,0 +1,129 @@
+# Interface strings for English pages. Every key here has a twin in zh.yml.
+# Layouts and includes read them as `t.<key>`, where `t` is
+# site.data.i18n[page.lang], defaulting to this file when a page has no `lang`.
+# Long passages (intro, join) are Markdown or inline HTML.
+
+# Locale
+html_lang: en-CA
+og_locale: en_CA
+home: /
+# The switch shown on an English page points at the Chinese twin.
+switch_label: 中文
+switch_lang: zh-Hans
+switch_title: 切换到简体中文
+
+# Home page head
+home_title: DENOS Lab | Distributed Learning and Orchestration | University of Calgary
+home_description: The Distributed Learning and Orchestration (DENOS) Lab at the University of Calgary, led by Dr. Steve Drew, builds intelligent and privacy-preserving systems for distributed learning, agentic simulation and reasoning across cloud-edge infrastructures, with applications in health informatics and trustworthy AI.
+home_keywords: DENOS Lab, Steve Drew, University of Calgary, Schulich School of Engineering, distributed learning, agentic simulation, reasoning, edge computing, federated learning, large language model agents, blockchain, health informatics, trustworthy AI
+home_og_title: DENOS Lab at the University of Calgary
+home_og_description: Distributed Learning and Orchestration (DENOS) Lab, led by Dr. Steve Drew at the University of Calgary. Research on distributed learning, agentic simulation and reasoning.
+home_h1: DENOS Lab, the Distributed Learning and Orchestration Lab at the University of Calgary
+logo_alt_home: Distributed Learning and Orchestration (DENOS) Lab, University of Calgary
+logo_alt: DENOS Lab, University of Calgary
+logo_alt_og: DENOS Lab logo
+default_description: DENOS Lab at the University of Calgary, led by Dr. Steve Drew.
+
+# Menu button
+menu_open: Open menu
+menu_close: Close menu
+submenu_suffix: " sections"
+
+# Home section titles
+section_about: About the lab
+section_news: News
+section_research: Research
+section_team: Team
+section_team_building: Team Building
+section_partnerships: Partnerships
+section_publications: Selected Publications
+section_calendar: Calendar
+
+# About
+intro: >-
+  The Distributed Learning and Orchestration (DENOS) Lab at the University of Calgary was founded
+  in 2021 by Dr. Steve Drew, Associate Professor in the Department of Electrical and Software
+  Engineering. We work on distributed learning, agentic simulation and reasoning, building
+  intelligent and privacy-preserving systems that span cloud-edge infrastructures.
+join_title: Join the lab
+join_text: >-
+  We are currently recruiting motivated PhD students in Agentic AI,
+  distributed systems, and AI&nbsp;+&nbsp;Health. We will only consider candidates applying to the PhD program or
+  planning to pursue a PhD after an MSc program.
+join_profile: Supervisor profile
+join_apply: How to apply
+
+# News and team building
+news_note: ""
+news_more: More news →
+read_story: Read the story →
+team_building_more: More team building →
+view_photos: View photos →
+
+# Research
+research_lead: >-
+  DENOS Lab pursues resilient and privacy-preserving systems for
+  distributed learning, agentic simulation and reasoning. Six flagship directions
+  anchor our current work.
+project_details: Project details →
+
+# Team groups
+team_director: Director
+team_postdocs: Postdoctoral Researchers
+team_phds: PhD Students
+team_mscs: MSc Students
+team_undergrad: Undergraduate &amp; Interns
+team_visitors: Visitors
+team_alumni: Alumni
+team_friends: Friends
+meet_alumni: Meet our alumni →
+
+# Partnerships, publications, calendar
+partnerships_lead: We collaborate across disciplines and institutions to move our research into practice.
+publications_lead: >-
+  Selected work from DENOS Lab over the last five years on federated learning, edge computing,
+  trustworthy AI, and health informatics. The full and up-to-date list is on Google Scholar.
+publications_scholar: View all publications on Google Scholar
+calendar_lead: Statutory holidays and key dates for the 2026 academic year in Canada.
+calendar_alt: Canada 2026 calendar
+calendar_caption: Canada · 2026
+
+# Footer
+footer_sub: Distributed Learning and Orchestration
+footer_school: Schulich School of Engineering, University of Calgary
+footer_contact: Contact
+footer_room: ICT 539, University of Calgary
+footer_explore: Explore
+footer_about: About the lab
+footer_research: Research
+footer_news: News
+footer_blog: Blog
+footer_team: Team
+footer_alumni: Alumni
+footer_publications: Selected publications
+footer_links: Links
+footer_profile: UCalgary Profile
+footer_rights: "&copy; 2015-2026 DENOS Lab. All rights reserved."
+
+# Sub-page header links
+back_home: ← Back to home
+back_research: ← Back to research
+back_news: ← Back to news
+back_blog: ← Back to blog
+back_team: ← Back to team
+back_team_building: ← Back to team building
+
+# Project pages
+project_overview: Overview
+project_researchers: Researchers
+project_capstone: Sponsored capstone teams
+project_capstone_alt: capstone team
+project_collaborators: Collaborators
+project_publications: Publications
+project_news: In the news
+project_paper: paper
+project_all: ← All research projects
+
+# Breadcrumbs in JSON-LD
+crumb_home: Home
+crumb_research: Research

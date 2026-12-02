@@ -3,6 +3,7 @@ layout: profile
 name: Dr. Vincent Michalski
 last_name: Michalski
 title: Postdoctoral Researcher, University of Calgary
+title_zh: "卡尔加里大学博士后研究员"
 picture: /images/profile/vincent-michalski.jpg
 category: 5
 badges: [phd, paper-accepted]
@@ -11,6 +12,11 @@ summary: |
   <br/>
   <br/>
   Find Vincent on [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ).
+summary_zh: |
+  Vincent Michalski 博士是 DENOS Lab 的博士后研究员，研究方向为表征学习与推理。
+  <br/>
+  <br/>
+  欢迎访问 Vincent 的 [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)。
 links:
   scholar: https://scholar.google.com/citations?user=9BGzHdUAAAAJ
 publications:

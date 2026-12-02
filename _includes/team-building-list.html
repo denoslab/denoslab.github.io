@@ -1,3 +1,4 @@
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
 {%- assign events = site.team_building | sort: "date" | reverse -%}
 {%- assign event_limit = include.limit | default: events.size -%}
 {% for event in events limit: event_limit %}
@@ -6,7 +7,7 @@
   <div class="news-feature-body">
     <span class="news-date">{{ event.display_date }}</span>
     <h3 class="news-feature-title">{{ event.title }}</h3>
-    <span class="news-feature-cta">View photos →</span>
+    <span class="news-feature-cta">{{ t.view_photos }}</span>
   </div>
 </a>
 {% endfor %}

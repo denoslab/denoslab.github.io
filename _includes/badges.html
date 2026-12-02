@@ -5,6 +5,7 @@
   order. `implies` entries are granted here rather than in every member file.
 {%- endcomment -%}
 {%- assign m = include.member -%}
+{%- assign badge_key = 'label_' | append: page.lang -%}
 {%- assign owned = m.badges | join: ' ' -%}
 {%- for b in site.data.badges -%}
   {%- if b.implies and m.badges contains b.id -%}
@@ -16,7 +17,7 @@
 <span class="badges">
 {%- for b in site.data.badges -%}
 {%- if owned contains b.id -%}
-<span class="badge" style="--badge-light: {{ b.light }}; --badge-deep: {{ b.deep }}; color: {{ b.ink }}" role="img" aria-label="{{ b.label }}" title="{{ b.label }}"><svg class="badge-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#bdg-{{ b.id }}"/></svg></span>
+<span class="badge" style="--badge-light: {{ b.light }}; --badge-deep: {{ b.deep }}; color: {{ b.ink }}" role="img" aria-label="{{ b[badge_key] | default: b.label }}" title="{{ b[badge_key] | default: b.label }}"><svg class="badge-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#bdg-{{ b.id }}"/></svg></span>
 {%- endif -%}
 {%- endfor -%}
 </span>

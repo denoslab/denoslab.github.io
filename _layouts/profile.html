@@ -1,3 +1,4 @@
+{%- include i18n.html -%}
 <!DOCTYPE html>
 <html lang="en-CA">
   <head>
@@ -75,7 +76,10 @@
         <a class="subheader-brand" href="{{ '/' | relative_url }}">
           <img src="{{ '/images/denos-lab-logo.png' | relative_url }}" alt="DENOS Lab, University of Calgary">
         </a>
-        <a class="subheader-back" href="{{ '/team/' | relative_url }}">← Back to team</a>
+        <div class="subheader-actions">
+        <a class="subheader-back" href="{{ '/team/' | relative_url }}">{{ t.back_team }}</a>
+        {% include lang-switch.html class="subheader-lang" %}
+        </div>
       </div>
     </header>
 

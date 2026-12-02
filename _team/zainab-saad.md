@@ -3,12 +3,17 @@ layout: profile
 name: Zainab Saad
 last_name: Saad
 title: Master Student in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程硕士研究生"
 picture: /images/profile/zainab-saad.jpeg
 category: 2
 badges: [msc, paper-accepted]
 summary: |
   <br/>
   Large Language Model Application, Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  大语言模型应用、联邦学习
   <br/>
 projects:
   - name: "Carbon-aware container orchestration"

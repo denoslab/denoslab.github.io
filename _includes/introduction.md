@@ -1,1 +1,0 @@
-The Distributed Learning and Orchestration (DENOS) Lab at the University of Calgary was founded in 2021 by Dr. Steve Drew, Associate Professor in the Department of Electrical and Software Engineering. We work on distributed learning, agentic simulation and reasoning, building intelligent and privacy-preserving systems that span cloud-edge infrastructures.

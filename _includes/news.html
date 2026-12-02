@@ -1,5 +1,6 @@
-{% include news-recent.html limit=5 %}
+{% if t.news_note != '' %}<p class="section-lead">{{ t.news_note }}</p>
+{% endif %}{% include news-recent.html limit=5 %}
 
 <p class="news-more">
-  <a class="btn btn--ghost" href="{{ '/news/' | relative_url }}">More news →</a>
+  <a class="btn btn--ghost" href="{{ '/news/' | relative_url }}">{{ t.news_more }}</a>
 </p>

@@ -1,0 +1,19 @@
+---
+layout: page
+lang: zh
+title: 校友
+seo_title: 校友 | DENOS Lab，卡尔加里大学
+permalink: /zh/alumni/
+description: 卡尔加里大学 DENOS Lab 的历届学生、实习生与研究人员，他们曾与 Steve Drew 博士一起从事分布式学习、智能体仿真与推理研究。
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  DENOS Lab 在卡尔加里大学的历届学生、实习生与研究人员。点击姓名，可了解他们在实验室期间的工作、项目与论文。个人主页目前以英文呈现，部分校友仅列出姓名与照片。
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

@@ -1,0 +1,12 @@
+{%- comment -%} Alternate-language links for the head. Needs i18n.html first. {%- endcomment -%}
+{%- if has_twin %}
+    {%- if lang == 'zh' %}
+    <link rel="alternate" hreflang="en" href="{{ twin | absolute_url }}" />
+    <link rel="alternate" hreflang="zh-Hans" href="{{ page.url | absolute_url }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ twin | absolute_url }}" />
+    {%- else %}
+    <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}" />
+    <link rel="alternate" hreflang="zh-Hans" href="{{ twin | absolute_url }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}" />
+    {%- endif %}
+{%- endif %}

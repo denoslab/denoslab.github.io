@@ -16,6 +16,12 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  # Simplified Chinese twins of _projects, served at /zh/projects/:name/.
+  # Each holds only translated text; the project layout reads everything else
+  # from the English original with the same file name.
+  projects_zh:
+    output: true
+    permalink: /zh/projects/:name/
   team:
     output: true
     permalink: /team/:name/

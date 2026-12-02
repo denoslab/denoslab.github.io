@@ -3,12 +3,16 @@ layout: profile
 name: Fan Dong
 last_name: Dong
 title: Master Student 2022 - 2024.
+title_zh: "硕士研究生，2022–2024"
 picture: /images/profile/fan-dong.jpg
 category: 8
 badges: [msc, paper-accepted]
 summary: |
   <br/>
   Federated Learning
+summary_zh: |
+  <br/>
+  联邦学习
 links:
   scholar: https://scholar.google.com/citations?user=oEXMEtIAAAAJ&hl=en
   linkedin: https://www.linkedin.com/in/fan-dong-1203b9147/

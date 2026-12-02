@@ -1,33 +1,36 @@
+{%- include i18n.html -%}
+{%- assign label_key = 'label_' | append: lang -%}
 <!DOCTYPE html>
-<html lang="en-CA">
+<html lang="{{ t.html_lang }}">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DENOS Lab | Distributed Learning and Orchestration | University of Calgary</title>
-    <link rel="canonical" href="{{ '/' | absolute_url }}" />
+    <title>{{ t.home_title }}</title>
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+{% include hreflang.html %}
     <meta name="author" content="Steve Drew" />
-    <meta name="description" content="The Distributed Learning and Orchestration (DENOS) Lab at the University of Calgary, led by Dr. Steve Drew, builds intelligent and privacy-preserving systems for distributed learning, agentic simulation and reasoning across cloud-edge infrastructures, with applications in health informatics and trustworthy AI." />
-    <meta name="keywords" content="DENOS Lab, Steve Drew, University of Calgary, Schulich School of Engineering, distributed learning, agentic simulation, reasoning, edge computing, federated learning, large language model agents, blockchain, health informatics, trustworthy AI" />
+    <meta name="description" content="{{ t.home_description }}" />
+    <meta name="keywords" content="{{ t.home_keywords }}" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DENOS Lab" />
-    <meta property="og:locale" content="en_CA" />
-    <meta property="og:title" content="DENOS Lab at the University of Calgary" />
-    <meta property="og:description" content="Distributed Learning and Orchestration (DENOS) Lab, led by Dr. Steve Drew at the University of Calgary. Research on distributed learning, agentic simulation and reasoning." />
-    <meta property="og:url" content="{{ '/' | absolute_url }}" />
+    <meta property="og:locale" content="{{ t.og_locale }}" />
+    <meta property="og:title" content="{{ t.home_og_title }}" />
+    <meta property="og:description" content="{{ t.home_og_description }}" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta property="og:image" content="{{ '/images/og-image.png' | absolute_url }}" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="DENOS Lab logo" />
+    <meta property="og:image:alt" content="{{ t.logo_alt_og }}" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="DENOS Lab at the University of Calgary" />
-    <meta name="twitter:description" content="Distributed Learning and Orchestration (DENOS) Lab, led by Dr. Steve Drew at the University of Calgary. Research on distributed learning, agentic simulation and reasoning." />
+    <meta name="twitter:title" content="{{ t.home_og_title }}" />
+    <meta name="twitter:description" content="{{ t.home_og_description }}" />
     <meta name="twitter:image" content="{{ '/images/og-image.png' | absolute_url }}" />
-    <meta name="twitter:image:alt" content="DENOS Lab logo" />
+    <meta name="twitter:image:alt" content="{{ t.logo_alt_og }}" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,41 +61,40 @@
     <!-- Navigation: logo and menu share one row, menu collapses to a drawer on small screens -->
     <nav class="navbar" id="site-nav">
       <div class="wrap navbar-inner">
-        <a class="navbar-brand" href="{{ '/' | relative_url }}">
-          <img src="{{ '/images/denos-lab-logo.png' | relative_url }}" alt="Distributed Learning and Orchestration (DENOS) Lab, University of Calgary">
+        <a class="navbar-brand" href="{{ t.home | relative_url }}">
+          <img src="{{ '/images/denos-lab-logo.png' | relative_url }}" alt="{{ t.logo_alt_home }}">
         </a>
         <ul class="navbar-list">
-          {% for item in site.data.nav %}<li class="navbar-item{% if item.children %} navbar-item--has-menu{% endif %}"><a class="navbar-link" href="{% if item.url %}{{ item.url | relative_url }}{% else %}#{{ item.id }}{% endif %}"{% if item.children %} aria-haspopup="true"{% endif %}>{{ item.label }}</a>{% if item.children %}
-            <ul class="navbar-submenu" aria-label="{{ item.label }} sections">
-              {% for child in item.children %}<li><a class="navbar-submenu-link" href="{% if child.url %}{{ child.url | relative_url }}{% else %}#{{ child.id }}{% endif %}">{{ child.label }}</a></li>
+          {% for item in site.data.nav %}{% assign label = item[label_key] | default: item.label %}<li class="navbar-item{% if item.children %} navbar-item--has-menu{% endif %}"><a class="navbar-link" href="{% if item.url %}{{ item.url | relative_url }}{% else %}#{{ item.id }}{% endif %}"{% if item.children %} aria-haspopup="true"{% endif %}>{{ label }}</a>{% if item.children %}
+            <ul class="navbar-submenu" aria-label="{{ label }}{{ t.submenu_suffix }}">
+              {% for child in item.children %}<li><a class="navbar-submenu-link" href="{% if child.url %}{{ child.url | relative_url }}{% else %}#{{ child.id }}{% endif %}">{{ child[label_key] | default: child.label }}</a></li>
               {% endfor %}
             </ul>{% endif %}</li>
-          {% endfor %}
+          {% endfor %}<li class="navbar-item navbar-item--lang">{% include lang-switch.html class="navbar-lang" %}</li>
         </ul>
-        <button class="navbar-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav-drawer">
+        <button class="navbar-toggle" type="button" aria-label="{{ t.menu_open }}" data-label-open="{{ t.menu_open }}" data-label-close="{{ t.menu_close }}" aria-expanded="false" aria-controls="site-nav-drawer">
           <span></span><span></span><span></span>
         </button>
       </div>
       <div class="navbar-drawer" id="site-nav-drawer" aria-hidden="true">
-        {% for item in site.data.nav %}<a class="navbar-drawer-link" href="{% if item.url %}{{ item.url | relative_url }}{% else %}#{{ item.id }}{% endif %}">{{ item.label }}</a>
-        {% for child in item.children %}<a class="navbar-drawer-link navbar-drawer-link--sub" href="{% if child.url %}{{ child.url | relative_url }}{% else %}#{{ child.id }}{% endif %}">{{ child.label }}</a>
-        {% endfor %}{% endfor %}
+        {% for item in site.data.nav %}<a class="navbar-drawer-link" href="{% if item.url %}{{ item.url | relative_url }}{% else %}#{{ item.id }}{% endif %}">{{ item[label_key] | default: item.label }}</a>
+        {% for child in item.children %}<a class="navbar-drawer-link navbar-drawer-link--sub" href="{% if child.url %}{{ child.url | relative_url }}{% else %}#{{ child.id }}{% endif %}">{{ child[label_key] | default: child.label }}</a>
+        {% endfor %}{% endfor %}{% include lang-switch.html class="navbar-drawer-link navbar-drawer-link--lang" %}
       </div>
     </nav>
 
     <main>
 
-      <h1 class="visually-hidden">DENOS Lab, the Distributed Learning and Orchestration Lab at the University of Calgary</h1>
+      <h1 class="visually-hidden">{{ t.home_h1 }}</h1>
 
       <!-- About -->
       <section class="section" id="about">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">About the lab</h2>
+            <h2 class="section-title">{{ t.section_about }}</h2>
           </div>
           <div class="copy">
-            {% capture introduction %}{% include introduction.md %}{% endcapture %}
-            {{ introduction | markdownify }}
+            {{ t.intro | markdownify }}
           </div>
           {% include join.html %}
         </div>
@@ -102,7 +104,7 @@
       <section class="section section--alt" id="news">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">News</h2>
+            <h2 class="section-title">{{ t.section_news }}</h2>
           </div>
           {% include news.html %}
         </div>
@@ -112,7 +114,7 @@
       <section class="section" id="research">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Research</h2>
+            <h2 class="section-title">{{ t.section_research }}</h2>
           </div>
           {% include research.html %}
         </div>
@@ -122,7 +124,7 @@
       <section class="section" id="team">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Team</h2>
+            <h2 class="section-title">{{ t.section_team }}</h2>
           </div>
 
           {% include team-list.html heading_level="h3" link_alumni=true %}
@@ -133,7 +135,7 @@
       <section class="section section--alt" id="team-building">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Team Building</h2>
+            <h2 class="section-title">{{ t.section_team_building }}</h2>
           </div>
           {% include team-building.html %}
         </div>
@@ -143,7 +145,7 @@
       <section class="section" id="partnerships">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Partnerships</h2>
+            <h2 class="section-title">{{ t.section_partnerships }}</h2>
           </div>
           {% include partnerships.html %}
         </div>
@@ -153,7 +155,7 @@
       <section class="section section--alt" id="publications">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Selected Publications</h2>
+            <h2 class="section-title">{{ t.section_publications }}</h2>
           </div>
           {% include publications.html %}
         </div>
@@ -163,7 +165,7 @@
       <section class="section" id="calendar">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">Calendar</h2>
+            <h2 class="section-title">{{ t.section_calendar }}</h2>
           </div>
           {% include calendar.html %}
         </div>

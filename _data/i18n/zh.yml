@@ -1,0 +1,120 @@
+# Interface strings for Simplified Chinese pages (`lang: zh`). Every key here
+# has a twin in en.yml. Names of people, venues, and paper titles stay in
+# English, as do postal addresses.
+
+# Locale
+html_lang: zh-Hans
+og_locale: zh_CN
+home: /zh/
+# The switch shown on a Chinese page points back at the English original.
+switch_label: English
+switch_lang: en
+switch_title: Switch to English
+
+# Home page head
+home_title: DENOS Lab | 分布式学习与编排实验室 | 卡尔加里大学
+home_description: 卡尔加里大学分布式学习与编排实验室（DENOS Lab）由 Steve Drew 博士领导，面向分布式学习、智能体仿真与推理，构建横跨云边基础设施的智能化、隐私保护系统，并应用于健康信息学与可信人工智能。
+home_keywords: DENOS Lab, Steve Drew, 卡尔加里大学, 舒立克工程学院, 分布式学习, 智能体仿真, 推理, 边缘计算, 联邦学习, 大语言模型智能体, 区块链, 健康信息学, 可信人工智能
+home_og_title: 卡尔加里大学 DENOS Lab
+home_og_description: 卡尔加里大学分布式学习与编排实验室（DENOS Lab），由 Steve Drew 博士领导，研究分布式学习、智能体仿真与推理。
+home_h1: DENOS Lab，卡尔加里大学分布式学习与编排实验室
+logo_alt_home: 卡尔加里大学分布式学习与编排实验室（DENOS Lab）
+logo_alt: 卡尔加里大学 DENOS Lab
+logo_alt_og: DENOS Lab 标志
+default_description: 卡尔加里大学 DENOS Lab，由 Steve Drew 博士领导。
+
+# Menu button
+menu_open: 打开菜单
+menu_close: 关闭菜单
+submenu_suffix: 栏目
+
+# Home section titles
+section_about: 关于实验室
+section_news: 新闻
+section_research: 研究方向
+section_team: 团队
+section_team_building: 团队活动
+section_partnerships: 合作伙伴
+section_publications: 代表性论文
+section_calendar: 日历
+
+# About
+intro: >-
+  卡尔加里大学分布式学习与编排实验室（DENOS Lab）由电气与软件工程系副教授 Steve Drew 博士于 2021 年创立。我们专注于分布式学习、智能体仿真与推理，构建横跨云边基础设施的智能化、隐私保护系统。
+join_title: 加入我们
+join_text: >-
+  实验室正在招收对智能体 AI、分布式系统以及 AI&nbsp;+&nbsp;医疗健康方向充满热情的博士研究生。我们只考虑申请博士项目，或计划在硕士毕业后继续攻读博士学位的候选人。
+join_profile: 导师主页
+join_apply: 申请指南
+
+# News and team building
+news_note: 新闻报道目前以英文发布。
+news_more: 更多新闻 →
+read_story: 阅读全文 →
+team_building_more: 更多团队活动 →
+view_photos: 查看照片 →
+
+# Research
+research_lead: >-
+  DENOS Lab 致力于为分布式学习、智能体仿真与推理构建高韧性、保护隐私的系统。以下六个旗舰方向构成了我们当前研究的核心。
+project_details: 项目详情 →
+
+# Team groups
+team_director: 实验室主任
+team_postdocs: 博士后研究员
+team_phds: 博士研究生
+team_mscs: 硕士研究生
+team_undergrad: 本科生与实习生
+team_visitors: 访问学者
+team_alumni: 校友
+team_friends: 朋友
+meet_alumni: 认识我们的校友 →
+
+# Partnerships, publications, calendar
+partnerships_lead: 我们跨越学科与机构开展合作，推动研究成果走向实际应用。
+publications_lead: >-
+  以下是 DENOS Lab 近五年在联邦学习、边缘计算、可信人工智能与健康信息学方向的代表性成果。完整且最新的论文列表请见 Google Scholar。
+publications_scholar: 在 Google Scholar 查看全部论文
+calendar_lead: 2026 学年加拿大法定节假日与重要日期。
+calendar_alt: 2026 年加拿大日历
+calendar_caption: 加拿大 · 2026
+
+# Footer
+footer_sub: 分布式学习与编排实验室
+footer_school: 卡尔加里大学舒立克工程学院
+footer_contact: 联系我们
+footer_room: 卡尔加里大学 ICT 539
+footer_explore: 浏览
+footer_about: 关于实验室
+footer_research: 研究方向
+footer_news: 新闻
+footer_blog: 博客
+footer_team: 团队
+footer_alumni: 校友
+footer_publications: 代表性论文
+footer_links: 链接
+footer_profile: 卡尔加里大学个人主页
+footer_rights: "&copy; 2015-2026 DENOS Lab 版权所有。"
+
+# Sub-page header links
+back_home: ← 返回首页
+back_research: ← 返回研究方向
+back_news: ← 返回新闻
+back_blog: ← 返回博客
+back_team: ← 返回团队
+back_team_building: ← 返回团队活动
+
+# Project pages
+project_overview: 概述
+project_researchers: 研究人员
+project_capstone: 赞助的毕业设计团队
+project_capstone_alt: 毕业设计团队
+project_collaborators: 合作者
+project_publications: 论文
+project_news: 相关新闻
+project_paper: 论文
+project_all: ← 全部研究项目
+
+# Breadcrumbs in JSON-LD
+crumb_home: 首页
+crumb_research: 研究方向

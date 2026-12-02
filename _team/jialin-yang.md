@@ -3,12 +3,17 @@ layout: profile
 name: Jialin Yang
 last_name: Yang
 title: PhD Student in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程博士研究生"
 picture: /images/profile/Jialin-Yang.jpg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Large Language Model Application, Knowledge Distillation, Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  大语言模型应用、知识蒸馏、联邦学习
   <br/>
 links:
   scholar: https://scholar.google.com/citations?user=yJUkQHAAAAAJ&hl=en

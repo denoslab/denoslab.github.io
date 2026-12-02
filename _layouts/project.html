@@ -1,16 +1,29 @@
 ---
 layout: page
 ---
+{%- comment -%}
+  A Chinese project page (_projects_zh, lang: zh) carries only translated text:
+  title, card_description, description, lead, links, collaborators, and the body.
+  Everything shared with the English original, the logo, people, capstone teams,
+  publications, and news, is read from that original, `src`, so it is never
+  copied twice.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign src_url = page.url | remove_first: '/zh' -%}
+{%- assign src = site.projects | where: "url", src_url | first -%}
+{%- assign links = page.links | default: src.links -%}
+{%- assign collaborators = page.collaborators | default: src.collaborators -%}
+{%- assign role_key = 'title_' | append: page.lang -%}
 <div class="project-head">
-  {%- if page.logo %}
-  <img class="project-logo{% if page.logo_class %} {{ page.logo_class }}{% endif %}" src="{{ page.logo | relative_url }}" alt="{{ page.logo_alt | default: page.title | escape }}">
+  {%- if src.logo %}
+  <img class="project-logo{% if src.logo_class %} {{ src.logo_class }}{% endif %}" src="{{ src.logo | relative_url }}" alt="{{ src.logo_alt | default: page.title | escape }}">
   {%- endif %}
   <div class="project-ident">
-    {%- if page.short_name %}<p class="project-tag">{{ page.short_name }}</p>{% endif %}
+    {%- if src.short_name %}<p class="project-tag">{{ src.short_name }}</p>{% endif %}
     {%- if page.lead %}<p class="project-lead">{{ page.lead }}</p>{% endif %}
-    {%- if page.links %}
+    {%- if links %}
     <p class="project-links">
-      {%- for link in page.links %}<a href="{{ link.url | relative_url }}"{% if link.url contains 'http' %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{% endfor %}
+      {%- for link in links %}<a href="{{ link.url | relative_url }}"{% if link.url contains 'http' %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{% endfor %}
     </p>
     {%- endif %}
   </div>
@@ -19,20 +32,20 @@ layout: page
 {%- assign body = content | strip %}
 {%- if body != '' %}
 <section class="profile-section">
-  <h2 class="profile-heading">Overview</h2>
+  <h2 class="profile-heading">{{ t.project_overview }}</h2>
   <div class="profile-body">{{ content }}</div>
 </section>
 {%- endif %}
 
-{%- if page.people %}
+{%- if src.people %}
 {%- assign roster = '' | split: '' -%}
-{%- for person in page.people -%}
+{%- for person in src.people -%}
   {%- assign found = site.team | where: "url", person -%}
   {%- assign roster = roster | concat: found -%}
 {%- endfor %}
 {%- if roster.size > 0 %}
 <section class="profile-section">
-  <h2 class="profile-heading">Researchers</h2>
+  <h2 class="profile-heading">{{ t.project_researchers }}</h2>
   <ul class="project-people">
     {%- for m in roster %}
     <li class="project-person">
@@ -40,7 +53,7 @@ layout: page
         <img class="project-person-photo" loading="lazy" decoding="async" src="{{ m.picture | relative_url }}" alt="{{ m.name | escape }}, DENOS Lab">
         <span class="project-person-info">
           <span class="project-person-name">{{ m.name }}</span>
-          <span class="project-person-role">{{ m.title | strip_html | strip_newlines | strip }}</span>
+          <span class="project-person-role">{{ m[role_key] | default: m.title | strip_html | strip_newlines | strip }}</span>
         </span>
       </a>
     </li>
@@ -50,17 +63,17 @@ layout: page
 {%- endif %}
 {%- endif %}
 
-{%- if page.capstone_teams %}
+{%- if src.capstone_teams %}
 <section class="profile-section">
-  <h2 class="profile-heading">Sponsored capstone teams</h2>
-  {%- assign teams = page.capstone_teams | sort: 'year' | reverse %}
+  <h2 class="profile-heading">{{ t.project_capstone }}</h2>
+  {%- assign teams = src.capstone_teams | sort: 'year' | reverse %}
   {%- for team in teams %}
   <h3 class="capstone-year">{{ team.year }}</h3>
   <ul class="project-people">
     {%- for student in team.students %}
     <li class="project-person">
       <span class="project-person-link project-person-link--static">
-        <img class="project-person-photo" loading="lazy" decoding="async" src="{{ student.photo | relative_url }}" alt="{{ student.name | escape }}, EDSim capstone team {{ team.year }}">
+        <img class="project-person-photo" loading="lazy" decoding="async" src="{{ student.photo | relative_url }}" alt="{{ student.name | escape }}, {{ src.short_name }} {{ t.project_capstone_alt }} {{ team.year }}">
         <span class="project-person-info">
           <span class="project-person-name">{{ student.name }}</span>
           {%- if student.role %}<span class="project-person-role">{{ student.role }}</span>{% endif %}
@@ -73,29 +86,29 @@ layout: page
 </section>
 {%- endif %}
 
-{%- if page.collaborators %}
+{%- if collaborators %}
 <section class="profile-section">
-  <h2 class="profile-heading">Collaborators</h2>
+  <h2 class="profile-heading">{{ t.project_collaborators }}</h2>
   <ul class="profile-achievements">
-    {%- for item in page.collaborators %}
+    {%- for item in collaborators %}
     <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
     {%- endfor %}
   </ul>
 </section>
 {%- endif %}
 
-{%- if page.publications %}
+{%- if src.publications %}
 <section class="profile-section">
-  <h2 class="profile-heading">Publications</h2>
+  <h2 class="profile-heading">{{ t.project_publications }}</h2>
   <ul class="pub-list">
-    {%- for pub in page.publications %}
+    {%- for pub in src.publications %}
     <li class="pub-item">
       {%- if pub.venue %}<span class="pub-venue">{{ pub.venue }}</span>{% endif %}
       {%- if pub.year %}<span class="pub-year">{{ pub.year }}</span>{% endif %}
       <p class="pub-title">{{ pub.title }}</p>
       {%- if pub.authors %}<p class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
       {%- if pub.url %}
-      <p class="pub-links"><a href="{{ pub.url }}" target="_blank" rel="noopener">paper</a></p>
+      <p class="pub-links"><a href="{{ pub.url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
       {%- endif %}
     </li>
     {%- endfor %}
@@ -103,15 +116,15 @@ layout: page
 </section>
 {%- endif %}
 
-{%- if page.news %}
+{%- if src.news %}
 {%- assign stories = '' | split: '' -%}
-{%- for story in page.news -%}
+{%- for story in src.news -%}
   {%- assign found = site.pages | where: "url", story -%}
   {%- assign stories = stories | concat: found -%}
 {%- endfor %}
 {%- if stories.size > 0 %}
 <section class="profile-section">
-  <h2 class="profile-heading">In the news</h2>
+  <h2 class="profile-heading">{{ t.project_news }}</h2>
   <ul class="project-news">
     {%- for s in stories %}
     <li>
@@ -124,4 +137,4 @@ layout: page
 {%- endif %}
 {%- endif %}
 
-<p class="profile-back"><a href="{{ '/#research' | relative_url }}">← All research projects</a></p>
+<p class="profile-back"><a href="{{ t.home | append: '#research' | relative_url }}">{{ t.project_all }}</a></p>
