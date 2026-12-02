@@ -10,7 +10,7 @@
       {%- if page.description %}
       "description": {{ page.description | strip_newlines | strip | jsonify }},
       {%- endif %}
-      "inLanguage": "en-CA",
+      "inLanguage": {{ t.html_lang | jsonify }},
       "isPartOf": { "@id": "{{ '/#website' | absolute_url }}" },
       "about": { "@id": "{{ '/#organization' | absolute_url }}" },
       "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" }
@@ -19,7 +19,7 @@
       "@type": "BreadcrumbList",
       "@id": "{{ page.url | absolute_url }}#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 1, "name": {{ t.crumb_home | jsonify }}, "item": "{{ t.home | absolute_url }}" },
         { "@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }} }
       ]
     },

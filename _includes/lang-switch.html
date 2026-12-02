@@ -1,0 +1,2 @@
+{%- comment -%} The language switch link. Pass `class`. Needs i18n.html first. {%- endcomment -%}
+<a class="{{ include.class }}" href="{{ twin | relative_url }}" hreflang="{{ t.switch_lang }}" lang="{{ t.switch_lang }}" title="{{ t.switch_title }}">{{ t.switch_label }}</a>

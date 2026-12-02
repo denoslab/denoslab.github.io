@@ -3,12 +3,16 @@ layout: profile
 name: Swaleh Zaidi
 last_name: Zaidi
 title: Summer Intern, 2025
+title_zh: "暑期实习生，2025"
 picture: /images/profile/swaleh-zaidi.jpeg
 category: 8
 badges: [intern, paper-accepted]
 summary: |
   <br/>
   Main contributor of [Dual-stage Patient Chart Summarization](https://ieeexplore.ieee.org/document/11416170)
+summary_zh: |
+  <br/>
+  [双阶段患者病历摘要](https://ieeexplore.ieee.org/document/11416170)的主要贡献者
 projects:
   - name: "Dual-stage patient chart summarization"
     url: "https://ieeexplore.ieee.org/document/11416170"

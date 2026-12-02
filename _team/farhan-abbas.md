@@ -3,12 +3,16 @@ layout: profile
 name: Farhan Abbas
 last_name: Abbas
 title: Summer Intern, 2026
+title_zh: "暑期实习生，2026"
 picture: /images/profile/farhan-abbas.jpg
 category: 8
 badges: [intern, paper-accepted]
 summary: |
   <br/>
   Software developer of [Starfish-FL](https://github.com/denoslab/starfish-fl)
+summary_zh: |
+  <br/>
+  [Starfish-FL](https://github.com/denoslab/starfish-fl) 软件开发者
 projects:
   - name: "Starfish-FL"
     url: "https://github.com/denoslab/starfish-fl"

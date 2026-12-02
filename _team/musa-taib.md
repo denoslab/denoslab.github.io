@@ -3,12 +3,17 @@ layout: profile
 name: Musa Taib
 last_name: Taib
 title: Incoming PhD Student (starting January 2027), Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程准博士研究生，2027 年 1 月入学"
 picture: /images/profile/musa-taib.jpg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Secure Agentic AI, Privacy-Preserving Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  安全智能体 AI、隐私保护联邦学习
   <br/>
 projects:
   - name: "Secure deployment of agentic AI"

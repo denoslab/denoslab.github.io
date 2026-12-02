@@ -10,6 +10,8 @@ DENOS Lab was founded in 2021 by Dr. Steve Drew, Associate Professor in the Depa
 
 Canonical site: {{ '/' | absolute_url }}
 
+The whole site is also published in Simplified Chinese under {{ '/zh/' | absolute_url }}, where every page sits at /zh followed by its English path.
+
 ## Research
 {% assign projects = site.projects | sort: 'order' -%}
 {% for p in projects %}
@@ -20,7 +22,7 @@ Canonical site: {{ '/' | absolute_url }}
 ## News
 {% assign events = site.pages | where: "layout", "event" | sort: "date" | reverse -%}
 {% for p in events -%}
-{% if p.url contains '/news/' %}
+{% if p.url contains '/news/' and p.lang != 'zh' %}
 - [{{ p.title }}]({{ p.url | absolute_url }}){% if p.date %} ({{ p.date | date: "%B %-d, %Y" }}){% endif %}{% if p.description %}: {{ p.description }}{% endif %}
 {%- endif -%}
 {%- endfor %}

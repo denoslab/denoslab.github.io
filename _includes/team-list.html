@@ -1,4 +1,6 @@
 {%- assign hl = include.heading_level | default: 'h3' -%}
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- if page.lang == 'zh' -%}{%- assign alumni_url = '/zh/alumni/' -%}{%- else -%}{%- assign alumni_url = '/alumni/' -%}{%- endif -%}
 {% include badge-sprite.html %}
 {%- assign director  = site.team | where_exp: "m", "m.category == 0" | sort: "last_name" -%}
 {%- assign postdocs  = site.team | where_exp: "m", "m.category == 5" | sort: "last_name" -%}
@@ -10,52 +12,52 @@
 {%- assign friends   = site.team | where_exp: "m", "m.category == 9" | sort: "last_name" -%}
 
 {% if director.size > 0 %}
-  <{{ hl }} class="subhead">Director</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_director }}</{{ hl }}>
   <div class="team-grid team-grid--lead">
     {% for member in director %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if postdocs.size > 0 %}
-  <{{ hl }} class="subhead">Postdoctoral Researchers</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_postdocs }}</{{ hl }}>
   <div class="team-grid team-grid--lead">
     {% for member in postdocs %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if phds.size > 0 %}
-  <{{ hl }} class="subhead">PhD Students</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_phds }}</{{ hl }}>
   <div class="team-grid">
     {% for member in phds %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if mscs.size > 0 %}
-  <{{ hl }} class="subhead">MSc Students</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_mscs }}</{{ hl }}>
   <div class="team-grid">
     {% for member in mscs %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if undergrad.size > 0 %}
-  <{{ hl }} class="subhead">Undergraduate &amp; Interns</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_undergrad }}</{{ hl }}>
   <div class="team-grid">
     {% for member in undergrad %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if visitors.size > 0 %}
-  <{{ hl }} class="subhead">Visitors</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_visitors }}</{{ hl }}>
   <div class="team-grid">
     {% for member in visitors %}{% include team-card.html member=member %}{% endfor %}
   </div>
 {% endif %}
 
 {% if alumni.size > 0 or site.data.alumni.size > 0 %}
-  <{{ hl }} class="subhead">Alumni</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_alumni }}</{{ hl }}>
   {% if include.link_alumni %}
   <p class="news-more">
-    <a class="btn btn--ghost" href="{{ '/alumni/' | relative_url }}">Meet our alumni →</a>
+    <a class="btn btn--ghost" href="{{ alumni_url | relative_url }}">{{ t.meet_alumni }}</a>
   </p>
   {% else %}
   <div class="team-grid">
@@ -66,7 +68,7 @@
 {% endif %}
 
 {% if friends.size > 0 %}
-  <{{ hl }} class="subhead">Friends</{{ hl }}>
+  <{{ hl }} class="subhead">{{ t.team_friends }}</{{ hl }}>
   <div class="team-grid">
     {% for member in friends %}{% include team-card.html member=member %}{% endfor %}
   </div>

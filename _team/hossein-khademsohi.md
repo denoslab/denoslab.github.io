@@ -3,12 +3,17 @@ layout: profile
 name: Hossein KhademSohi
 last_name: KhademSohi
 title: PhD Candidate in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程博士候选人"
 picture: /images/profile/Hossein.jpeg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  联邦学习
   <br/>
 links:
   scholar: https://scholar.google.com/citations?user=AswAhh0AAAAJ&hl=en

@@ -3,12 +3,16 @@ layout: profile
 name: Ali Abbasi
 last_name: Abbasi
 title: Master Student 2022 - 2024. PhD Student at the University of Southern California
+title_zh: "硕士研究生，2022–2024，现为南加州大学博士研究生"
 picture: /images/profile/ali-abbasi.jpeg
 category: 8
 badges: [msc, phd, paper-accepted]
 summary: |
   <br/>
   Federated Learning
+summary_zh: |
+  <br/>
+  联邦学习
 links:
   scholar: https://scholar.google.com/citations?user=dGanmhUAAAAJ&hl=en
   website: https://aliabbasi7798.github.io/aliabbasi/

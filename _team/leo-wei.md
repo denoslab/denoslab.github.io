@@ -3,12 +3,16 @@ layout: profile
 name: Leo Wei
 last_name: Wei
 title: 'Master Student 2023 - 2025. AI Technical Lead at <a href="https://www.citizenrelations.com/en/" target="_blank" rel="noopener">Citizen Relations</a>'
+title_zh: "硕士研究生，2023–2025，现任 <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a> AI 技术负责人"
 picture: /images/profile/leo-wei.jpeg
 category: 8
 badges: [msc, paper-accepted]
 summary: |
   <br/>
   Federated Learning for Supply Chain Demand Forecasting
+summary_zh: |
+  <br/>
+  面向供应链需求预测的联邦学习
 links:
   linkedin: https://www.linkedin.com/in/leo-wei/
 projects:

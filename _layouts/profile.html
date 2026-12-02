@@ -1,13 +1,28 @@
+{%- include i18n.html -%}
+{%- comment -%}
+  A Chinese profile (_team_zh, lang: zh) carries only the translated biography,
+  projects, and achievements. Everything else, the name, photo, badges, links,
+  category, and publications, and the title_zh and summary_zh fields, is read
+  from the English member file `m` with the same name.
+{%- endcomment -%}
+{%- assign m_url = page.url | remove_first: '/zh' -%}
+{%- assign m = site.team | where: "url", m_url | first -%}
+{%- assign role_key = 'title_' | append: page.lang -%}
+{%- assign summary_key = 'summary_' | append: page.lang -%}
+{%- assign member_summary = m[summary_key] | default: m.summary -%}
+{%- assign member_projects = page.projects | default: m.projects -%}
+{%- assign member_achievements = page.achievements | default: m.achievements -%}
+{%- if lang == 'zh' -%}{%- assign team_url = '/zh/team/' -%}{%- assign name_sep = '，' -%}{%- else -%}{%- assign team_url = '/team/' -%}{%- assign name_sep = ', ' -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="en-CA">
+<html lang="{{ t.html_lang }}">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    {%- assign role = page.title | strip_newlines | strip -%}
-    {%- assign short_role = role | split: ',' | first | strip -%}
+    {%- assign role = m[role_key] | default: m.title | strip_newlines | strip -%}
+    {%- assign short_role = role | strip_html | split: ',' | first | split: '，' | first | strip -%}
     {%- assign body_text = content | strip_html | normalize_whitespace | strip -%}
-    {%- assign summary_text = page.summary | markdownify | strip_html | normalize_whitespace | strip -%}
-    {%- assign ident = page.name | append: ', ' | append: role | append: '. DENOS Lab, University of Calgary.' -%}
+    {%- assign summary_text = member_summary | markdownify | strip_html | normalize_whitespace | strip -%}
+    {%- assign ident = m.name | append: name_sep | append: role | strip_html | append: t.profile_suffix -%}
     {%- if page.description -%}
       {%- assign meta_desc = page.description | normalize_whitespace | strip -%}
     {%- elsif body_text != '' -%}
@@ -22,35 +37,34 @@
     {%- else -%}
       {%- assign meta_desc = ident -%}
     {%- endif -%}
-    <title>{{ page.name }} | {{ short_role }} | DENOS Lab</title>
+    <title>{{ m.name }} | {{ short_role }} | DENOS Lab</title>
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
-    <meta name="author" content="{{ page.name | escape }}" />
+{% include hreflang.html %}
+    <meta name="author" content="{{ m.name | escape }}" />
     <meta name="description" content="{{ meta_desc | escape }}" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="DENOS Lab" />
-    <meta property="og:locale" content="en_CA" />
-    <meta property="og:title" content="{{ page.name | escape }} | DENOS Lab" />
+    <meta property="og:locale" content="{{ t.og_locale }}" />
+    <meta property="og:title" content="{{ m.name | escape }} | DENOS Lab" />
     <meta property="og:description" content="{{ meta_desc | escape }}" />
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
-    <meta property="og:image" content="{{ page.picture | absolute_url }}" />
-    <meta property="og:image:alt" content="{{ page.name | escape }}" />
-    <meta property="profile:first_name" content="{{ page.name | remove: 'Dr. ' | split: ' ' | first | escape }}" />
-    <meta property="profile:last_name" content="{{ page.last_name | escape }}" />
+    <meta property="og:image" content="{{ m.picture | absolute_url }}" />
+    <meta property="og:image:alt" content="{{ m.name | escape }}" />
+    <meta property="profile:first_name" content="{{ m.name | remove: 'Dr. ' | split: ' ' | first | escape }}" />
+    <meta property="profile:last_name" content="{{ m.last_name | escape }}" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="{{ page.name | escape }} | DENOS Lab" />
+    <meta name="twitter:title" content="{{ m.name | escape }} | DENOS Lab" />
     <meta name="twitter:description" content="{{ meta_desc | escape }}" />
-    <meta name="twitter:image" content="{{ page.picture | absolute_url }}" />
-    <meta name="twitter:image:alt" content="{{ page.name | escape }}" />
+    <meta name="twitter:image" content="{{ m.picture | absolute_url }}" />
+    <meta name="twitter:image:alt" content="{{ m.name | escape }}" />
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/css/fonts.css' | relative_url }}">
 
     <!-- CSS -->
     <link rel="stylesheet" href="{{ '/dist/css/normalize.css' | relative_url }}">
@@ -72,10 +86,13 @@
     <!-- Sub-page header -->
     <header class="subheader">
       <div class="wrap subheader-inner">
-        <a class="subheader-brand" href="{{ '/' | relative_url }}">
-          <img src="{{ '/images/denos-lab-logo.png' | relative_url }}" alt="DENOS Lab, University of Calgary">
+        <a class="subheader-brand" href="{{ t.home | relative_url }}">
+          <img src="{{ '/images/denos-lab-logo.png' | relative_url }}" alt="{{ t.logo_alt }}">
         </a>
-        <a class="subheader-back" href="{{ '/team/' | relative_url }}">← Back to team</a>
+        <div class="subheader-actions">
+        <a class="subheader-back" href="{{ team_url | relative_url }}">{{ t.back_team }}</a>
+        {% include lang-switch.html class="subheader-lang" %}
+        </div>
       </div>
     </header>
 
@@ -85,20 +102,20 @@
 
           {% include badge-sprite.html %}
           <header class="profile-head">
-            <img class="profile-photo" src="{{ page.picture | relative_url }}" alt="{{ page.name }}, {{ short_role | escape }}, DENOS Lab">
+            <img class="profile-photo" src="{{ m.picture | relative_url }}" alt="{{ m.name }}, {{ short_role | escape }}, DENOS Lab">
             <div class="profile-ident">
-              <h1 class="profile-name">{{ page.name }}{% include badges.html member=page %}</h1>
-              <p class="profile-role">{{ page.title }}</p>
-              {%- if page.summary and page.category != 0 and page.category != 5 %}
-              <p class="profile-focus">{{ page.summary | markdownify | strip_html | strip }}</p>
+              <h1 class="profile-name">{{ m.name }}{% include badges.html member=m %}</h1>
+              <p class="profile-role">{{ role }}</p>
+              {%- if member_summary and m.category != 0 and m.category != 5 %}
+              <p class="profile-focus">{{ member_summary | markdownify | strip_html | strip }}</p>
               {%- endif %}
-              {%- if page.links %}
+              {%- if m.links %}
               <p class="profile-links">
-                {%- if page.links.scholar %}<a href="{{ page.links.scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
-                {%- if page.links.orcid %}<a href="{{ page.links.orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
-                {%- if page.links.github %}<a href="{{ page.links.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
-                {%- if page.links.website %}<a href="{{ page.links.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
-                {%- if page.links.linkedin %}<a href="{{ page.links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+                {%- if m.links.scholar %}<a href="{{ m.links.scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
+                {%- if m.links.orcid %}<a href="{{ m.links.orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
+                {%- if m.links.github %}<a href="{{ m.links.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+                {%- if m.links.website %}<a href="{{ m.links.website }}" target="_blank" rel="noopener">{{ t.profile_website }}</a>{% endif %}
+                {%- if m.links.linkedin %}<a href="{{ m.links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
               </p>
               {%- endif %}
             </div>
@@ -107,21 +124,21 @@
           {%- assign body = content | strip -%}
           {%- if body != '' %}
           <section class="profile-section">
-            <h2 class="profile-heading">Biography</h2>
+            <h2 class="profile-heading">{{ t.profile_biography }}</h2>
             <div class="profile-body">{{ content }}</div>
           </section>
-          {%- elsif page.summary and page.category == 0 or page.category == 5 %}
+          {%- elsif member_summary and m.category == 0 or m.category == 5 %}
           <section class="profile-section">
-            <h2 class="profile-heading">Biography</h2>
-            <div class="profile-body">{{ page.summary | markdownify }}</div>
+            <h2 class="profile-heading">{{ t.profile_biography }}</h2>
+            <div class="profile-body">{{ member_summary | markdownify }}</div>
           </section>
           {%- endif %}
 
-          {%- if page.projects %}
+          {%- if member_projects %}
           <section class="profile-section">
-            <h2 class="profile-heading">Projects</h2>
+            <h2 class="profile-heading">{{ t.profile_projects }}</h2>
             <ul class="profile-projects">
-              {%- for project in page.projects %}
+              {%- for project in member_projects %}
               <li class="profile-project">
                 <h3 class="profile-project-name">{%- if project.url %}<a href="{{ project.url }}"{% if project.url contains 'http' %} target="_blank" rel="noopener"{% endif %}>{{ project.name }}</a>{% else %}{{ project.name }}{% endif %}</h3>
                 {%- if project.description %}<p>{{ project.description }}</p>{% endif %}
@@ -131,18 +148,18 @@
           </section>
           {%- endif %}
 
-          {%- if page.publications %}
+          {%- if m.publications %}
           <section class="profile-section">
-            <h2 class="profile-heading">Publications</h2>
+            <h2 class="profile-heading">{{ t.profile_publications }}</h2>
             <ul class="pub-list">
-              {%- for pub in page.publications %}
+              {%- for pub in m.publications %}
               <li class="pub-item">
                 {%- if pub.venue %}<span class="pub-venue">{{ pub.venue }}</span>{% endif %}
                 {%- if pub.year %}<span class="pub-year">{{ pub.year }}</span>{% endif %}
                 <p class="pub-title">{{ pub.title }}</p>
                 {%- if pub.authors %}<p class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
                 {%- if pub.url %}
-                <p class="pub-links"><a href="{{ pub.url }}" target="_blank" rel="noopener">paper</a></p>
+                <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if page.lang == 'zh' and pub_first == '/' -%}{%- assign pub_url = '/zh' | append: pub.url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
                 {%- endif %}
               </li>
               {%- endfor %}
@@ -150,18 +167,18 @@
           </section>
           {%- endif %}
 
-          {%- if page.achievements %}
+          {%- if member_achievements %}
           <section class="profile-section">
-            <h2 class="profile-heading">Achievements</h2>
+            <h2 class="profile-heading">{{ t.profile_achievements }}</h2>
             <ul class="profile-achievements">
-              {%- for item in page.achievements %}
+              {%- for item in member_achievements %}
               <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
               {%- endfor %}
             </ul>
           </section>
           {%- endif %}
 
-          <p class="profile-back"><a href="{{ '/team/' | relative_url }}">← All team members</a></p>
+          <p class="profile-back"><a href="{{ team_url | relative_url }}">{{ t.profile_all }}</a></p>
 
         </div>
       </section>

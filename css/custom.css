@@ -27,6 +27,15 @@
   --font-serif:  "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
+/* Simplified Chinese pages keep the Latin faces for names and terms and fall
+   back to the system CJK faces for Chinese text. No web font is loaded for it,
+   since a CJK web font is several megabytes. */
+html[lang="zh-Hans"] {
+  --font-sans:   "Inter Tight", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", monospace;
+  --font-serif:  "Source Serif 4", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
+}
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
@@ -160,6 +169,26 @@ strong, b { font-weight: 600; }
 .subheader-brand img { height: 6.3rem; width: auto; display: block; }
 .subheader-back { font-size: 1.35rem; font-weight: 500; color: var(--navy); white-space: nowrap; }
 .subheader-back:hover { color: var(--gold-deep); }
+.subheader-actions { display: flex; align-items: center; gap: 1.6rem; }
+
+/* Language switch. A small outlined pill, in the sub-page header, at the end
+   of the home page menu, and as the last row of the mobile drawer. */
+.subheader-lang,
+.navbar-lang {
+  display: inline-block;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--navy);
+  padding: .7rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.subheader-lang:hover,
+.navbar-lang:hover { color: var(--navy-900); border-color: var(--gold); }
+.navbar-item--lang { margin-left: .8rem; }
+.navbar-drawer-link--lang { color: var(--navy); font-weight: 500; }
 
 /* Navbar ------------------------------------------------------------------ */
 .navbar {

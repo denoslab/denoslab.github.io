@@ -1,12 +1,20 @@
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
 {%- assign events = site.team_building | sort: "date" | reverse -%}
 {%- assign event_limit = include.limit | default: events.size -%}
 {% for event in events limit: event_limit %}
-<a class="news-feature" href="{{ event.url | relative_url }}">
-  <img loading="lazy" decoding="async" class="news-feature-img" src="{{ event.images | first | relative_url }}" alt="{{ event.title }}">
+{%- comment -%} English events own the order and photos. A Chinese page takes the title, date, and link from the _team_building_zh twin when there is one. {%- endcomment -%}
+{%- assign te = event -%}
+{%- if page.lang == 'zh' -%}
+  {%- assign zh_url = '/zh' | append: event.url -%}
+  {%- assign zh_event = site.team_building_zh | where: "url", zh_url | first -%}
+  {%- if zh_event -%}{%- assign te = zh_event -%}{%- endif -%}
+{%- endif %}
+<a class="news-feature" href="{{ te.url | relative_url }}">
+  <img loading="lazy" decoding="async" class="news-feature-img" src="{{ event.images | first | relative_url }}" alt="{{ te.title }}">
   <div class="news-feature-body">
-    <span class="news-date">{{ event.display_date }}</span>
-    <h3 class="news-feature-title">{{ event.title }}</h3>
-    <span class="news-feature-cta">View photos →</span>
+    <span class="news-date">{{ te.display_date }}</span>
+    <h3 class="news-feature-title">{{ te.title }}</h3>
+    <span class="news-feature-cta">{{ t.view_photos }}</span>
   </div>
 </a>
 {% endfor %}

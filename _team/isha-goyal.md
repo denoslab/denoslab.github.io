@@ -3,12 +3,16 @@ layout: profile
 name: Isha Goyal
 last_name: Goyal
 title: Women in Science and Engineering (WISE) Intern, Summer 2026
+title_zh: "女性科学与工程（WISE）实习生，2026 年夏"
 picture: /images/profile/isha-goyal.jpg
 category: 8
 badges: [intern]
 summary: |
   <br/>
   High School Graduate, Renert School
+summary_zh: |
+  <br/>
+  Renert School 高中毕业生
 projects:
   - name: "CardiCare"
     url: "/news/2026-isha-wise/"

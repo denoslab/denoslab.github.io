@@ -1,19 +1,24 @@
 <p class="section-lead">
-  DENOS Lab pursues resilient and privacy-preserving systems for
-  distributed learning, agentic simulation and reasoning. Six flagship directions
-  anchor our current work.
+  {{ t.research_lead }}
 </p>
 
 <div class="research-grid">
 {% assign projects = site.projects | sort: 'order' %}
 {% for p in projects %}
+  {%- comment -%} English projects own the order and logo. On a Chinese page the text comes from the projects_zh twin at /zh + the same URL, when one exists. {%- endcomment -%}
+  {%- assign tp = p -%}
+  {%- if lang == 'zh' -%}
+    {%- assign zh_url = '/zh' | append: p.url -%}
+    {%- assign zh_doc = site.projects_zh | where: "url", zh_url | first -%}
+    {%- if zh_doc -%}{%- assign tp = zh_doc -%}{%- endif -%}
+  {%- endif %}
   <article class="research-card">
-    {% if p.logo %}<img loading="lazy" decoding="async" class="research-logo{% if p.logo_class %} {{ p.logo_class }}{% endif %}" src="{{ p.logo | relative_url }}" alt="{{ p.logo_alt | default: p.title | escape }}">{% endif %}
-    <h3 class="research-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-    <p>{{ p.card_description }}</p>
-    {% assign card_links = p.links | where: "card", true %}
+    {% if p.logo %}<img loading="lazy" decoding="async" class="research-logo{% if p.logo_class %} {{ p.logo_class }}{% endif %}" src="{{ p.logo | relative_url }}" alt="{{ p.logo_alt | default: tp.title | escape }}">{% endif %}
+    <h3 class="research-title"><a href="{{ tp.url | relative_url }}">{{ tp.title }}</a></h3>
+    <p>{{ tp.card_description }}</p>
+    {% assign card_links = tp.links | default: p.links | where: "card", true %}
     <p class="research-links">
-      <a href="{{ p.url | relative_url }}">Project details →</a>
+      <a href="{{ tp.url | relative_url }}">{{ t.project_details }}</a>
       {% for link in card_links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} →</a>
       {% endfor %}
     </p>

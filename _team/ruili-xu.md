@@ -3,12 +3,17 @@ layout: profile
 name: Ruili Xu
 last_name: Xu
 title: Incoming MSc Student, Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程准硕士研究生"
 picture: /images/profile/ruili-xu.jpg
 category: 2
 badges: [intern, msc]
 summary: |
   <br/>
   Agentic Simulation, LLM Agents, Wildfire Evacuation
+  <br/>
+summary_zh: |
+  <br/>
+  智能体仿真、LLM 智能体、野火疏散
   <br/>
 links:
   website: https://vimisthebest.org/

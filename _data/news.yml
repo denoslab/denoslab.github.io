@@ -6,212 +6,289 @@
 - url: /news/2026-neurofus-lab-visit/
   image: /images/news/20261124-visit-neurofus-lab/neurofus-visit.jpg
   alt: Dr. Steve Drew and Yunkai Bao with members of the NeuroFUS Laboratory beside a transcranial focused ultrasound setup
+  alt_zh: "Steve Drew 博士与 Yunkai Bao 和 NeuroFUS 实验室成员站在一套经颅聚焦超声装置旁"
   date: Nov 24, 2026
   title: DENOS Lab visits the NeuroFUS Laboratory to explore federated learning for brain research
+  title_zh: "DENOS Lab 参观 NeuroFUS 实验室，探索联邦学习在脑科学研究中的应用"
   text: >-
     Dr. Steve Drew and Yunkai Bao toured Dr. Samuel Pichardo's NeuroFUS Laboratory, which studies
     non-invasive brain modulation with transcranial focused ultrasound, and discussed how federated
     learning could let multi-site brain studies learn together while each site keeps its data.
+  text_zh: >-
+    Steve Drew 博士与 Yunkai Bao 参观了 Samuel Pichardo 博士的 NeuroFUS 实验室，该实验室利用经颅聚焦超声研究无创脑调控。双方探讨了联邦学习如何让多中心脑科学研究在各中心保留自身数据的同时实现共同学习。
 
 - url: /news/2026-jiajun-wu-phd-defense/
   image: /images/news/20261123-gerry-phd-defence/defense-committee.jpg
   alt: Jiajun Wu giving a thumbs up beside Dr. Steve Drew and the examining committee after his PhD defense
+  alt_zh: "Jiajun Wu 博士论文答辩后竖起大拇指，身旁是 Steve Drew 博士和答辩委员会成员"
   date: Nov 23, 2026
   title: Jiajun Wu successfully defends his PhD thesis
+  title_zh: "Jiajun Wu 顺利通过博士论文答辩"
   text: >-
     Jiajun Wu defended his thesis on budget-aware federated learning for Internet of Things devices,
     from FedLE and FedSlack, which keep training going as battery-limited devices drop out, to
     FL-MAESTRO and LegitOnEdge, which keep the model reliable on the device that serves it.
+  text_zh: >-
+    Jiajun Wu 的博士论文研究面向物联网设备的预算感知联邦学习，从在电量受限设备掉线时仍能保持训练进行的 FedLE 与 FedSlack，到确保模型在其服务设备上保持可靠的 FL-MAESTRO 与 LegitOnEdge。
 
 - url: /news/2026-ieee-sas-agm/
   image: /images/news/20261119-ieee-sas-agm/agm-group-photo.png
   alt: Attendees of the 2026 IEEE Southern Alberta Section Annual General Meeting waving for a group photo
+  alt_zh: "2026 年 IEEE 南阿尔伯塔分会年度大会的与会者挥手合影"
   date: Nov 19, 2026
   title: DENOS Lab members attend the 2026 IEEE Southern Alberta Section AGM
+  title_zh: "DENOS Lab 成员出席 2026 年 IEEE 南阿尔伯塔分会年度大会"
   text: >-
     Dr. Steve Drew, Yunkai Bao, Mary Xu, Jialin Yang, Guojun Tang, and David Anez joined the IEEE
     Southern Alberta Section Annual General Meeting in Calgary, an evening of networking, section
     reports, and awards with the local engineering community.
+  text_zh: >-
+    Steve Drew 博士、Yunkai Bao、Mary Xu、Jialin Yang、Guojun Tang 与 David Anez 出席了在卡尔加里举行的 IEEE 南阿尔伯塔分会年度大会，与本地工程界同仁共度了一个交流联谊、听取分会报告并见证颁奖的夜晚。
 
 - url: /news/2026-calgary-stroke-program-visit/
   image: /images/news/20261102-visit-bijoy/neurosciences-group.jpg
   alt: Researchers from the Calgary Stroke Program, DENOS Lab, and Dr. Bo Hu's visiting team from Wuhan under the Department of Neurosciences sign
+  alt_zh: "来自卡尔加里卒中项目、DENOS Lab 以及 Bo Hu 博士率领的武汉来访团队的研究人员站在神经科学系标牌下"
   date: Nov 2, 2026
   title: Calgary and international stroke researchers look to federated learning to work across borders
+  title_zh: "卡尔加里与国际卒中研究人员寄望联邦学习，推动跨境合作"
   text: >-
     Dr. Steve Drew visited Dr. Bijoy Menon's team at the Calgary Stroke Program and met Dr. Bo Hu
     of Union Hospital in Wuhan and her team, including Dr. Wu Qiu, to discuss federating stroke
     data across countries, building on a Scientific Reports study in which federated analysis
     reproduced the AcT stroke trial without pooling patient records.
+  text_zh: >-
+    Steve Drew 博士拜访了卡尔加里卒中项目的 Bijoy Menon 博士团队，并与武汉协和医院的 Bo Hu 博士及其团队成员 Wu Qiu 博士会面，探讨跨国卒中数据的联邦化。此前一项发表于 Scientific Reports 的研究已通过联邦分析，在不汇集患者记录的情况下复现了 AcT 卒中试验。
 
 - url: /news/2026-ieee-aiot/
   image: /images/news/20261016-ieee-aiot/aiot-2026-logo.jpg
   image_class: news-feature-img--logo
   alt: The IEEE AIoT 2026 conference logo
+  alt_zh: "IEEE AIoT 2026 会议标志"
   date: Oct 16, 2026
   title: Three DENOS Lab papers accepted to IEEE AIoT 2026 in Kobe
+  title_zh: "DENOS Lab 三篇论文被在神户举行的 IEEE AIoT 2026 录用"
   text: >-
     Yunkai Bao, Gerry Wu, and Farhan Abbas each lead a paper at the IEEE Annual Congress on
     Artificial Intelligence of Things in Kobe, Japan this December, on decentralized trajectory
     prediction under faulty connectivity, the safe quantization boundary for federated unlearning,
     and LLM monitoring of catastrophic forgetting in edge federated continual learning.
+  text_zh: >-
+    Yunkai Bao、Gerry Wu 与 Farhan Abbas 各自主导的一篇论文将于今年 12 月在日本神户举行的 IEEE 人工智能物联网年会上发表，主题分别是连接不稳定条件下的去中心化轨迹预测、联邦遗忘的安全量化边界，以及利用大语言模型监测边缘联邦持续学习中的灾难性遗忘。
 
 - url: /news/2026-ieee-smc/
   image: /images/news/20261007-ieee-smc/steve-drew-smc-banner.jpg
   alt: Dr. Steve Drew in front of the IEEE SMC 2026 banner in Bellevue, Washington
+  alt_zh: "Steve Drew 博士在华盛顿州贝尔维尤的 IEEE SMC 2026 横幅前"
   date: Oct 7, 2026
   title: "Ruili Xu's work on agentic wildfire evacuation simulation presented at IEEE SMC 2026"
+  title_zh: "Ruili Xu 关于智能体山火疏散仿真的工作在 IEEE SMC 2026 上发表"
   text: >-
     Dr. Steve Drew presented an abstract by incoming student Ruili Xu at the IEEE International
     Conference on Systems, Man, and Cybernetics in Bellevue, Washington. The work connects the lab's
     AgentEvac wildfire evacuation simulator with the OASIS LLM-agent social simulation framework to
     study how warnings, peers, and recommendation algorithms shape when residents leave.
+  text_zh: >-
+    Steve Drew 博士在华盛顿州贝尔维尤举行的 IEEE 系统、人与控制论国际会议上，代即将入学的学生 Ruili Xu 报告了其摘要。这项工作把实验室的山火疏散仿真平台 AgentEvac 与 LLM 智能体社会仿真框架 OASIS 相结合，研究预警信息、身边的人和推荐算法如何影响居民何时撤离。
 
 - url: /news/2026-quan-summit/
   image: /images/news/20260928-quan-summit/summit-banner.jpg
   image_class: news-feature-img--logo
   alt: Promotional graphic for the Quan Health Data Analytics Summit at the Banff Centre for Arts and Creativity
+  alt_zh: "在班夫艺术与创意中心举行的 Quan 健康数据分析峰会宣传图"
   date: Sep 29, 2026
   title: DENOS Lab joins the Quan Health Data Analytics Summit in Banff
+  title_zh: "DENOS Lab 参加在班夫举行的 Quan 健康数据分析峰会"
   text: >-
     Dr. Steve Drew and Gerry Wu attended the Quan Health Data Analytics Summit at the Banff Centre,
     a University of Calgary Discovery Exchange Series program honouring Dr. Hude Quan, with hands-on
     sessions on administrative health data, comorbidity measurement, risk adjustment, and data
     governance.
+  text_zh: >-
+    Steve Drew 博士与 Gerry Wu 参加了在班夫艺术与创意中心举行的 Quan 健康数据分析峰会。这是卡尔加里大学 Discovery Exchange Series 中纪念 Hude Quan 博士的项目，设有卫生行政数据、合并症测量、风险调整与数据治理等实操环节。
 
 - url: /news/2026-neurips-d-rpc/
   image: /images/news/20260928-neurips-accepted/neurips-logo.png
   image_class: news-feature-img--logo
   alt: The Neural Information Processing Systems logo
+  alt_zh: "神经信息处理系统大会（NeurIPS）标志"
   date: Sep 29, 2026
   title: Two DENOS Lab papers headed to NeurIPS 2026 and its SLM-Agents workshop
+  title_zh: "DENOS Lab 两篇论文入选 NeurIPS 2026 主会及其 SLM-Agents 研讨会"
   text: >-
     Jialin Yang and Gerry Wu's D-RPC, which teaches small language models to reason from a compact
     bank of reusable reasoning paths, is accepted to the main conference, and Gerry Wu's LegitOnEdge
     benchmark, which shows that the edge device decides whether a small AI agent succeeds, is
     accepted to the SLM-Agents workshop.
+  text_zh: >-
+    Jialin Yang 与 Gerry Wu 提出的 D-RPC 让小语言模型从一个紧凑的可复用推理路径库中学习推理，被主会录用。Gerry Wu 的 LegitOnEdge 基准测试表明，边缘设备本身决定着小型 AI 智能体能否成功，被 SLM-Agents 研讨会录用。
 
 - url: /news/2026-starfish-npj-health-systems/
   image: /images/news/20260925-starfish-npj/starfish-fig1.png
   image_class: news-feature-img--logo
   alt: Overview of the STARFISH architecture linking Personal Health Agents and Research Agents through a payment network
+  alt_zh: "STARFISH 架构概览，个人健康智能体与研究智能体通过支付网络相连"
   date: Sep 25, 2026
   title: Patient-governed agentic health data exchange published in npj Health Systems
+  title_zh: "患者主导的智能体健康数据交换论文发表于 npj Health Systems"
   text: >-
     Dr. Steve Drew, Guojun Tang, Zainab Saad, and collaborators at the University of Michigan,
     the University of Pennsylvania, and Weill Cornell Medicine set out STARFISH, a framework in
     which personal health AI agents negotiate, license, and get paid for health data on each
     patient's terms.
+  text_zh: >-
+    Steve Drew 博士、Guojun Tang、Zainab Saad 与密歇根大学、宾夕法尼亚大学和威尔康奈尔医学院的合作者提出了 STARFISH 框架，让个人健康 AI 智能体按照每位患者自己的条件，为健康数据进行协商、授权并获得报酬。
 
 - url: /news/2026-paper-club-ai-agents/
   image: /images/news/20260918-paper-club/IMG_3047.jpg
   alt: DENOS Lab members in matching lab caps around the meeting room table at the first paper club session
+  alt_zh: "DENOS Lab 成员戴着统一的实验室帽子围坐在会议桌旁，参加首期论文研读会"
   date: Sep 18, 2026
   title: Paper club opens with a session on coordination in multi-agent systems
+  title_zh: "论文研读会开讲，首期聚焦多智能体系统中的协同"
   text: >-
     A Mitacs GRI intern opened the lab's student-run paper club with three papers on how large
     language model agents coordinate, from the memory stream of Generative Agents to the SOP
     pipeline of MetaGPT and the search-based orchestration of HALO.
+  text_zh: >-
+    一位 Mitacs GRI 实习生为实验室学生自发组织的论文研读会开讲，围绕大语言模型智能体如何协同研读了三篇论文，从 Generative Agents 的记忆流，到 MetaGPT 的标准作业流程管线，再到 HALO 基于搜索的编排。
 
 - url: /news/2026-solana-summit/
   image: /images/news/20260923-solana-summit/loon-cadc.jpg
   alt: Kevin Zhang of Loon with a Loon team member and Dr. Steve Drew at Solana Summit Canada 2026
+  alt_zh: "Loon 的 Kevin Zhang、一位 Loon 团队成员与 Steve Drew 博士在 Solana Summit Canada 2026 上合影"
   date: Sep 23, 2026
   title: Dr. Steve Drew meets Canada's stablecoin builders at Solana Summit Canada 2026
+  title_zh: "Steve Drew 博士在 Solana Summit Canada 2026 上结识加拿大稳定币建设者"
   text: >-
     At Solana Summit Canada 2026 in Toronto, Dr. Steve Drew met Kevin Zhang and the Loon team
     developing the CADC Canadian dollar stablecoin, Felipe Priuli of Tetra, which is developing
     CADD, and Marc Lijour of the IEEE Blockchain Technical Community.
+  text_zh: >-
+    在多伦多举行的 Solana Summit Canada 2026 上，Steve Drew 博士结识了开发加元稳定币 CADC 的 Kevin Zhang 及 Loon 团队、正在开发 CADD 的 Tetra 的 Felipe Priuli，以及 IEEE 区块链技术社区的 Marc Lijour。
 
 - url: /news/2026-future-or/
   image: /images/news/20260915-future-OR/IMG_8696.jpeg
   alt: Dr. Jessalyn Holodinsky with Calgary Emergency Medicine Data Lab and DENOS Lab members at the CEMDL booth at The Future of the OR
+  alt_zh: "Jessalyn Holodinsky 博士与卡尔加里急诊医学数据实验室和 DENOS Lab 成员在 The Future of the OR 活动的 CEMDL 展位前"
   date: Sep 15, 2026
   title: Working with Calgary Emergency Medicine Data Lab to Showcase Our Research
+  title_zh: "携手卡尔加里急诊医学数据实验室展示我们的研究成果"
   text: >-
     Gerry Wu, Alexander Burn, and Samuel Wang joined the Calgary Emergency Medicine Data Lab,
     directed by Dr. Jessalyn Holodinsky, at the UCalgary Foothills Campus to show three systems the
     two labs are building together, the LENS role-aware multi-agent grader for clinical
     summaries, Priority-Conditioned Clinical Alignment, and the EDSim agentic simulator.
+  text_zh: >-
+    Gerry Wu、Alexander Burn 与 Samuel Wang 和 Jessalyn Holodinsky 博士领导的卡尔加里急诊医学数据实验室一起来到卡尔加里大学 Foothills 校区，展示两个实验室共同打造的三个系统，分别是面向临床摘要、具备角色感知能力的多智能体评分系统 LENS，优先级条件化临床对齐方法，以及智能体仿真平台 EDSim。
 
 - url: /news/2026-raj-visit/
   image: /images/news/20260831-raj-visit/raj-visit-20260831.jpg
   alt: Raj Rajarajan and Dr. Steve Drew outside the Schulich School of Engineering
+  alt_zh: "Raj Rajarajan 与 Steve Drew 博士在舒立克工程学院外合影"
   date: Aug 31, 2026
   title: City St George's Professor Raj Rajarajan visits DENOS
+  title_zh: "City St George's 的 Raj Rajarajan 教授到访 DENOS"
   text: >-
     Raj Rajarajan, Professor of Security Engineering and Director of the Institute for Cyber
     Security at City St George's, University of London, visited the University of Calgary and
     met Dr. Steve Drew at the Schulich School of Engineering to talk through research interests
     on both sides and future collaborations.
+  text_zh: >-
+    伦敦大学 City St George's 安全工程教授、网络安全研究所所长 Raj Rajarajan 到访卡尔加里大学，在舒立克工程学院与 Steve Drew 博士会面，深入交流了双方的研究兴趣与未来合作。
 
 - url: /news/starfish-fl-acm-health/
   image: /images/news/20260825-starfish-fl-acm-health/starfish-fl-logo.png
   image_class: news-feature-img--logo
   alt: The Starfish-FL logo, agentic federated learning in Python and R
+  alt_zh: "Starfish-FL 标志，支持 Python 与 R 的智能体联邦学习"
   date: Aug 25, 2026
   title: Starfish-FL paper published in ACM Transactions on Computing for Healthcare
+  title_zh: "Starfish-FL 论文发表于 ACM Transactions on Computing for Healthcare"
   text: >-
     <a href="https://dl.acm.org/doi/10.1145/3843774" target="_blank" rel="noopener">Starfish-FL: Harnessing Agentic Federated Analytics</a>, by Yunkai Bao, Zainab Saad, Farhan
     Abbas, and collaborators, presents a multi-tier agent harness for cross-silo healthcare
     analytics in which the language model advises and deterministic guards decide. The open
     source framework ships 21 federated tasks in Python and R.
+  text_zh: >-
+    由 Yunkai Bao、Zainab Saad、Farhan Abbas 及合作者完成的 <a href="https://dl.acm.org/doi/10.1145/3843774" target="_blank" rel="noopener">Starfish-FL: Harnessing Agentic Federated Analytics</a> 提出了一个面向跨机构医疗分析的多层智能体框架，由语言模型提供建议，由确定性的守护机制作出决定。这一开源框架提供 21 种联邦任务，同时支持 Python 与 R。
   links:
     - label: Read the story →
+      label_zh: "阅读报道 →"
       url: /news/starfish-fl-acm-health/
     - label: View on GitHub →
+      label_zh: "在 GitHub 上查看 →"
       url: https://github.com/denoslab/starfish-fl
       external: true
 
 - url: /news/2026-isha-wise/
   image: /images/news/20260820-isha-wise/2026-isha-wise.jpg
   alt: Isha Goyal with DENOS Lab members at the University of Calgary
+  alt_zh: "Isha Goyal 与 DENOS Lab 成员在卡尔加里大学合影"
   date: Aug 20, 2026
   title: WISE intern Isha Goyal builds CardiCare, an on-device AI patient assistant
+  title_zh: "WISE 实习生 Isha Goyal 打造设备端 AI 患者助手 CardiCare"
   text: >-
     Women in Science and Engineering (WISE) intern Isha Goyal built CardiCare, an artificial
     intelligence assistant for coronary artery disease patients that runs entirely on an
     8 GB NVIDIA Jetson, answers only from clinician approved content, and refuses everything
     else. It delivered zero unsafe answers across 270 test cases while a model five times its
     size made two.
+  text_zh: >-
+    女性科学与工程（WISE）项目实习生 Isha Goyal 打造了 CardiCare，这是一款面向冠状动脉疾病患者的人工智能助手，完全运行在一台 8 GB 的 NVIDIA Jetson 上，只依据临床医生审核过的内容作答，其余问题一律拒绝。在 270 个测试用例中，它没有给出任何不安全的回答，而一个规模是它五倍的模型给出了两个。
 
 - url: /news/ieee-stablecoin-forum/
   image: /images/news/20260728-ieee-stablecoin-forum/speakers.jpg
   alt: Speakers at the IEEE Stablecoin and Agentic AI Forum in Calgary
+  alt_zh: "IEEE 稳定币与智能体 AI 论坛在卡尔加里的演讲嘉宾"
   date: Jul 28, 2026
   title: DENOS Lab organizes the IEEE Stablecoin and Agentic AI Forum
+  title_zh: "DENOS Lab 主办 IEEE 稳定币与智能体 AI 论坛"
   text: >-
     DENOS Lab organized the IEEE Stablecoin and Agentic AI Forum in Calgary on July 28,
     gathering speakers from ATB Financial, the Alberta Securities Commission, the Canadian
     Blockchain Consortium, and universities across North America to train talents for the
     era of stablecoins and agentic AI.
+  text_zh: >-
+    DENOS Lab 于 7 月 28 日在卡尔加里主办了 IEEE 稳定币与智能体 AI 论坛，汇聚了来自 ATB Financial、阿尔伯塔证券委员会、Canadian Blockchain Consortium 以及北美多所大学的演讲嘉宾，为稳定币与智能体 AI 时代培养人才。
   links:
     - label: Read the story →
+      label_zh: "阅读报道 →"
       url: /news/ieee-stablecoin-forum/
     - label: Go to event page →
+      label_zh: "前往活动页面 →"
       url: https://stablecoinyyc.github.io/
       external: true
 
 - url: /news/leo-wei-new-job-toronto/
   image: /images/news/20260709-leo-wei-new-job-toronto/leo-msc-defense.jpg
   alt: Leo Wei at his MSc thesis defense
+  alt_zh: "Leo Wei 在硕士论文答辩现场"
   date: Jul 9, 2026
   title: Leo Wei joins Citizen Relations as AI Technical Lead in Toronto
+  title_zh: "Leo Wei 加入 Citizen Relations，在多伦多担任 AI 技术负责人"
   text: >-
     DENOS Lab alumnus Leo Wei is moving to Toronto to lead artificial intelligence work at
     Citizen Relations, a public relations agency with offices around the world, capping a
     Master's marked by a Best Paper Award at IEEE ATC 2025 and research on federated learning
     for supply chain demand forecasting.
+  text_zh: >-
+    DENOS Lab 校友 Leo Wei 将前往多伦多，在全球设有办事处的公关公司 Citizen Relations 领导人工智能工作。他的硕士阶段以 IEEE ATC 2025 最佳论文奖和面向供应链需求预测的联邦学习研究为亮点，为这段学习画上了圆满的句号。
 
 - url: https://cumming.ucalgary.ca/focus-impact/harnessing-data-research
   external: true
   image: /images/news/20260601-harnessing-data-research/cover.jpg
   alt: Dr. Steve Drew and Dr. Jessalyn Holodinsky at the emergency department
+  alt_zh: "Steve Drew 博士与 Jessalyn Holodinsky 博士在急诊科"
   date: Jun 2026
   title: "Harnessing data research: AI in the emergency department"
+  title_zh: "Harnessing data research: AI in the emergency department"
   cta: Read the feature →
+  cta_zh: "阅读专题报道 →"
   text: >-
     Dr. Steve Drew and the DENOS Lab are featured by the University of Calgary for ED Sim,
     an AI simulation platform whose autonomous agents model patients, staff, and workflows
     so that emergency departments can find bottlenecks and test solutions without
     disrupting real operations.
+  text_zh: >-
+    Steve Drew 博士和 DENOS Lab 因 ED Sim 获得卡尔加里大学专题报道。ED Sim 是一个 AI 仿真平台，其中的自主智能体对患者、医护人员和工作流程进行建模，让急诊科无需干扰实际运营就能发现瓶颈并检验解决方案。

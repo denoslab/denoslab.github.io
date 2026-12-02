@@ -16,6 +16,22 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  # Simplified Chinese twins, served at /zh + the English URL. _projects_zh and
+  # _team_zh hold only translated text, and their layouts read everything else
+  # from the English original with the same file name. _blog_zh and
+  # _team_building_zh are full translated copies.
+  projects_zh:
+    output: true
+    permalink: /zh/projects/:name/
+  team_zh:
+    output: true
+    permalink: /zh/team/:name/
+  blog_zh:
+    output: true
+    permalink: /zh/blog/:name/
+  team_building_zh:
+    output: true
+    permalink: /zh/team-building/:name/
   team:
     output: true
     permalink: /team/:name/

@@ -3,12 +3,17 @@ layout: profile
 name: Yunkai Bao
 last_name: Bao
 title: PhD Student in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程博士研究生"
 picture: /images/profile/Yunkai-Bao.jpg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  联邦学习
   <br/>
 links:
   scholar: https://scholar.google.com/citations?user=jsUlx6YAAAAJ&hl=en

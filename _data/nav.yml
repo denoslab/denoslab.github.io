@@ -3,20 +3,29 @@
 # of the home page; an entry with `url` links to a standalone page instead.
 # An entry with `children` opens a hover submenu in the bar and an indented
 # group in the mobile drawer; children take the same `id` or `url` keys.
+# `label_zh` is the menu text on the Chinese home page at /zh/.
 - id: about
   label: About
+  label_zh: 关于
 - id: news
   label: News
+  label_zh: 新闻
   children:
     - id: news
       label: Lab News
+      label_zh: 实验室新闻
     - id: team-building
       label: Team Building
+      label_zh: 团队活动
 - id: research
   label: Research
+  label_zh: 研究
 - url: /blog/
   label: Blog
+  label_zh: 博客
 - id: team
   label: Team
+  label_zh: 团队
 - id: partnerships
   label: Partnerships
+  label_zh: 合作

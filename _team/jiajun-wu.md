@@ -3,12 +3,17 @@ layout: profile
 name: Jiajun Wu
 last_name: Wu
 title: PhD Candidate in Electrical and Software Engineering, University of Calgary
+title_zh: "卡尔加里大学电气与软件工程博士候选人"
 picture: /images/profile/Jiajun-Wu.jpg
 category: 1
 badges: [phd, paper-accepted]
 summary: |
   <br/>
   Large Language Model Application, Federated Learning
+  <br/>
+summary_zh: |
+  <br/>
+  大语言模型应用、联邦学习
   <br/>
 links:
   scholar: https://scholar.google.com/citations?user=Hg2xYIoAAAAJ&hl=en
