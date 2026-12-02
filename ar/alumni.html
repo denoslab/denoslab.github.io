@@ -1,0 +1,19 @@
+---
+layout: page
+lang: ar
+title: "الخرّيجون"
+seo_title: "الخرّيجون | DENOS Lab، جامعة كالغاري"
+permalink: /ar/alumni/
+description: "الطلاب والمتدرّبون والباحثون السابقون في DENOS Lab بجامعة كالغاري، الذين عملوا مع الدكتور Steve Drew في التعلّم الموزّع والمحاكاة القائمة على الوكلاء والاستدلال."
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  الطلاب والمتدرّبون والباحثون السابقون في DENOS Lab بجامعة كالغاري. اختر اسمًا لتقرأ عن الفترة التي قضاها صاحبه في المختبر ومشاريعه ومنشوراته. يُدرج بعض الخرّيجين بالاسم والصورة فقط.
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

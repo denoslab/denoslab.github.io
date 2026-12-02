@@ -13,6 +13,12 @@ summary: |
 summary_zh: |
   <br/>
   面向供应链需求预测的联邦学习
+summary_fr: "<br/>\nApprentissage fédéré pour la prévision de la demande dans les chaînes d’approvisionnement"
+summary_ja: "<br/>\nサプライチェーン需要予測のための連合学習"
+summary_es: "<br/>\nAprendizaje federado para la previsión de la demanda en la cadena de suministro"
+summary_ko: "<br/>\n공급망 수요 예측을 위한 연합 학습"
+summary_ar: "<br/>\nالتعلّم الاتحادي للتنبؤ بالطلب في سلاسل الإمداد"
+summary_hi: "<br/>\nआपूर्ति शृंखला माँग पूर्वानुमान के लिए फ़ेडरेटेड लर्निंग"
 links:
   linkedin: https://www.linkedin.com/in/leo-wei/
 projects:
@@ -24,6 +30,12 @@ publications:
     authors: "Leo Wei, Jiajun Wu, Jialin Yang, Henry Leung, and **Steve Drew**"
     venue: "IEEE SWC"
     year: 2025
+title_fr: "Étudiant à la maîtrise de 2023 à 2025, aujourd’hui responsable technique en IA chez <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a>"
+title_ja: "修士課程学生（2023–2025 年）、現在は <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a> AI テクニカルリード"
+title_es: "Estudiante de maestría, 2023-2025. Responsable técnico de IA en <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a>"
+title_ko: "석사과정, 2023 - 2025. 현 <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a> AI 기술 책임자"
+title_ar: "طالب ماجستير 2023 - 2025. القائد التقني للذكاء الاصطناعي في <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a>"
+title_hi: "MSc छात्र, 2023-2025, अब <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a> में AI तकनीकी प्रमुख"
 achievements:
   - "Part of the DENOS team that received a Best Paper Award at the 2025 IEEE International Conference on Autonomous and Trusted Computing in Calgary."
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Yunkai Bao and Jiajun Wu."

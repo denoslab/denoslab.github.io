@@ -94,7 +94,8 @@
       "url": "{{ '/' | absolute_url }}",
       "name": "DENOS Lab",
       "description": {{ site.description | strip_newlines | strip | jsonify }},
-      "inLanguage": ["en-CA", "zh-Hans"],
+      {% capture langs_json -%}{% for l in site.data.languages %}{% assign lt = site.data.i18n[l.code] %}{% if lt %}{{ lt.html_lang | jsonify }}|{% endif %}{% endfor %}{%- endcapture %}
+      "inLanguage": [{{ langs_json | split: "|" | join: ", " }}],
       "publisher": { "@id": "{{ '/#organization' | absolute_url }}" }
     }
   ]

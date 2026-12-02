@@ -1,0 +1,165 @@
+# Interface strings for Japanese pages (`lang: ja`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses.
+
+# Locale
+html_lang: ja-JP
+og_locale: ja_JP
+home: /ja/
+# Accessible name of the language menu.
+lang_menu_label: 言語
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[Y]年[m]月[d]日"
+month_format: "[Y]年[m]月"
+months: [1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月]
+# Separator between a member's name and role in the page title.
+name_sep: "、"
+
+# Home page head
+home_title: DENOS Lab | 分散学習・オーケストレーション研究室 | カルガリー大学
+home_description: カルガリー大学の分散学習・オーケストレーション研究室（DENOS Lab）は、Steve Drew 博士が率いる研究室です。分散学習、エージェント型シミュレーションと推論を軸に、クラウドからエッジまでのインフラにまたがる知的でプライバシーを保護するシステムを構築し、ヘルスインフォマティクスや信頼できる AI に応用しています。
+home_keywords: DENOS Lab, Steve Drew, カルガリー大学, シューリック工学部, 分散学習, エージェント型シミュレーション, 推論, エッジコンピューティング, 連合学習, 大規模言語モデルエージェント, ブロックチェーン, ヘルスインフォマティクス, 信頼できる AI
+home_og_title: カルガリー大学 DENOS Lab
+home_og_description: カルガリー大学の分散学習・オーケストレーション研究室（DENOS Lab）は Steve Drew 博士が率いる研究室で、分散学習、エージェント型シミュレーションと推論を研究しています。
+home_h1: DENOS Lab、カルガリー大学 分散学習・オーケストレーション研究室
+logo_alt_home: カルガリー大学 分散学習・オーケストレーション研究室（DENOS Lab）
+logo_alt: カルガリー大学 DENOS Lab
+logo_alt_og: DENOS Lab のロゴ
+default_description: カルガリー大学 DENOS Lab、Steve Drew 博士が率いる研究室です。
+
+# Menu button
+menu_open: メニューを開く
+menu_close: メニューを閉じる
+submenu_suffix: "のセクション"
+
+# Home section titles
+section_about: 研究室について
+section_news: ニュース
+section_research: 研究
+section_team: メンバー
+section_team_building: チームビルディング
+section_partnerships: パートナーシップ
+section_publications: 主要論文
+section_calendar: カレンダー
+
+# About
+intro: >-
+  カルガリー大学の分散学習・オーケストレーション研究室（DENOS Lab）は、電気・ソフトウェア工学科の准教授である Steve Drew 博士によって 2021 年に設立されました。私たちは分散学習、エージェント型シミュレーションと推論に取り組み、クラウドからエッジまでのインフラにまたがる、知的でプライバシーを保護するシステムを構築しています。
+join_title: 研究室への参加
+join_text: >-
+  現在、エージェント型 AI、分散システム、AI&nbsp;+&nbsp;ヘルスの分野で意欲ある博士課程学生を募集しています。博士課程に出願する方、または修士課程修了後に博士課程への進学を予定している方のみを対象とします。
+join_profile: 指導教員のプロフィール
+join_apply: 応募方法
+
+# News and team building
+news_note: ""
+news_more: ニュースをもっと見る →
+read_story: 記事を読む →
+team_building_more: チームビルディングをもっと見る →
+view_photos: 写真を見る →
+
+# Research
+research_lead: >-
+  DENOS Lab は、分散学習、エージェント型シミュレーションと推論のための、レジリエントでプライバシーを保護するシステムを追究しています。現在の研究は 6 つの主要な方向性を柱としています。
+project_details: プロジェクトの詳細 →
+
+# Team groups
+team_director: 研究室主宰
+team_postdocs: 博士研究員
+team_phds: 博士課程学生
+team_mscs: 修士課程学生
+team_undergrad: 学部生・インターン
+team_visitors: 客員研究者
+team_alumni: 修了生
+team_friends: 友人
+meet_alumni: 修了生を紹介 →
+
+# Partnerships, publications, calendar
+partnerships_lead: 私たちは分野や機関の枠を越えて協力し、研究成果を実社会へとつなげています。
+publications_lead: >-
+  連合学習、エッジコンピューティング、信頼できる AI、ヘルスインフォマティクスに関する DENOS Lab の過去 5 年間の主要な成果です。最新の全論文リストは Google Scholar でご覧いただけます。
+publications_scholar: Google Scholar で全論文を見る
+calendar_lead: カナダにおける 2026 年度の法定祝日と主要な日程です。
+calendar_alt: カナダ 2026 年カレンダー
+calendar_caption: カナダ · 2026
+
+# Footer
+footer_sub: 分散学習・オーケストレーション研究室
+footer_school: カルガリー大学 シューリック工学部
+footer_contact: お問い合わせ
+footer_room: カルガリー大学 ICT 539
+footer_explore: サイト案内
+footer_about: 研究室について
+footer_research: 研究
+footer_news: ニュース
+footer_blog: ブログ
+footer_team: メンバー
+footer_alumni: 修了生
+footer_publications: 主要論文
+footer_links: リンク
+footer_profile: カルガリー大学プロフィール
+footer_rights: "&copy; 2015-2026 DENOS Lab 無断転載を禁じます。"
+
+# Sub-page header links
+back_home: ← ホームに戻る
+back_research: ← 研究に戻る
+back_news: ← ニュースに戻る
+back_blog: ← ブログに戻る
+back_team: ← メンバーに戻る
+back_team_building: ← チームビルディングに戻る
+
+# Project pages
+project_overview: 概要
+project_researchers: 研究者
+project_capstone: 支援しているキャップストーンチーム
+project_capstone_alt: キャップストーンチーム
+project_collaborators: 共同研究者
+project_publications: 論文
+project_news: 関連ニュース
+project_paper: 論文
+project_all: ← すべての研究プロジェクト
+
+# Breadcrumbs in JSON-LD
+crumb_home: ホーム
+crumb_research: 研究
+
+# News and team building pages
+news_lead: DENOS Lab のニュース、受賞、節目となる出来事をお伝えします。
+news_earlier: 過去のニュース
+all_news: ← DENOS Lab のすべてのニュース
+all_team_building: ← すべてのチームビルディング
+team_building_lead: DENOS Lab の昼食会、遠足、お祝いの記録です。新しい順に掲載しています。
+
+# Blog
+blog_lead: >-
+  大学院での学び、研究の進め方、私たちが構築するシステムについて、研究室から発信する長めの記事です。カテゴリで絞り込んで目的の記事を探せます。
+blog_filter_label: カテゴリで記事を絞り込む
+blog_all: すべての記事
+blog_read: 記事を読む →
+blog_empty: このカテゴリの記事はありません。
+all_blog: ← DENOS Lab のすべてのブログ記事
+
+# Profiles
+profile_biography: 経歴
+profile_projects: プロジェクト
+profile_publications: 論文
+profile_achievements: 実績
+profile_website: ウェブサイト
+profile_all: ← すべてのメンバー
+profile_suffix: "。カルガリー大学 DENOS Lab。"
+
+# Breadcrumbs
+crumb_news: ニュース
+crumb_blog: ブログ
+crumb_team_building: チームビルディング
+crumb_team: メンバー
+
+# Partner names
+partner_cemdl: カルガリー救急医学データ研究室（CEMDL）
+partner_taih_title: 学際的人工知能ハブ
+partner_taih: 学際的人工知能ハブ（TAIH）
+partner_illidan: ミシガン大学 知的データ分析（ILLIDAN）研究室
+partner_geo_name: 知的地理空間データマイニング研究室
+partner_geo_sub: カルガリー大学
+partner_geo_title: カルガリー大学 知的地理空間データマイニング研究室

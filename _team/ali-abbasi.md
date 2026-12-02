@@ -13,6 +13,12 @@ summary: |
 summary_zh: |
   <br/>
   联邦学习
+summary_fr: "<br/>\nApprentissage fédéré"
+summary_ja: "<br/>\n連合学習"
+summary_es: "<br/>\nAprendizaje federado"
+summary_ko: "<br/>\n연합 학습"
+summary_ar: "<br/>\nالتعلّم الاتحادي"
+summary_hi: "<br/>\nफ़ेडरेटेड लर्निंग"
 links:
   scholar: https://scholar.google.com/citations?user=dGanmhUAAAAJ&hl=en
   website: https://aliabbasi7798.github.io/aliabbasi/
@@ -27,6 +33,12 @@ publications:
     venue: "IEEE ICC-W"
     year: 2024
     url: "https://arxiv.org/abs/2404.15503"
+title_fr: "Étudiant à la maîtrise de 2022 à 2024, aujourd’hui doctorant à l’Université de la Californie du Sud"
+title_ja: "修士課程学生（2022–2024 年）、現在は南カリフォルニア大学 博士課程学生"
+title_es: "Estudiante de maestría, 2022-2024. Estudiante de doctorado en la Universidad del Sur de California"
+title_ko: "석사과정, 2022 - 2024. 현 서던캘리포니아 대학교 박사과정"
+title_ar: "طالب ماجستير 2022 - 2024. طالب دكتوراه حاليًا في جامعة جنوب كاليفورنيا"
+title_hi: "MSc छात्र, 2022-2024, अब दक्षिणी कैलिफ़ोर्निया विश्वविद्यालय में PhD छात्र"
 ---
 
 Ali Abbasi was a Master's student at DENOS Lab from 2022 to 2024, completing his MSc on carbon-aware federated learning with model size adaptation in July 2024. He is the lead author of FedGreen, which measures the carbon emissions of federated training and adapts model size to each client's carbon profile and location using ordered dropout. He is now a PhD student at the University of Southern California working on machine learning, federated learning, and optimization.

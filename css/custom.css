@@ -36,6 +36,34 @@ html[lang="zh-Hans"] {
   --font-serif:  "Source Serif 4", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
 }
 
+/* Arabic, Hindi, Japanese, and Korean pages likewise keep the Latin faces for
+   names and terms and fall back to the system faces for their own script. */
+html[lang="ar"] {
+  --font-sans:   "Inter Tight", "Geeza Pro", "SF Arabic", "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Geeza Pro", "Segoe UI", monospace;
+  --font-serif:  "Source Serif 4", "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif;
+}
+html[lang="hi"] {
+  --font-sans:   "Inter Tight", "Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Kohinoor Devanagari", "Nirmala UI", monospace;
+  --font-serif:  "Source Serif 4", "Devanagari Sangam MN", "Noto Serif Devanagari", "Nirmala UI", serif;
+}
+html[lang="ja"] {
+  --font-sans:   "Inter Tight", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Hiragino Sans", "Meiryo", monospace;
+  --font-serif:  "Source Serif 4", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Noto Serif JP", serif;
+}
+html[lang="ko"] {
+  --font-sans:   "Inter Tight", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Apple SD Gothic Neo", "Malgun Gothic", monospace;
+  --font-serif:  "Source Serif 4", "AppleMyungjo", "Noto Serif CJK KR", "Noto Serif KR", "Batang", serif;
+}
+/* Letter spacing tuned for Latin reads too tight in Arabic, which joins its letters. */
+html[lang="ar"] body { letter-spacing: 0; }
+html[dir="rtl"] .post-content pre,
+html[dir="rtl"] .diagram,
+html[dir="rtl"] code { direction: ltr; }
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
@@ -171,11 +199,14 @@ strong, b { font-weight: 600; }
 .subheader-back:hover { color: var(--gold-deep); }
 .subheader-actions { display: flex; align-items: center; gap: 1.6rem; }
 
-/* Language switch. A small outlined pill, in the sub-page header, at the end
-   of the home page menu, and as the last row of the mobile drawer. */
-.subheader-lang,
-.navbar-lang {
-  display: inline-block;
+/* Language menu. A small outlined pill holding the current language, in the
+   sub-page header and at the end of the home page menu, that opens a panel
+   listing every language. The mobile drawer shows the same links as a row. */
+.lang-menu { position: relative; }
+.lang-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
   font-size: 1.35rem;
   font-weight: 500;
   line-height: 1;
@@ -184,11 +215,44 @@ strong, b { font-weight: 600; }
   border: 1px solid var(--line);
   border-radius: 999px;
   white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
 }
-.subheader-lang:hover,
-.navbar-lang:hover { color: var(--navy-900); border-color: var(--gold); }
-.navbar-item--lang { margin-left: .8rem; }
-.navbar-drawer-link--lang { color: var(--navy); font-weight: 500; }
+.lang-menu-toggle::-webkit-details-marker { display: none; }
+.lang-menu-toggle:hover,
+.lang-menu[open] .lang-menu-toggle { color: var(--navy-900); border-color: var(--gold); }
+.lang-menu-globe { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.6; flex: none; }
+.lang-menu-panel {
+  position: absolute;
+  top: calc(100% + .6rem);
+  inset-inline-end: 0;
+  z-index: 60;
+  min-width: 16rem;
+  display: flex;
+  flex-direction: column;
+  padding: .6rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  box-shadow: 0 1.2rem 3rem rgba(16, 32, 64, .14);
+}
+.lang-menu-link {
+  display: block;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: var(--navy);
+  padding: .7rem 1rem;
+  border-radius: .6rem;
+  white-space: nowrap;
+  text-align: start;
+}
+.lang-menu-link:hover { background: var(--paper, #f5f6f8); color: var(--navy-900); }
+.lang-menu-link[aria-current] { font-weight: 600; color: var(--navy-900); }
+.lang-menu-link[aria-current]::after { content: " ✓"; color: var(--gold-deep); }
+.navbar-item--lang { margin-inline-start: .8rem; }
+.lang-menu-flat { display: flex; flex-wrap: wrap; gap: .2rem .4rem; padding: .8rem 0 .4rem; border-top: 1px solid var(--line); margin-top: .4rem; }
+.lang-menu-flat .lang-menu-link { padding: .6rem .8rem; font-size: 1.5rem; }
 
 /* Navbar ------------------------------------------------------------------ */
 .navbar {
@@ -218,7 +282,7 @@ strong, b { font-weight: 600; }
   gap: .4rem;
 }
 .navbar-item { position: relative; margin: 0; white-space: nowrap; }
-.navbar-item--right { margin-left: auto; }
+.navbar-item--right { margin-inline-start: auto; }
 .navbar-link {
   display: block;
   font-size: 1.6rem;
@@ -234,11 +298,11 @@ strong, b { font-weight: 600; }
 /* Hover submenu, for News and its Lab News and Team Building sections.
    Opens on hover and on keyboard focus within the item, and stays open while
    the pointer crosses the gap because the panel sits flush under the link. */
-.navbar-item--has-menu > .navbar-link { padding-right: 2.6rem; }
+.navbar-item--has-menu > .navbar-link { padding-inline-end: 2.6rem; }
 .navbar-item--has-menu > .navbar-link::after {
   content: "";
   position: absolute;
-  right: 1.2rem;
+  inset-inline-end: 1.2rem;
   top: calc(50% - .5rem);
   width: .6rem;
   height: .6rem;
@@ -253,7 +317,7 @@ strong, b { font-weight: 600; }
   padding: .6rem 0;
   position: absolute;
   top: 100%;
-  left: 0;
+  inset-inline-start: 0;
   min-width: 18rem;
   background: #fff;
   border: 1px solid var(--line);
@@ -339,7 +403,7 @@ strong, b { font-weight: 600; }
   border-bottom: 1px solid var(--line-soft);
 }
 .navbar-drawer-link:last-child { border-bottom: 0; }
-.navbar-drawer-link--sub { padding-left: 2.2rem; font-size: 1.55rem; }
+.navbar-drawer-link--sub { padding-inline-start: 2.2rem; font-size: 1.55rem; }
 .navbar-drawer-link:hover { color: var(--navy-900); }
 
 @media (max-width: 900px) {
@@ -459,7 +523,7 @@ strong, b { font-weight: 600; }
 .research-points { margin: 0; padding: 0; list-style: none; }
 .research-points li {
   position: relative;
-  padding-left: 2rem;
+  padding-inline-start: 2rem;
   font-size: 1.5rem;
   line-height: 1.5;
   color: var(--muted);
@@ -469,7 +533,7 @@ strong, b { font-weight: 600; }
 .research-points li::before {
   content: "";
   position: absolute;
-  left: .3rem;
+  inset-inline-start: .3rem;
   top: .85rem;
   width: .7rem;
   height: .7rem;
@@ -522,7 +586,7 @@ strong, b { font-weight: 600; }
   object-fit: contain;
   background: var(--surface);
   padding: 2.4rem;
-  border-right: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
 }
 .news-feature-img--logo { object-fit: contain; }
 .news-feature-body { padding: 2.8rem; align-self: center; }
@@ -684,13 +748,14 @@ strong, b { font-weight: 600; }
 .pub-list { list-style: none; margin: 0; padding: 0; }
 .pub-item {
   position: relative;
-  padding: 2rem 0 2rem 11rem;
+  padding-block: 2rem;
+  padding-inline: 11rem 0;
   border-top: 1px solid var(--line);
 }
 .pub-item:first-child { border-top: 0; }
 .pub-venue {
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 2.2rem;
   display: inline-block;
   font-family: var(--font-mono);
@@ -707,7 +772,7 @@ strong, b { font-weight: 600; }
   white-space: normal;
   overflow-wrap: anywhere;
 }
-.pub-year { position: absolute; left: 0; top: 5rem; font-size: 1.3rem; font-weight: 600; color: var(--muted-soft); padding-left: .2rem; }
+.pub-year { position: absolute; inset-inline-start: 0; top: 5rem; font-size: 1.3rem; font-weight: 600; color: var(--muted-soft); padding-inline-start: .2rem; }
 .pub-title { font-size: 1.95rem; font-weight: 500; letter-spacing: -.01em; line-height: 1.4; color: var(--navy-900); margin: 0 0 .5rem; }
 .pub-authors { font-size: 1.45rem; line-height: 1.55; color: var(--muted); margin: 0; }
 .pub-authors strong { color: var(--ink); }
@@ -835,7 +900,7 @@ strong, b { font-weight: 600; }
     padding: 2.4rem;
   }
   .member-card--lead .member-photo { width: 160px; margin: 0 auto; }
-  .member-bio { text-align: left; }
+  .member-bio { text-align: start; }
   .team-grid { grid-template-columns: 1fr 1fr; gap: 1.4rem; }
   .team-grid--lead { grid-template-columns: 1fr; }
   .member-card { padding: 1.4rem; }
@@ -843,7 +908,7 @@ strong, b { font-weight: 600; }
   .news-feature { grid-template-columns: 1fr; }
   .news-feature-img { min-height: 180px; max-height: 210px; }
   .news-feature-body { padding: 2.2rem; }
-  .pub-item { padding-left: 0; }
+  .pub-item { padding-inline-start: 0; }
   .pub-venue, .pub-year { position: static; display: inline-block; margin: 0 .6rem .8rem 0; top: auto; }
   .footer-grid { grid-template-columns: 1fr; gap: 2.4rem; }
 }
@@ -944,7 +1009,7 @@ img.grayscale:hover { -webkit-filter: grayscale(0%); filter: grayscale(0%); }
 .profile-achievements { margin: 0; padding: 0; list-style: none; }
 .profile-achievements li {
   position: relative;
-  padding-left: 2rem;
+  padding-inline-start: 2rem;
   font-size: 1.55rem;
   line-height: 1.65;
   color: var(--muted);
@@ -954,7 +1019,7 @@ img.grayscale:hover { -webkit-filter: grayscale(0%); filter: grayscale(0%); }
 .profile-achievements li::before {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: .8rem;
   width: .7rem;
   height: .7rem;
@@ -1240,11 +1305,11 @@ a.post-tag:hover { color: var(--navy-900); background: #e2e8f3; }
 .post-content blockquote {
   margin: 2.4rem 0;
   padding: 1.6rem 2.2rem;
-  border-left: 3px solid var(--gold);
+  border-inline-start: 3px solid var(--gold);
   background: var(--surface);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
-.post-content blockquote p { margin: 0; text-align: left; }
+.post-content blockquote p { margin: 0; text-align: start; }
 .post-content hr { border: 0; border-top: 1px solid var(--line); margin: 3.4rem 0; }
 
 /* Diagrams written as code and rendered in the browser by Mermaid */
@@ -1303,7 +1368,7 @@ pre.mermaid {
   display: inline-flex;
   align-items: center;
   gap: .4rem;
-  margin-left: .7rem;
+  margin-inline-start: .7rem;
   vertical-align: middle;
   position: relative;
   top: -.1rem;
@@ -1346,10 +1411,10 @@ pre.mermaid {
 
 /* The lead cards and the profile heading set larger type, so the discs grow
    with the name they sit beside. */
-.member-card--lead .badges { gap: .5rem; margin-left: .9rem; }
+.member-card--lead .badges { gap: .5rem; margin-inline-start: .9rem; }
 .member-card--lead .badge { width: 1.9rem; height: 1.9rem; }
 .member-card--lead .badge-glyph { width: 1.25rem; height: 1.25rem; }
-.profile-name .badges { gap: .6rem; margin-left: 1.1rem; }
+.profile-name .badges { gap: .6rem; margin-inline-start: 1.1rem; }
 .profile-name .badge { width: 2.2rem; height: 2.2rem; }
 .profile-name .badge-glyph { width: 1.45rem; height: 1.45rem; }
 

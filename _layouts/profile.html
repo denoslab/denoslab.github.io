@@ -1,20 +1,21 @@
 {%- include i18n.html -%}
 {%- comment -%}
-  A Chinese profile (_team_zh, lang: zh) carries only the translated biography,
-  projects, and achievements. Everything else, the name, photo, badges, links,
-  category, and publications, and the title_zh and summary_zh fields, is read
+  A translated profile (_team_<lang>, lang: <lang>) carries only the translated
+  biography, projects, and achievements. Everything else, the name, photo,
+  badges, links, category, and publications, and the title_<lang> and
+  summary_<lang> fields, is read
   from the English member file `m` with the same name.
 {%- endcomment -%}
-{%- assign m_url = page.url | remove_first: '/zh' -%}
+{%- assign m_url = base_url -%}
 {%- assign m = site.team | where: "url", m_url | first -%}
 {%- assign role_key = 'title_' | append: page.lang -%}
 {%- assign summary_key = 'summary_' | append: page.lang -%}
 {%- assign member_summary = m[summary_key] | default: m.summary -%}
 {%- assign member_projects = page.projects | default: m.projects -%}
 {%- assign member_achievements = page.achievements | default: m.achievements -%}
-{%- if lang == 'zh' -%}{%- assign team_url = '/zh/team/' -%}{%- assign name_sep = '，' -%}{%- else -%}{%- assign team_url = '/team/' -%}{%- assign name_sep = ', ' -%}{%- endif -%}
+{%- assign team_url = prefix | append: '/team/' -%}{%- assign name_sep = t.name_sep | default: ', ' -%}
 <!DOCTYPE html>
-<html lang="{{ t.html_lang }}">
+<html lang="{{ t.html_lang }}"{% if t.dir %} dir="{{ t.dir }}"{% endif %}>
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -79,6 +80,7 @@
 
     <!-- Structured data -->
     {% include schema-person.html %}
+    <script defer src="{{ '/js/lang-menu.js' | relative_url }}"></script>
   </head>
 
   <body>
@@ -159,7 +161,7 @@
                 <p class="pub-title">{{ pub.title }}</p>
                 {%- if pub.authors %}<p class="pub-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
                 {%- if pub.url %}
-                <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if page.lang == 'zh' and pub_first == '/' -%}{%- assign pub_url = '/zh' | append: pub.url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
+                <p class="pub-links">{%- assign pub_url = pub.url -%}{%- assign pub_first = pub.url | slice: 0 -%}{%- if pub_first == '/' -%}{%- include local-url.html url=pub.url -%}{%- assign pub_url = local_url -%}{%- endif -%}<a href="{{ pub_url }}" target="_blank" rel="noopener">{{ t.project_paper }}</a></p>
                 {%- endif %}
               </li>
               {%- endfor %}

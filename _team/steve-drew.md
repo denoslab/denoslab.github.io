@@ -4,6 +4,12 @@ name: Dr. Steve Drew
 last_name: Drew
 title: Lab Director · Associate Professor, Department of Electrical and Software Engineering, University of Calgary
 title_zh: "实验室主任 · 卡尔加里大学电气与软件工程系副教授"
+title_fr: "Directeur du laboratoire · Professeur agrégé, Département de génie électrique et logiciel, Université de Calgary"
+title_ja: "研究室主宰 · カルガリー大学 電気・ソフトウェア工学科 准教授"
+title_es: "Director del laboratorio · Profesor asociado, Departamento de Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "연구실장 · 캘거리 대학교 전기 및 소프트웨어 공학과 부교수"
+title_ar: "مدير المختبر · أستاذ مشارك، قسم الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "लैब निदेशक · एसोसिएट प्रोफ़ेसर, इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग विभाग, कैलगरी विश्वविद्यालय"
 picture: /images/profile/drew-steve.jpg
 category: 0
 badges: [phd, paper-accepted, teaching, service]
@@ -17,6 +23,12 @@ summary_zh: |
   <br/>
   <br/>
   欢迎访问 Drew 博士的 [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) 与[卡尔加里大学个人主页](https://profiles.ucalgary.ca/steve-drew)。
+summary_fr: "Le Dr Steve Drew dirige le DENOS Lab. Ses recherches couvrent l’apprentissage fédéré, l’informatique en périphérie, les systèmes distribués, la chaîne de blocs et l’IA en santé. Il est rédacteur associé de l’IEEE Internet of Things Journal et de Neurocomputing.\n<br/>\n<br/>\nRetrouvez le Dr Drew sur [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) et sur son [profil UCalgary](https://profiles.ucalgary.ca/steve-drew)."
+summary_ja: "Steve Drew 博士は DENOS Lab を率いています。研究分野は連合学習、エッジコンピューティング、分散システム、ブロックチェーン、医療のための AI にわたります。IEEE Internet of Things Journal と Neurocomputing の Associate Editor を務めています。\n<br/>\n<br/>\nDrew 博士の [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) と[カルガリー大学のプロフィール](https://profiles.ucalgary.ca/steve-drew)もご覧ください。"
+summary_es: "El Dr. Steve Drew dirige DENOS Lab. Su investigación abarca el aprendizaje federado, la computación en el borde, los sistemas distribuidos, blockchain y la IA para la salud. Es editor asociado de IEEE Internet of Things Journal y Neurocomputing.\n<br/>\n<br/>\nEncuentra al Dr. Drew en [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) y en su [perfil de UCalgary](https://profiles.ucalgary.ca/steve-drew)."
+summary_ko: "Steve Drew 박사는 DENOS Lab을 이끌고 있습니다. 그의 연구는 연합 학습, 엣지 컴퓨팅, 분산 시스템, 블록체인, 헬스케어 AI를 아우릅니다. 또한 IEEE Internet of Things Journal과 Neurocomputing의 부편집장을 맡고 있습니다.\n<br/>\n<br/>\nDrew 박사의 [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en)와 [캘거리 대학교 프로필](https://profiles.ucalgary.ca/steve-drew)에서 더 많은 정보를 확인하실 수 있습니다."
+summary_ar: "يقود الدكتور Steve Drew فريق DENOS Lab. تمتد أبحاثه إلى التعلّم الاتحادي والحوسبة الطرفية والأنظمة الموزّعة وسلسلة الكتل والذكاء الاصطناعي للصحة. ويشغل منصب محرّر مشارك في IEEE Internet of Things Journal وNeurocomputing.\n<br/>\n<br/>\nتجدون الدكتور Drew على [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) وفي [ملفه التعريفي في جامعة كالغاري](https://profiles.ucalgary.ca/steve-drew)."
+summary_hi: "डॉ. Steve Drew, DENOS Lab का नेतृत्व करते हैं। उनका शोध फ़ेडरेटेड लर्निंग, एज कंप्यूटिंग, वितरित प्रणालियों, ब्लॉकचेन और स्वास्थ्य के लिए AI तक फैला है। वे IEEE Internet of Things Journal और Neurocomputing के एसोसिएट एडिटर हैं।\n<br/>\n<br/>\nडॉ. Drew को [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) और उनकी [कैलगरी विश्वविद्यालय प्रोफ़ाइल](https://profiles.ucalgary.ca/steve-drew) पर देखें।"
 links:
   scholar: https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en
   website: https://profiles.ucalgary.ca/steve-drew

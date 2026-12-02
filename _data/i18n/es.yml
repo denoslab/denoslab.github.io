@@ -1,0 +1,165 @@
+# Interface strings for Spanish pages (`lang: es`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses.
+
+# Locale
+html_lang: es
+og_locale: es_ES
+home: /es/
+# Accessible name of the language menu.
+lang_menu_label: Idioma
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M] [Y]"
+month_format: "[M] [Y]"
+months: [ene, feb, mar, abr, may, jun, jul, ago, sept, oct, nov, dic]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
+
+# Home page head
+home_title: DENOS Lab | Aprendizaje Distribuido y Orquestación | Universidad de Calgary
+home_description: El Laboratorio de Aprendizaje Distribuido y Orquestación (DENOS Lab) de la Universidad de Calgary, dirigido por el Dr. Steve Drew, desarrolla sistemas inteligentes y respetuosos con la privacidad para el aprendizaje distribuido, la simulación agéntica y el razonamiento en infraestructuras de nube y borde, con aplicaciones en informática de la salud e inteligencia artificial confiable.
+home_keywords: DENOS Lab, Steve Drew, Universidad de Calgary, Escuela de Ingeniería Schulich, aprendizaje distribuido, simulación agéntica, razonamiento, computación en el borde, aprendizaje federado, agentes basados en grandes modelos de lenguaje, blockchain, informática de la salud, inteligencia artificial confiable
+home_og_title: DENOS Lab en la Universidad de Calgary
+home_og_description: Laboratorio de Aprendizaje Distribuido y Orquestación (DENOS Lab), dirigido por el Dr. Steve Drew en la Universidad de Calgary. Investigación en aprendizaje distribuido, simulación agéntica y razonamiento.
+home_h1: DENOS Lab, el Laboratorio de Aprendizaje Distribuido y Orquestación de la Universidad de Calgary
+logo_alt_home: Laboratorio de Aprendizaje Distribuido y Orquestación (DENOS Lab), Universidad de Calgary
+logo_alt: DENOS Lab, Universidad de Calgary
+logo_alt_og: Logotipo de DENOS Lab
+default_description: DENOS Lab de la Universidad de Calgary, dirigido por el Dr. Steve Drew.
+
+# Menu button
+menu_open: Abrir menú
+menu_close: Cerrar menú
+submenu_suffix: ", secciones"
+
+# Home section titles
+section_about: Sobre el laboratorio
+section_news: Noticias
+section_research: Investigación
+section_team: Equipo
+section_team_building: Actividades de equipo
+section_partnerships: Colaboraciones
+section_publications: Publicaciones destacadas
+section_calendar: Calendario
+
+# About
+intro: >-
+  El Laboratorio de Aprendizaje Distribuido y Orquestación (DENOS Lab) de la Universidad de Calgary fue fundado en 2021 por el Dr. Steve Drew, profesor asociado del Departamento de Ingeniería Eléctrica y de Software. Trabajamos en aprendizaje distribuido, simulación agéntica y razonamiento, y construimos sistemas inteligentes y respetuosos con la privacidad que abarcan infraestructuras de nube y borde.
+join_title: Únete al laboratorio
+join_text: >-
+  Buscamos estudiantes de doctorado motivados en IA agéntica, sistemas distribuidos e IA&nbsp;+&nbsp;Salud. Solo consideraremos candidaturas al programa de doctorado o de quienes planeen cursar un doctorado tras una maestría.
+join_profile: Perfil del director
+join_apply: Cómo postularse
+
+# News and team building
+news_note: ""
+news_more: Más noticias →
+read_story: Leer la noticia →
+team_building_more: Más actividades de equipo →
+view_photos: Ver fotos →
+
+# Research
+research_lead: >-
+  DENOS Lab desarrolla sistemas resilientes y respetuosos con la privacidad para el aprendizaje distribuido, la simulación agéntica y el razonamiento. Seis líneas estratégicas articulan nuestro trabajo actual.
+project_details: Detalles del proyecto →
+
+# Team groups
+team_director: Director
+team_postdocs: Investigadores posdoctorales
+team_phds: Estudiantes de doctorado
+team_mscs: Estudiantes de maestría
+team_undergrad: Estudiantes de grado y en prácticas
+team_visitors: Visitantes
+team_alumni: Exalumnos
+team_friends: Amigos
+meet_alumni: Conoce a nuestros exalumnos →
+
+# Partnerships, publications, calendar
+partnerships_lead: Colaboramos con otras disciplinas e instituciones para llevar nuestra investigación a la práctica.
+publications_lead: >-
+  Una selección de los trabajos de DENOS Lab de los últimos cinco años en aprendizaje federado, computación en el borde, IA confiable e informática de la salud. La lista completa y actualizada está en Google Scholar.
+publications_scholar: Ver todas las publicaciones en Google Scholar
+calendar_lead: Días festivos oficiales y fechas clave del año académico 2026 en Canadá.
+calendar_alt: Calendario de Canadá 2026
+calendar_caption: Canadá · 2026
+
+# Footer
+footer_sub: Aprendizaje Distribuido y Orquestación
+footer_school: Escuela de Ingeniería Schulich, Universidad de Calgary
+footer_contact: Contacto
+footer_room: ICT 539, Universidad de Calgary
+footer_explore: Explorar
+footer_about: Sobre el laboratorio
+footer_research: Investigación
+footer_news: Noticias
+footer_blog: Blog
+footer_team: Equipo
+footer_alumni: Exalumnos
+footer_publications: Publicaciones destacadas
+footer_links: Enlaces
+footer_profile: Perfil en UCalgary
+footer_rights: "&copy; 2015-2026 DENOS Lab. Todos los derechos reservados."
+
+# Sub-page header links
+back_home: ← Volver al inicio
+back_research: ← Volver a investigación
+back_news: ← Volver a noticias
+back_blog: ← Volver al blog
+back_team: ← Volver al equipo
+back_team_building: ← Volver a actividades de equipo
+
+# Project pages
+project_overview: Descripción general
+project_researchers: Investigadores
+project_capstone: Equipos de proyecto final patrocinados
+project_capstone_alt: equipo de proyecto final
+project_collaborators: Colaboradores
+project_publications: Publicaciones
+project_news: En las noticias
+project_paper: artículo
+project_all: ← Todos los proyectos de investigación
+
+# Breadcrumbs in JSON-LD
+crumb_home: Inicio
+crumb_research: Investigación
+
+# News and team building pages
+news_lead: Noticias, premios e hitos de DENOS Lab.
+news_earlier: Noticias anteriores
+all_news: ← Todas las noticias de DENOS Lab
+all_team_building: ← Todas las actividades de equipo
+team_building_lead: Almuerzos, salidas y celebraciones de DENOS Lab, de la más reciente a la más antigua.
+
+# Blog
+blog_lead: >-
+  Artículos más extensos del laboratorio sobre los estudios de posgrado, la práctica de la investigación y los sistemas que construimos. Filtra por categoría para encontrar lo que necesitas.
+blog_filter_label: Filtrar artículos por categoría
+blog_all: Todos los artículos
+blog_read: Leer el artículo →
+blog_empty: No hay artículos en esta categoría.
+all_blog: ← Todos los artículos del blog de DENOS Lab
+
+# Profiles
+profile_biography: Biografía
+profile_projects: Proyectos
+profile_publications: Publicaciones
+profile_achievements: Logros
+profile_website: Sitio web
+profile_all: ← Todos los miembros del equipo
+profile_suffix: ". DENOS Lab, Universidad de Calgary."
+
+# Breadcrumbs
+crumb_news: Noticias
+crumb_blog: Blog
+crumb_team_building: Actividades de equipo
+crumb_team: Equipo
+
+# Partner names
+partner_cemdl: Laboratorio de Datos de Medicina de Urgencias de Calgary (CEMDL)
+partner_taih_title: Centro Transdisciplinario de Inteligencia Artificial
+partner_taih: Centro Transdisciplinario de Inteligencia Artificial (TAIH)
+partner_illidan: Laboratorio de Análisis Inteligente de Datos (ILLIDAN), Universidad de Míchigan
+partner_geo_name: Laboratorio de Minería Inteligente de Datos Geoespaciales
+partner_geo_sub: Universidad de Calgary
+partner_geo_title: Laboratorio de Minería Inteligente de Datos Geoespaciales, Universidad de Calgary

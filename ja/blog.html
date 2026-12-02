@@ -1,0 +1,16 @@
+---
+layout: page
+lang: ja
+title: ブログ
+seo_title: ブログ | DENOS Lab、カルガリー大学
+permalink: /ja/blog/
+description: カルガリー大学 DENOS Lab による、大学院での学び、研究の進め方、研究室が構築するシステムについての記事とガイドです。
+schema_type: Blog
+---
+<p class="section-lead">
+  {{ site.data.i18n.ja.blog_lead }}
+</p>
+
+{% include blog-list.html %}
+
+<script defer src="{{ '/js/blog.js' | relative_url }}"></script>

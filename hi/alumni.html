@@ -1,0 +1,19 @@
+---
+layout: page
+lang: hi
+title: पूर्व सदस्य
+seo_title: "पूर्व सदस्य | DENOS Lab, कैलगरी विश्वविद्यालय"
+permalink: /hi/alumni/
+description: "कैलगरी विश्वविद्यालय की DENOS Lab के पूर्व छात्र, इंटर्न और शोधकर्ता, जिन्होंने डॉ. Steve Drew के साथ वितरित शिक्षण, एजेंटिक सिमुलेशन और तर्क पर काम किया।"
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  कैलगरी विश्वविद्यालय की DENOS Lab के पूर्व छात्र, इंटर्न और शोधकर्ता। किसी नाम पर क्लिक करके लैब में उनके समय, उनकी परियोजनाओं और उनके प्रकाशनों के बारे में पढ़ें। कुछ पूर्व सदस्यों के केवल नाम और फ़ोटो दिए गए हैं।
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

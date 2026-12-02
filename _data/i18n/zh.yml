@@ -6,10 +6,15 @@
 html_lang: zh-Hans
 og_locale: zh_CN
 home: /zh/
-# The switch shown on a Chinese page points back at the English original.
-switch_label: English
-switch_lang: en
-switch_title: Switch to English
+# Accessible name of the language menu.
+lang_menu_label: 语言
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[Y]年[m]月[d]日"
+month_format: "[Y]年[m]月"
+months: [1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月]
+# Separator between a member's name and role in the page title.
+name_sep: "，"
 
 # Home page head
 home_title: DENOS Lab | 分布式学习与编排实验室 | 卡尔加里大学

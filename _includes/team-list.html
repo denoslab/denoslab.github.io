@@ -1,6 +1,7 @@
 {%- assign hl = include.heading_level | default: 'h3' -%}
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- if page.lang == 'zh' -%}{%- assign alumni_url = '/zh/alumni/' -%}{%- else -%}{%- assign alumni_url = '/alumni/' -%}{%- endif -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign prefix = '/' | append: page.lang -%}{%- else -%}{%- assign prefix = '' -%}{%- endif -%}
+{%- assign alumni_url = prefix | append: '/alumni/' -%}
 {% include badge-sprite.html %}
 {%- assign director  = site.team | where_exp: "m", "m.category == 0" | sort: "last_name" -%}
 {%- assign postdocs  = site.team | where_exp: "m", "m.category == 5" | sort: "last_name" -%}

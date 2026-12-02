@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   智能体仿真、LLM 智能体、野火疏散
   <br/>
+summary_fr: "<br/>\nSimulation agentique, agents LLM, évacuation lors de feux de forêt\n<br/>"
+summary_ko: "<br/>\n에이전트 시뮬레이션, LLM 에이전트, 산불 대피\n<br/>"
+summary_ar: "<br/>\nالمحاكاة القائمة على الوكلاء، وكلاء النماذج اللغوية الكبيرة (LLM)، الإخلاء من حرائق الغابات\n<br/>"
+summary_hi: "<br/>\nएजेंटिक सिमुलेशन, LLM एजेंट, जंगल की आग से निकासी\n<br/>"
+summary_ja: "<br/>\nエージェント型シミュレーション、LLM エージェント、山火事避難\n<br/>"
+summary_es: "<br/>\nSimulación agéntica, agentes LLM, evacuación por incendios forestales\n<br/>"
 links:
   website: https://vimisthebest.org/
 projects:
@@ -27,6 +33,12 @@ publications:
     venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), abstract"
     year: 2026
     url: "/news/2026-ieee-smc/"
+title_fr: "Nouvelle recrue à la maîtrise, génie électrique et logiciel, Université de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 석사과정 입학 예정"
+title_ar: "طالب ماجستير مقبول، الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "आगामी MSc छात्र, इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課程入学予定者"
+title_es: "Estudiante de maestría de próximo ingreso, Ingeniería Eléctrica y de Software, Universidad de Calgary"
 ---
 
 Ruili Xu is an incoming MSc student at DENOS Lab, holding a BSc from the University of Toronto. Ruili first joined the lab as a summer intern in 2026 and continues as a graduate student in the Department of Electrical and Software Engineering.

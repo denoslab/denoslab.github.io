@@ -1,2 +1,20 @@
-{%- comment -%} The language switch link. Pass `class`. Needs i18n.html first. {%- endcomment -%}
-<a class="{{ include.class }}" href="{{ twin | relative_url }}" hreflang="{{ t.switch_lang }}" lang="{{ t.switch_lang }}" title="{{ t.switch_title }}">{{ t.switch_label }}</a>
+{%- comment -%}
+  The language menu. Needs i18n.html first. Pass `class`. With `flat=true` it
+  renders a plain row of links, used in the mobile drawer, and otherwise a
+  <details> dropdown that works with scripting off. js/lang-menu.js only closes
+  it on an outside click or Escape.
+{%- endcomment -%}
+{%- assign current = site.data.languages | where: "code", lang | first -%}
+{%- capture links -%}
+{%- for l in site.data.languages -%}
+<a class="lang-menu-link" href="{{ alt_urls[forloop.index0] | relative_url }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{% if l.code == lang %} aria-current="true"{% endif %}>{{ l.name }}</a>
+{%- endfor -%}
+{%- endcapture -%}
+{%- if include.flat -%}
+<div class="lang-menu-flat {{ include.class }}" role="group" aria-label="{{ t.lang_menu_label }}">{{ links }}</div>
+{%- else -%}
+<details class="lang-menu {{ include.class }}">
+  <summary class="lang-menu-toggle" aria-label="{{ t.lang_menu_label }}"><svg class="lang-menu-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span lang="{{ current.hreflang }}">{{ current.name }}</span></summary>
+  <div class="lang-menu-panel">{{ links }}</div>
+</details>
+{%- endif -%}

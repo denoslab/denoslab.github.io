@@ -2,13 +2,9 @@
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
 {%- assign title_key = 'title_' | append: page.lang -%}{%- assign text_key = 'text_' | append: page.lang -%}{%- assign cta_key = 'cta_' | append: page.lang -%}
 {%- assign alt_key = 'alt_' | append: page.lang -%}{%- assign label_key = 'label_' | append: page.lang -%}
-{%- comment -%} On a Chinese page an internal story links to its /zh twin when one has been written. {%- endcomment -%}
+{%- comment -%} On a translated page an internal story links to its translation when one has been written. {%- endcomment -%}
 {%- assign story_url = item.url -%}
-{%- if page.lang == 'zh' and item.external != true -%}
-  {%- assign zh_story = '/zh' | append: item.url -%}
-  {%- assign zh_hits = site.pages | where: "url", zh_story -%}
-  {%- if zh_hits.size > 0 -%}{%- assign story_url = zh_story -%}{%- endif -%}
-{%- endif -%}
+{%- if item.external != true -%}{%- include local-url.html url=item.url -%}{%- assign story_url = local_url -%}{%- endif -%}
 {%- if item.external -%}{%- assign href = item.url -%}{%- assign target = ' target="_blank" rel="noopener"' -%}{%- else -%}{%- assign href = story_url | relative_url -%}{%- assign target = '' -%}{%- endif -%}
 {%- capture img -%}<img loading="lazy" decoding="async" class="news-feature-img{% if item.image_class %} {{ item.image_class }}{% endif %}" src="{{ item.image | relative_url }}" alt="{{ item[alt_key] | default: item.alt | escape }}">{%- endcapture -%}
 {%- if item.links -%}
@@ -17,7 +13,7 @@
     {{ img }}
   </a>
   <div class="news-feature-body">
-    <span class="news-date">{{ item.date }}</span>
+    <span class="news-date">{% include local-date.html date=item.date %}</span>
     <h3 class="news-feature-title"><a href="{{ href }}"{{ target }}>{{ item[title_key] | default: item.title }}</a></h3>
     <p class="news-feature-text">
       {{ item[text_key] | default: item.text }}
@@ -25,11 +21,7 @@
     <span class="news-feature-links">
       {%- for link in item.links %}
       {%- assign link_url = link.url -%}
-      {%- if page.lang == 'zh' and link.external != true -%}
-        {%- assign zh_link = '/zh' | append: link.url -%}
-        {%- assign zh_hits = site.pages | where: "url", zh_link -%}
-        {%- if zh_hits.size > 0 -%}{%- assign link_url = zh_link -%}{%- endif -%}
-      {%- endif %}
+      {%- if link.external != true -%}{%- include local-url.html url=link.url -%}{%- assign link_url = local_url -%}{%- endif %}
       <a class="news-feature-cta" href="{% if link.external %}{{ link.url }}{% else %}{{ link_url | relative_url }}{% endif %}"{% if link.external %} target="_blank" rel="noopener"{% endif %}>{{ link[label_key] | default: link.label }}</a>
       {%- endfor %}
     </span>
@@ -39,7 +31,7 @@
 <a class="news-feature" href="{{ href }}"{{ target }}>
   {{ img }}
   <div class="news-feature-body">
-    <span class="news-date">{{ item.date }}</span>
+    <span class="news-date">{% include local-date.html date=item.date %}</span>
     <h3 class="news-feature-title">{{ item[title_key] | default: item.title }}</h3>
     <p class="news-feature-text">
       {{ item[text_key] | default: item.text }}

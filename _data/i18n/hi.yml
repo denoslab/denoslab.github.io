@@ -1,0 +1,160 @@
+# Interface strings for Hindi pages (`lang: hi`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses.
+
+# Locale
+html_lang: hi-IN
+og_locale: hi_IN
+home: /hi/
+# Accessible name of the language menu.
+lang_menu_label: "भाषा"
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M] [Y]"
+month_format: "[M] [Y]"
+months: [जनवरी, फ़रवरी, मार्च, अप्रैल, मई, जून, जुलाई, अगस्त, सितंबर, अक्टूबर, नवंबर, दिसंबर]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
+
+# Home page head
+home_title: "DENOS Lab | वितरित शिक्षण और ऑर्केस्ट्रेशन | कैलगरी विश्वविद्यालय"
+home_description: "कैलगरी विश्वविद्यालय की वितरित शिक्षण और ऑर्केस्ट्रेशन (DENOS) लैब, डॉ. Steve Drew के नेतृत्व में, क्लाउड-एज इन्फ्रास्ट्रक्चर पर वितरित शिक्षण, एजेंटिक सिमुलेशन और तर्क के लिए बुद्धिमान और गोपनीयता-संरक्षक प्रणालियाँ बनाती है, जिनके अनुप्रयोग स्वास्थ्य सूचना विज्ञान और विश्वसनीय AI में हैं।"
+home_keywords: "DENOS Lab, Steve Drew, कैलगरी विश्वविद्यालय, शुलिच इंजीनियरिंग स्कूल, वितरित शिक्षण, एजेंटिक सिमुलेशन, तर्क, एज कंप्यूटिंग, फ़ेडरेटेड लर्निंग, लार्ज लैंग्वेज मॉडल एजेंट, ब्लॉकचेन, स्वास्थ्य सूचना विज्ञान, विश्वसनीय AI"
+home_og_title: "कैलगरी विश्वविद्यालय की DENOS Lab"
+home_og_description: "वितरित शिक्षण और ऑर्केस्ट्रेशन (DENOS) लैब, कैलगरी विश्वविद्यालय में डॉ. Steve Drew के नेतृत्व में। वितरित शिक्षण, एजेंटिक सिमुलेशन और तर्क पर शोध।"
+home_h1: "DENOS Lab, कैलगरी विश्वविद्यालय की वितरित शिक्षण और ऑर्केस्ट्रेशन लैब"
+logo_alt_home: "वितरित शिक्षण और ऑर्केस्ट्रेशन (DENOS) लैब, कैलगरी विश्वविद्यालय"
+logo_alt: "DENOS Lab, कैलगरी विश्वविद्यालय"
+logo_alt_og: "DENOS Lab का लोगो"
+default_description: "कैलगरी विश्वविद्यालय की DENOS Lab, डॉ. Steve Drew के नेतृत्व में।"
+
+# Menu button
+menu_open: "मेनू खोलें"
+menu_close: "मेनू बंद करें"
+submenu_suffix: " अनुभाग"
+
+# Home section titles
+section_about: "लैब के बारे में"
+section_news: "समाचार"
+section_research: "शोध"
+section_team: "टीम"
+section_team_building: "टीम गतिविधियाँ"
+section_partnerships: "साझेदारियाँ"
+section_publications: "चयनित प्रकाशन"
+section_calendar: "कैलेंडर"
+
+# About
+intro: "कैलगरी विश्वविद्यालय की वितरित शिक्षण और ऑर्केस्ट्रेशन (DENOS) लैब की स्थापना 2021 में इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग विभाग के एसोसिएट प्रोफ़ेसर डॉ. Steve Drew ने की थी। हम वितरित शिक्षण, एजेंटिक सिमुलेशन और तर्क पर काम करते हैं और क्लाउड-एज इन्फ्रास्ट्रक्चर में फैली बुद्धिमान और गोपनीयता-संरक्षक प्रणालियाँ बनाते हैं।"
+join_title: "लैब से जुड़ें"
+join_text: "हम एजेंटिक AI, वितरित प्रणालियों और AI&nbsp;+&nbsp;स्वास्थ्य के क्षेत्र में प्रेरित PhD छात्रों की भर्ती कर रहे हैं। हम केवल उन्हीं उम्मीदवारों पर विचार करेंगे जो PhD कार्यक्रम में आवेदन कर रहे हैं या MSc कार्यक्रम के बाद PhD करने की योजना बना रहे हैं।"
+join_profile: "पर्यवेक्षक प्रोफ़ाइल"
+join_apply: "आवेदन कैसे करें"
+
+# News and team building
+news_note: ""
+news_more: "और समाचार →"
+read_story: "पूरी ख़बर पढ़ें →"
+team_building_more: "और टीम गतिविधियाँ →"
+view_photos: "तस्वीरें देखें →"
+
+# Research
+research_lead: "DENOS Lab वितरित शिक्षण, एजेंटिक सिमुलेशन और तर्क के लिए सुदृढ़ और गोपनीयता-संरक्षक प्रणालियों पर काम करती है। छह प्रमुख दिशाएँ हमारे वर्तमान कार्य का आधार हैं।"
+project_details: "परियोजना विवरण →"
+
+# Team groups
+team_director: "निदेशक"
+team_postdocs: "पोस्टडॉक्टरल शोधकर्ता"
+team_phds: "PhD छात्र"
+team_mscs: "MSc छात्र"
+team_undergrad: "स्नातक छात्र और इंटर्न"
+team_visitors: "अतिथि शोधकर्ता"
+team_alumni: "पूर्व सदस्य"
+team_friends: "मित्र"
+meet_alumni: "हमारे पूर्व सदस्यों से मिलें →"
+
+# Partnerships, publications, calendar
+partnerships_lead: "हम अपने शोध को व्यवहार में लाने के लिए विभिन्न विषयों और संस्थानों के साथ मिलकर काम करते हैं।"
+publications_lead: "पिछले पाँच वर्षों में फ़ेडरेटेड लर्निंग, एज कंप्यूटिंग, विश्वसनीय AI और स्वास्थ्य सूचना विज्ञान पर DENOS Lab के चयनित कार्य। पूरी और अद्यतन सूची Google Scholar पर उपलब्ध है।"
+publications_scholar: "Google Scholar पर सभी प्रकाशन देखें"
+calendar_lead: "कनाडा में 2026 शैक्षणिक वर्ष की सार्वजनिक छुट्टियाँ और प्रमुख तिथियाँ।"
+calendar_alt: "कनाडा 2026 कैलेंडर"
+calendar_caption: "कनाडा · 2026"
+
+# Footer
+footer_sub: "वितरित शिक्षण और ऑर्केस्ट्रेशन"
+footer_school: "शुलिच इंजीनियरिंग स्कूल, कैलगरी विश्वविद्यालय"
+footer_contact: "संपर्क"
+footer_room: "ICT 539, University of Calgary"
+footer_explore: "देखें"
+footer_about: "लैब के बारे में"
+footer_research: "शोध"
+footer_news: "समाचार"
+footer_blog: "ब्लॉग"
+footer_team: "टीम"
+footer_alumni: "पूर्व सदस्य"
+footer_publications: "चयनित प्रकाशन"
+footer_links: "लिंक"
+footer_profile: "कैलगरी विश्वविद्यालय प्रोफ़ाइल"
+footer_rights: "&copy; 2015-2026 DENOS Lab। सर्वाधिकार सुरक्षित।"
+
+# Sub-page header links
+back_home: "← मुखपृष्ठ पर लौटें"
+back_research: "← शोध पर लौटें"
+back_news: "← समाचार पर लौटें"
+back_blog: "← ब्लॉग पर लौटें"
+back_team: "← टीम पर लौटें"
+back_team_building: "← टीम गतिविधियों पर लौटें"
+
+# Project pages
+project_overview: "अवलोकन"
+project_researchers: "शोधकर्ता"
+project_capstone: "प्रायोजित कैपस्टोन टीमें"
+project_capstone_alt: "कैपस्टोन टीम"
+project_collaborators: "सहयोगी"
+project_publications: "प्रकाशन"
+project_news: "समाचारों में"
+project_paper: "शोधपत्र"
+project_all: "← सभी शोध परियोजनाएँ"
+
+# Breadcrumbs in JSON-LD
+crumb_home: "मुखपृष्ठ"
+crumb_research: "शोध"
+
+# News and team building pages
+news_lead: "DENOS Lab की ख़बरें, पुरस्कार और उपलब्धियाँ।"
+news_earlier: "पिछले समाचार"
+all_news: "← DENOS Lab के सभी समाचार"
+all_team_building: "← सभी टीम गतिविधियाँ"
+team_building_lead: "DENOS Lab के भोज, सैर और उत्सव, नवीनतम पहले।"
+
+# Blog
+blog_lead: "स्नातकोत्तर अध्ययन, शोध पद्धति और हमारे द्वारा बनाई जा रही प्रणालियों पर लैब के विस्तृत लेख। अपनी ज़रूरत की सामग्री खोजने के लिए श्रेणी के अनुसार छाँटें।"
+blog_filter_label: "श्रेणी के अनुसार लेख छाँटें"
+blog_all: "सभी लेख"
+blog_read: "लेख पढ़ें →"
+blog_empty: "इस श्रेणी में कोई लेख नहीं है।"
+all_blog: "← DENOS Lab के सभी ब्लॉग लेख"
+
+# Profiles
+profile_biography: "परिचय"
+profile_projects: "परियोजनाएँ"
+profile_publications: "प्रकाशन"
+profile_achievements: "उपलब्धियाँ"
+profile_website: "वेबसाइट"
+profile_all: "← टीम के सभी सदस्य"
+profile_suffix: "। DENOS Lab, कैलगरी विश्वविद्यालय।"
+
+# Breadcrumbs
+crumb_news: "समाचार"
+crumb_blog: "ब्लॉग"
+crumb_team_building: "टीम गतिविधियाँ"
+crumb_team: "टीम"
+
+# Partner names
+partner_cemdl: "कैलगरी आपातकालीन चिकित्सा डेटा लैब (CEMDL)"
+partner_taih_title: "अंतर्विषयक कृत्रिम बुद्धिमत्ता हब"
+partner_taih: "अंतर्विषयक कृत्रिम बुद्धिमत्ता हब (TAIH)"
+partner_illidan: "इंटेलिजेंट डेटा एनालिटिक्स (ILLIDAN) लैब, मिशिगन विश्वविद्यालय"
+partner_geo_name: "इंटेलिजेंट जियोस्पेशियल डेटा माइनिंग लैब"
+partner_geo_sub: "कैलगरी विश्वविद्यालय"
+partner_geo_title: "इंटेलिजेंट जियोस्पेशियल डेटा माइनिंग लैब, कैलगरी विश्वविद्यालय"

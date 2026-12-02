@@ -1,0 +1,19 @@
+---
+layout: page
+lang: es
+title: Exalumnos
+seo_title: Exalumnos | DENOS Lab, Universidad de Calgary
+permalink: /es/alumni/
+description: Antiguos estudiantes, estudiantes en prácticas e investigadores de DENOS Lab en la Universidad de Calgary que trabajaron con el Dr. Steve Drew en aprendizaje distribuido, simulación agéntica y razonamiento.
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  Antiguos estudiantes, estudiantes en prácticas e investigadores de DENOS Lab en la Universidad de Calgary. Selecciona un nombre para conocer su paso por el laboratorio, sus proyectos y sus publicaciones. Algunos exalumnos figuran solo con su nombre y su fotografía.
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

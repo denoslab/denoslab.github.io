@@ -1,6 +1,6 @@
 {%- include i18n.html -%}
 <!DOCTYPE html>
-<html lang="{{ t.html_lang }}">
+<html lang="{{ t.html_lang }}"{% if t.dir %} dir="{{ t.dir }}"{% endif %}>
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -59,6 +59,7 @@
 
     <!-- Mermaid, loaded only on pages that declare `mermaid: true` in front matter -->
     {% if page.mermaid %}{% include mermaid.html %}{% endif %}
+    <script defer src="{{ '/js/lang-menu.js' | relative_url }}"></script>
   </head>
 
   <body>

@@ -15,6 +15,12 @@ summary_zh: |
   <br/>
   联邦学习
   <br/>
+summary_fr: "<br/>\nApprentissage fédéré\n<br/>"
+summary_es: "<br/>\nAprendizaje federado\n<br/>"
+summary_ko: "<br/>\n연합 학습\n<br/>"
+summary_ar: "<br/>\nالتعلّم الاتحادي\n<br/>"
+summary_hi: "<br/>\nफ़ेडरेटेड लर्निंग\n<br/>"
+summary_ja: "<br/>\n連合学習\n<br/>"
 links:
   scholar: https://scholar.google.com/citations?user=AswAhh0AAAAJ&hl=en
 projects:
@@ -43,6 +49,12 @@ publications:
     authors: "Hossein KhademSohi, S. Sharifian, and K. Faez"
     venue: "IEEE ICSPIS"
     year: 2016
+title_fr: "Candidat au doctorat en génie électrique et logiciel, Université de Calgary"
+title_es: "Candidato a doctor en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 박사 후보생"
+title_ar: "مرشّح لنيل الدكتوراه في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
+title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD उम्मीदवार, कैलगरी विश्वविद्यालय"
+title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士候補者"
 ---
 
 Hossein KhademSohi is a PhD candidate at DENOS Lab working on data science and software engineering for efficient deep learning. His research covers early exit mechanisms that cut inference cost without labels, contribution estimation that makes federated learning fair and efficient, and model-agnostic federated video super-resolution.

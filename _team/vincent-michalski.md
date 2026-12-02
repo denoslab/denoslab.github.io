@@ -17,6 +17,12 @@ summary_zh: |
   <br/>
   <br/>
   欢迎访问 Vincent 的 [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)。
+summary_fr: "Le Dr Vincent Michalski est chercheur postdoctoral au DENOS Lab, où il travaille sur l’apprentissage de représentations et le raisonnement.\n<br/>\n<br/>\nRetrouvez Vincent sur [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)."
+summary_ja: "Vincent Michalski 博士は DENOS Lab の博士研究員で、表現学習と推論に取り組んでいます。\n<br/>\n<br/>\nVincent の [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ) もご覧ください。"
+summary_es: "El Dr. Vincent Michalski es investigador posdoctoral en DENOS Lab y trabaja en aprendizaje de representaciones y razonamiento.\n<br/>\n<br/>\nEncuentra a Vincent en [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)."
+summary_ko: "Vincent Michalski 박사는 DENOS Lab의 박사후연구원으로 표현 학습과 추론을 연구합니다.\n<br/>\n<br/>\nVincent의 [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)를 확인해 보세요."
+summary_ar: "الدكتور Vincent Michalski باحث ما بعد الدكتوراه في DENOS Lab، يعمل على تعلّم التمثيلات والاستدلال.\n<br/>\n<br/>\nتجدون Vincent على [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ)."
+summary_hi: "डॉ. Vincent Michalski, DENOS Lab में पोस्टडॉक्टरल शोधकर्ता हैं और रिप्रेज़ेंटेशन लर्निंग तथा तर्क पर काम करते हैं।\n<br/>\n<br/>\nVincent को [Google Scholar](https://scholar.google.com/citations?user=9BGzHdUAAAAJ) पर देखें।"
 links:
   scholar: https://scholar.google.com/citations?user=9BGzHdUAAAAJ
 publications:
@@ -44,6 +50,12 @@ publications:
     authors: "Vincent Michalski, R. Memisevic, and K. Konda"
     venue: "NeurIPS"
     year: 2014
+title_fr: "Chercheur postdoctoral, Université de Calgary"
+title_ja: "カルガリー大学 博士研究員"
+title_es: "Investigador posdoctoral, Universidad de Calgary"
+title_ko: "캘거리 대학교 박사후연구원"
+title_ar: "باحث ما بعد الدكتوراه، جامعة كالغاري"
+title_hi: "पोस्टडॉक्टरल शोधकर्ता, कैलगरी विश्वविद्यालय"
 ---
 
 Dr. Vincent Michalski is a postdoctoral researcher at DENOS Lab working on representation learning and reasoning. His earlier work spans video understanding, multimodal emotion recognition, visual reasoning, and conversational recommendation, and includes the Something-Something video database and the Theano framework, both widely used across the machine learning community.

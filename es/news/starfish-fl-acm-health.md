@@ -1,0 +1,22 @@
+---
+layout: event
+lang: es
+title: El artículo de Starfish-FL sobre analítica federada agéntica se publica en ACM Transactions on Computing for Healthcare
+seo_title: Starfish-FL se publica en ACM Transactions on Computing for Healthcare
+permalink: /es/news/starfish-fl-acm-health/
+date: 2026-08-25
+display_date: 25 ago 2026
+description: El artículo de DENOS Lab Starfish-FL, Harnessing Agentic Federated Analytics, se publica en ACM Transactions on Computing for Healthcare, y el marco de código abierto está disponible en GitHub.
+hero: /images/news/20260825-starfish-fl-acm-health/starfish-fl-logo.png
+hero_alt: El logotipo de Starfish-FL, aprendizaje federado agéntico en Python y R
+hero_link: none
+---
+El artículo de DENOS Lab [*Starfish-FL: Harnessing Agentic Federated Analytics*](https://dl.acm.org/doi/10.1145/3843774) se ha publicado en ACM Transactions on Computing for Healthcare. Sus autores son [Yunkai Bao](/es/team/yunkai-bao/), [Zainab Saad](/es/team/zainab-saad/), [Farhan Abbas](/es/team/farhan-abbas/), Kaue Duarte, Tolulope Sajobi, Bijoy Menon, Jiayu Zhou y el [Dr. Steve Drew](/es/team/steve-drew/), del Departamento de Ingeniería Eléctrica y de Software, el Departamento de Neurociencias Clínicas y el Departamento de Ciencias de la Salud Comunitaria de la Universidad de Calgary, junto con la Escuela de Información de la Universidad de Míchigan. El marco es de código abierto bajo la licencia Apache 2.0 en [github.com/denoslab/starfish-fl](https://github.com/denoslab/starfish-fl) y constituye el componente de aprendizaje y análisis federados del proyecto STARFISH del laboratorio para el intercambio seguro y transaccionable de datos de salud.
+
+El aprendizaje federado (FL) permite a hospitales e instituciones de investigación construir modelos conjuntamente sin reunir los historiales de los pacientes, pero orquestar, supervisar e interpretar un análisis federado seguía fuera del alcance de los bioestadísticos y clínicos que más lo necesitan. Starfish-FL salva esa distancia con un entorno de ejecución de agentes en varios niveles para la analítica sanitaria entre silos, construido en torno a un único invariante de seguridad. El gran modelo de lenguaje tiene un papel consultivo y no puede desencadenar por sí solo acciones con consecuencias. Los agentes operan en tres niveles. Un agente de experimentación autónomo orquesta experimentos de principio a fin mediante herramientas de línea de comandos, un agente enrutador integrado se encarga de la agregación adaptativa, la parada temprana y la clasificación de fallos, y los ganchos del agente controlador generan resúmenes por centro, alertas de valores atípicos y señales de convergencia para las personas que gestionan cada centro.
+
+Tres políticas de seguridad híbridas, SafeStop, SafeAggregate y SafeTriage, supeditan cada exclusión de un centro, cada parada temprana y cada acción de recuperación a condiciones previas deterministas, de modo que un error del modelo de lenguaje no puede provocar una transición de estado insegura mientras las propias salvaguardas sean correctas. Todas las funciones de agente son opcionales y, cuando se desactivan, el sistema vuelve con naturalidad al aprendizaje federado estándar. En su base, la plataforma incluye 21 implementaciones de tareas tanto en Python como en R, desde la regresión logística y los riesgos proporcionales de Cox hasta las curvas de Kaplan-Meier, los modelos de Poisson y binomial negativo, la regresión censurada y la imputación múltiple, cada una con diagnósticos estadísticos integrados para que los investigadores puedan trabajar en el lenguaje que ya utilizan.
+
+La evaluación se realizó con cuatro proveedores de LLM e intervalos de confianza obtenidos a partir de ejecuciones repetidas. La selección de tareas alcanzó una precisión de alrededor del 97 % con modelos alojados, la política SafeStop en línea ahorró entre el 50 % y el 70 % de las rondas de entrenamiento sin pérdida de precisión, y la validación de las políticas de seguridad mostró una tasa de acciones seguras del 100 % ante fallos inyectados, lo que confirma que son las salvaguardas deterministas, y no el modelo de lenguaje, las que preservan la seguridad.
+
+El código, la documentación y un entorno de trabajo basado en Docker para probar todo el sistema en local están en [GitHub](https://github.com/denoslab/starfish-fl), y la referencia completa de la API se encuentra en [denoslab.github.io/starfish-fl](https://denoslab.github.io/starfish-fl/). Enhorabuena a Yunkai, Zainab, Farhan y a nuestros colaboradores.

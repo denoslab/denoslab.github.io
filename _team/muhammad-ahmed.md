@@ -4,6 +4,12 @@ name: Muhammad Ahmed
 last_name: Ahmed
 title: Mitacs GRI Summer Intern, 2026
 title_zh: "Mitacs GRI 暑期实习生，2026"
+title_fr: "Stagiaire d’été Mitacs GRI, 2026"
+title_ja: "Mitacs GRI 夏季インターン、2026 年"
+title_es: "Estudiante en prácticas de verano de Mitacs GRI, 2026"
+title_ko: "Mitacs GRI 여름 인턴, 2026"
+title_ar: "متدرّب صيفي ضمن برنامج Mitacs GRI، 2026"
+title_hi: "Mitacs GRI ग्रीष्मकालीन इंटर्न, 2026"
 picture: /images/profile/muhammad-ahmed.jpg
 category: 8
 badges: [intern]

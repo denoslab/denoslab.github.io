@@ -23,40 +23,100 @@
 - id: intern
   label: Intern Program Unlocked
   label_zh: 实习项目已解锁
+  label_fr: "Programme de stage débloqué"
+  label_ja: "インターンプログラム解放"
+  label_es: "Programa de prácticas desbloqueado"
+  label_ko: "인턴 프로그램 해금"
+  label_ar: "تم فتح برنامج التدريب"
+  label_hi: "इंटर्न कार्यक्रम अनलॉक"
   meaning: Joined the lab on an internship
   meaning_zh: 以实习生身份加入实验室
+  meaning_fr: "S’est joint au laboratoire dans le cadre d’un stage"
+  meaning_ja: "インターンとして研究室に参加"
+  meaning_es: "Se incorporó al laboratorio con unas prácticas"
+  meaning_ko: "인턴으로 연구실에 합류"
+  meaning_ar: "انضم إلى المختبر متدرّبًا"
+  meaning_hi: "इंटर्नशिप पर लैब से जुड़े"
   light: "#aab3c0"
   deep: "#6f7a8a"
   ink: "#ffffff"
 - id: msc
   label: MSc Program Unlocked
   label_zh: 硕士项目已解锁
+  label_fr: "Programme de maîtrise débloqué"
+  label_ja: "修士課程解放"
+  label_es: "Programa de maestría desbloqueado"
+  label_ko: "석사 프로그램 해금"
+  label_ar: "تم فتح برنامج الماجستير"
+  label_hi: "MSc कार्यक्रम अनलॉक"
   meaning: Enrolled in the MSc program
   meaning_zh: 注册硕士项目
+  meaning_fr: "Inscription au programme de maîtrise"
+  meaning_ja: "修士課程に在籍"
+  meaning_es: "Se matriculó en el programa de maestría"
+  meaning_ko: "석사과정에 등록"
+  meaning_ar: "التحق ببرنامج الماجستير"
+  meaning_hi: "MSc कार्यक्रम में नामांकित"
   light: "#4d86ca"
   deep: "#24538f"
   ink: "#ffffff"
 - id: phd
   label: PhD Program Unlocked
   label_zh: 博士项目已解锁
+  label_fr: "Programme de doctorat débloqué"
+  label_ja: "博士課程解放"
+  label_es: "Programa de doctorado desbloqueado"
+  label_ko: "박사 프로그램 해금"
+  label_ar: "تم فتح برنامج الدكتوراه"
+  label_hi: "PhD कार्यक्रम अनलॉक"
   meaning: Enrolled in the PhD program
   meaning_zh: 注册博士项目
+  meaning_fr: "Inscription au programme de doctorat"
+  meaning_ja: "博士課程に在籍"
+  meaning_es: "Se matriculó en el programa de doctorado"
+  meaning_ko: "박사과정에 등록"
+  meaning_ar: "التحق ببرنامج الدكتوراه"
+  meaning_hi: "PhD कार्यक्रम में नामांकित"
   light: "#2f5aa8"
   deep: "#122c58"
   ink: "#ffffff"
 - id: paper-submitted
   label: Paper Submission Unlocked
   label_zh: 论文投稿已解锁
+  label_fr: "Soumission d’article débloquée"
+  label_ja: "論文投稿解放"
+  label_es: "Envío de artículo desbloqueado"
+  label_ko: "논문 투고 해금"
+  label_ar: "تم فتح تقديم الأوراق"
+  label_hi: "शोधपत्र प्रस्तुति अनलॉक"
   meaning: Sent a paper to a venue
   meaning_zh: 向会议或期刊投出一篇论文
+  meaning_fr: "A soumis un article à une conférence ou à une revue"
+  meaning_ja: "学会または論文誌に論文を投稿"
+  meaning_es: "Envió un artículo a un congreso o una revista"
+  meaning_ko: "학회나 학술지에 논문을 투고"
+  meaning_ar: "قدّم ورقة بحثية إلى مؤتمر أو مجلة"
+  meaning_hi: "किसी सम्मेलन या जर्नल को शोधपत्र भेजा"
   light: "#e6bc46"
   deep: "#a8820a"
   ink: "#ffffff"
 - id: paper-accepted
   label: Paper Acceptance Unlocked
   label_zh: 论文录用已解锁
+  label_fr: "Acceptation d’article débloquée"
+  label_ja: "論文採録解放"
+  label_es: "Aceptación de artículo desbloqueada"
+  label_ko: "논문 채택 해금"
+  label_ar: "تم فتح قبول الأوراق"
+  label_hi: "शोधपत्र स्वीकृति अनलॉक"
   meaning: Had a paper accepted
   meaning_zh: 有一篇论文被录用
+  meaning_fr: "A fait accepter un article"
+  meaning_ja: "論文が採録された"
+  meaning_es: "Logró que aceptaran un artículo"
+  meaning_ko: "논문이 채택됨"
+  meaning_ar: "قُبلت له ورقة بحثية"
+  meaning_hi: "एक शोधपत्र स्वीकृत हुआ"
   light: "#ffe071"
   deep: "#e0a30a"
   ink: "#0a1830"
@@ -64,16 +124,40 @@
 - id: teaching
   label: Teaching Unlocked
   label_zh: 教学已解锁
+  label_fr: "Enseignement débloqué"
+  label_ja: "教育解放"
+  label_es: "Docencia desbloqueada"
+  label_ko: "강의 해금"
+  label_ar: "تم فتح التدريس"
+  label_hi: "अध्यापन अनलॉक"
   meaning: Taught or assisted a course
   meaning_zh: 讲授或协助讲授一门课程
+  meaning_fr: "A donné un cours ou y a contribué comme auxiliaire"
+  meaning_ja: "授業を担当または補助"
+  meaning_es: "Impartió un curso o colaboró en su docencia"
+  meaning_ko: "강의를 맡거나 보조"
+  meaning_ar: "درّس مقررًا أو ساعد في تدريسه"
+  meaning_hi: "कोई पाठ्यक्रम पढ़ाया या पढ़ाने में सहायता की"
   light: "#5fbf86"
   deep: "#2b7d52"
   ink: "#ffffff"
 - id: service
   label: Service Unlocked
   label_zh: 学术服务已解锁
+  label_fr: "Service à la communauté débloqué"
+  label_ja: "学術貢献解放"
+  label_es: "Servicio académico desbloqueado"
+  label_ko: "학술 봉사 해금"
+  label_ar: "تم فتح الخدمة الأكاديمية"
+  label_hi: "अकादमिक सेवा अनलॉक"
   meaning: Reviewed for or helped run a venue
   meaning_zh: 为会议或期刊审稿或参与组织
+  meaning_fr: "A évalué des articles pour une conférence ou une revue, ou contribué à son organisation"
+  meaning_ja: "学会や論文誌の査読または運営に協力"
+  meaning_es: "Revisó artículos para un congreso o una revista o ayudó a organizarlos"
+  meaning_ko: "학회나 학술지의 심사 또는 운영에 참여"
+  meaning_ar: "حكّم أبحاثًا لمؤتمر أو مجلة أو أسهم في تنظيمه"
+  meaning_hi: "किसी सम्मेलन या जर्नल के लिए समीक्षा की या उसके आयोजन में मदद की"
   light: "#9b7ad4"
   deep: "#5c3f9e"
   ink: "#ffffff"

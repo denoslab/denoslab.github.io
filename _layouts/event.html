@@ -2,7 +2,7 @@
 layout: page
 ---
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- if page.lang == 'zh' -%}{%- assign zh_prefix = '/zh' -%}{%- else -%}{%- assign zh_prefix = '' -%}{%- endif -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign prefix = '/' | append: page.lang -%}{%- else -%}{%- assign prefix = '' -%}{%- endif -%}
 {% if page.display_date %}<p class="event-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.display_date }}</time></p>{% endif %}
 
 {% if page.hero %}
@@ -14,4 +14,4 @@ layout: page
   {{ content }}
 </div>
 
-<p class="event-back">{% if page.url contains '/team-building/' %}<a href="{{ zh_prefix | append: '/team-building/' | relative_url }}">{{ t.all_team_building }}</a>{% else %}<a href="{{ zh_prefix | append: '/news/' | relative_url }}">{{ t.all_news }}</a>{% endif %}</p>
+<p class="event-back">{% if page.url contains '/team-building/' %}<a href="{{ prefix | append: '/team-building/' | relative_url }}">{{ t.all_team_building }}</a>{% else %}<a href="{{ prefix | append: '/news/' | relative_url }}">{{ t.all_news }}</a>{% endif %}</p>

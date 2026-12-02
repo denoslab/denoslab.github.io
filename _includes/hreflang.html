@@ -1,12 +1,7 @@
-{%- comment -%} Alternate-language links for the head. Needs i18n.html first. {%- endcomment -%}
-{%- if has_twin %}
-    {%- if lang == 'zh' %}
-    <link rel="alternate" hreflang="en" href="{{ twin | absolute_url }}" />
-    <link rel="alternate" hreflang="zh-Hans" href="{{ page.url | absolute_url }}" />
-    <link rel="alternate" hreflang="x-default" href="{{ twin | absolute_url }}" />
-    {%- else %}
-    <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}" />
-    <link rel="alternate" hreflang="zh-Hans" href="{{ twin | absolute_url }}" />
-    <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}" />
-    {%- endif %}
+{%- comment -%} Alternate-language links for the head, one per existing translation plus x-default on the English page. Needs i18n.html first. {%- endcomment -%}
+{%- if alt_count > 1 %}
+  {%- for l in site.data.languages %}{%- if alt_found[forloop.index0] == 'y' %}
+    <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ alt_urls[forloop.index0] | absolute_url }}" />
+  {%- endif %}{%- endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ alt_urls[0] | absolute_url }}" />
 {%- endif %}

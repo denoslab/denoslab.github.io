@@ -1,12 +1,12 @@
 {%- comment -%}
   The blog index. Posts come from the `blog` collection, newest first, and the
   category chips are derived from the posts themselves so the filter bar never
-  drifts from what is published. A Chinese page lists the _blog_zh posts, so its
+  drifts from what is published. A translated page lists the blog_<lang> posts, so its
   chips are the Chinese categories. The bar starts `hidden` and js/blog.js reveals
   it, so with scripting off the page still lists every post.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- if page.lang == 'zh' -%}{%- assign source = site.blog_zh -%}{%- else -%}{%- assign source = site.blog -%}{%- endif -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign coll = 'blog_' | append: page.lang -%}{%- assign source = site[coll] -%}{%- else -%}{%- assign source = site.blog -%}{%- endif -%}
 {%- assign posts = source | sort: 'date' | reverse -%}
 {%- assign catbuf = '' -%}
 {%- for post in posts -%}
@@ -22,14 +22,14 @@
   {%- for category in categories %}
   {%- assign count = 0 -%}
   {%- for post in posts -%}{%- if post.categories contains category -%}{%- assign count = count | plus: 1 -%}{%- endif -%}{%- endfor %}
-  <button class="blog-chip" type="button" data-category="{{ category | slugify }}" aria-pressed="false">{{ category }} <span class="blog-chip-count">{{ count }}</span></button>
+  <button class="blog-chip" type="button" data-category="{{ category | slugify: 'raw' }}" aria-pressed="false">{{ category }} <span class="blog-chip-count">{{ count }}</span></button>
   {%- endfor %}
 </div>
 {%- endif %}
 
 <div class="blog-posts" id="blog-posts">
   {%- for post in posts %}
-  {%- capture slugs %}{% for category in post.categories %}{{ category | slugify }} {% endfor %}{% endcapture %}
+  {%- capture slugs %}{% for category in post.categories %}{{ category | slugify: 'raw' }} {% endfor %}{% endcapture %}
   <article class="post-card" data-categories="{{ slugs | strip }}">
     <span class="news-date">{{ post.display_date | default: post.date | date: "%b %-d, %Y" }}</span>
     <h3 class="post-card-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
