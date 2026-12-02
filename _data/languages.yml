@@ -1,29 +1,40 @@
 # Site languages, in the order the language menu lists them. English is the
 # default and lives at the root. Every other language lives at /<code> + the
 # English path. `hreflang` is the tag used in alternate links and lang
-# attributes, `dir: rtl` marks a right-to-left script.
+# attributes, `dir: rtl` marks a right-to-left script. `flag` names the icon
+# in images/flags/ (4:3 SVGs from the MIT-licensed flag-icons package, with
+# Spain's civil flag in place of the one with the coat of arms, which is
+# unreadable at menu size). English uses the Canadian flag.
 - code: en
+  flag: ca
   name: English
   hreflang: en
 - code: fr
+  flag: fr
   name: Français
   hreflang: fr
 - code: zh
+  flag: cn
   name: 简体中文
   hreflang: zh-Hans
 - code: ar
+  flag: eg
   name: العربية
   hreflang: ar
   dir: rtl
 - code: hi
+  flag: in
   name: हिन्दी
   hreflang: hi
 - code: ja
+  flag: jp
   name: 日本語
   hreflang: ja
 - code: ko
+  flag: kr
   name: 한국어
   hreflang: ko
 - code: es
+  flag: es
   name: Español
   hreflang: es
