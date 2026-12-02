@@ -10,7 +10,7 @@ hero: /images/news/20261126-hossein-phd-defence/defense-committee.jpg
 hero_alt: Hossein KhademSohi 站在投影的 Zoom 远程考官画面前微笑，身旁是 Steve Drew 博士与实验室成员
 hero_caption: 居中为 Hossein KhademSohi，他在博士论文答辩后与右二的 Steve Drew 博士、实验室成员以及 Zoom 上的答辩委员会成员合影。
 ---
-卡尔加里讯。DENOS Lab 博士候选人 [Hossein KhademSohi](/zh/team/hossein-khademsohi/) 于 11 月 26 日星期四在卡尔加里大学舒立克工程学院电气与软件工程系顺利通过博士论文答辩。他由 Steve Drew 博士与 Hadi Hemmati 博士共同指导，继 [Jiajun Wu](/zh/news/2026-jiajun-wu-phd-defense/) 三天前通过答辩之后，成为 DENOS Lab 第二位博士毕业生。
+卡尔加里讯。DENOS Lab 博士候选人 [Hossein KhademSohi](/zh/team/hossein-khademsohi/) 于 11 月 26 日星期四在卡尔加里大学舒立克工程学院电气与软件工程系顺利通过博士论文答辩。他由 Steve Drew 博士与 Hadi Hemmati 博士共同指导，成为 DENOS Lab 第二位博士毕业生。
 
 他的博士论文 *Efficient Client Contribution Evaluation in Heterogeneous Federated Learning Systems* 从设备在内存、算力和数据上的差异出发。完整的网络对小型设备而言可能开销过大，而在联邦学习（FL）中，共同训练的客户端所上传的更新对共享模型的帮助也并不均等。衡量这种帮助既耗时又难以准确，论文探讨如何高效地衡量它，并让它决定由谁参与训练、训练哪种规模的模型，以及其更新占多大权重。
 
