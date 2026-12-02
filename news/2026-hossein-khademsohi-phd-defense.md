@@ -9,7 +9,7 @@ hero: /images/news/20261126-hossein-phd-defence/defense-committee.jpg
 hero_alt: Hossein KhademSohi smiling in front of a projected Zoom call with remote examiners, beside Dr. Steve Drew and lab members
 hero_caption: Hossein KhademSohi, centre, after his PhD defense with Dr. Steve Drew, second from right, lab members, and the examining committee over Zoom.
 ---
-CALGARY. DENOS Lab PhD candidate [Hossein KhademSohi](/team/hossein-khademsohi/) successfully defended his doctoral thesis on Thursday, Nov. 26, in the Department of Electrical and Software Engineering at the Schulich School of Engineering, University of Calgary. Co-supervised by Dr. Steve Drew and Dr. Hadi Hemmati, he becomes the second PhD graduate of DENOS Lab, three days after [Jiajun Wu](/news/2026-jiajun-wu-phd-defense/).
+CALGARY. DENOS Lab PhD candidate [Hossein KhademSohi](/team/hossein-khademsohi/) successfully defended his doctoral thesis on Thursday, Nov. 26, in the Department of Electrical and Software Engineering at the Schulich School of Engineering, University of Calgary. Co-supervised by Dr. Steve Drew and Dr. Hadi Hemmati, he becomes the second PhD graduate of DENOS Lab.
 
 His thesis, *Efficient Client Contribution Evaluation in Heterogeneous Federated Learning Systems*, starts from the fact that devices differ in memory, computing power, and data. A full network can be too costly for a small device, and in federated learning (FL) the clients that train together send updates that help the shared model unequally. Measuring that help is slow and hard to get right, and the thesis asks how to measure it efficiently and then let it decide who trains, on what model, and how much their update counts.
 
