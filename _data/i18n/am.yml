@@ -1,0 +1,166 @@
+# Interface strings for Amharic pages (`lang: am`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses. Months are the Gregorian months in Ethiopic script, not the
+# Ethiopian calendar, since every date on the site is Gregorian.
+
+# Locale
+html_lang: am
+og_locale: am_ET
+home: /am/
+# Accessible name of the language menu.
+lang_menu_label: ቋንቋ
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[M] [d]፣ [Y]"
+month_format: "[M] [Y]"
+months: [ጃንዩወሪ, ፌብሩወሪ, ማርች, ኤፕሪል, ሜይ, ጁን, ጁላይ, ኦገስት, ሴፕቴምበር, ኦክቶበር, ኖቬምበር, ዲሴምበር]
+# Separator between a member's name and role in the page title.
+name_sep: "፣ "
+
+# Home page head
+home_title: DENOS Lab | የተሰራጨ ትምህርት እና ኦርኬስትሬሽን | ካልጋሪ ዩኒቨርሲቲ
+home_description: በካልጋሪ ዩኒቨርሲቲ የሚገኘውና በዶ/ር Steve Drew የሚመራው የተሰራጨ ትምህርት እና ኦርኬስትሬሽን ቤተ ሙከራ (DENOS Lab) በክላውድ እና edge መሠረተ ልማቶች ላይ ለተሰራጨ ትምህርት፣ በኤጀንቶች ለሚመራ ሲሙሌሽን እና ለምክንያታዊ አስተሳሰብ የሚያገለግሉ ብልህና ግላዊነትን የሚጠብቁ ሥርዓቶችን ይገነባል፣ ሥራዎቹም በጤና ኢንፎርማቲክስ እና በአስተማማኝ ሰው ሰራሽ አስተውሎት ላይ ይተገበራሉ።
+home_keywords: DENOS Lab, Steve Drew, ካልጋሪ ዩኒቨርሲቲ, Schulich የምህንድስና ትምህርት ቤት, የተሰራጨ ትምህርት, በኤጀንቶች የሚመራ ሲሙሌሽን, ምክንያታዊ አስተሳሰብ, edge computing, federated learning, የትልቅ የቋንቋ ሞዴል ኤጀንቶች, ብሎክቼይን, የጤና ኢንፎርማቲክስ, አስተማማኝ ሰው ሰራሽ አስተውሎት
+home_og_title: DENOS Lab በካልጋሪ ዩኒቨርሲቲ
+home_og_description: በካልጋሪ ዩኒቨርሲቲ በዶ/ር Steve Drew የሚመራው የተሰራጨ ትምህርት እና ኦርኬስትሬሽን ቤተ ሙከራ (DENOS Lab)። በተሰራጨ ትምህርት፣ በኤጀንቶች በሚመራ ሲሙሌሽን እና በምክንያታዊ አስተሳሰብ ላይ የሚደረግ ምርምር።
+home_h1: DENOS Lab፣ የካልጋሪ ዩኒቨርሲቲ የተሰራጨ ትምህርት እና ኦርኬስትሬሽን ቤተ ሙከራ
+logo_alt_home: የተሰራጨ ትምህርት እና ኦርኬስትሬሽን ቤተ ሙከራ (DENOS Lab)፣ ካልጋሪ ዩኒቨርሲቲ
+logo_alt: DENOS Lab፣ ካልጋሪ ዩኒቨርሲቲ
+logo_alt_og: የDENOS Lab አርማ
+default_description: በካልጋሪ ዩኒቨርሲቲ የሚገኘውና በዶ/ር Steve Drew የሚመራው DENOS Lab።
+
+# Menu button
+menu_open: ምናሌውን ክፈት
+menu_close: ምናሌውን ዝጋ
+submenu_suffix: " ክፍሎች"
+
+# Home section titles
+section_about: ስለ ቤተ ሙከራው
+section_news: ዜና
+section_research: ምርምር
+section_team: ቡድን
+section_team_building: የቡድን ግንባታ
+section_partnerships: አጋርነቶች
+section_publications: የተመረጡ የምርምር ህትመቶች
+section_calendar: የቀን መቁጠሪያ
+
+# About
+intro: >-
+  በካልጋሪ ዩኒቨርሲቲ የሚገኘው የተሰራጨ ትምህርት እና ኦርኬስትሬሽን ቤተ ሙከራ (DENOS Lab) በኤሌክትሪካል እና ሶፍትዌር ምህንድስና ትምህርት ክፍል ተባባሪ ፕሮፌሰር በሆኑት በዶ/ር Steve Drew በ2021 ተመሠረተ። በተሰራጨ ትምህርት፣ በኤጀንቶች በሚመራ ሲሙሌሽን እና በምክንያታዊ አስተሳሰብ ላይ እንሠራለን፣ በክላውድ እና edge መሠረተ ልማቶች ላይ የሚዘረጉ ብልህና ግላዊነትን የሚጠብቁ ሥርዓቶችንም እንገነባለን።
+join_title: ቤተ ሙከራውን ይቀላቀሉ
+join_text: >-
+  በአሁኑ ጊዜ በኤጀንታዊ ሰው ሰራሽ አስተውሎት፣ በተሰራጩ ሥርዓቶች እና በሰው ሰራሽ አስተውሎት&nbsp;+&nbsp;ጤና ዘርፎች ላይ መሥራት የሚፈልጉ ትጉህ የዶክትሬት ተማሪዎችን እየመለመልን ነው። የምንመለከተው ለዶክትሬት ፕሮግራም የሚያመለክቱ ወይም ከማስተርስ ፕሮግራም በኋላ ዶክትሬት ለመቀጠል ያቀዱ አመልካቾችን ብቻ ነው።
+join_profile: የአማካሪው መገለጫ
+join_apply: እንዴት ማመልከት እንደሚቻል
+
+# News and team building
+news_note: ""
+news_more: ተጨማሪ ዜና →
+read_story: ሙሉውን ያንብቡ →
+team_building_more: ተጨማሪ የቡድን ግንባታ →
+view_photos: ፎቶዎቹን ይመልከቱ →
+
+# Research
+research_lead: >-
+  DENOS Lab ለተሰራጨ ትምህርት፣ በኤጀንቶች ለሚመራ ሲሙሌሽን እና ለምክንያታዊ አስተሳሰብ የሚያገለግሉ ጠንካራና ግላዊነትን የሚጠብቁ ሥርዓቶችን ይገነባል። የአሁኑ ሥራችን በስድስት ዋና ዋና የምርምር አቅጣጫዎች ላይ የተመሠረተ ነው።
+project_details: የፕሮጀክቱ ዝርዝር →
+
+# Team groups
+team_director: ዳይሬክተር
+team_postdocs: የድህረ ዶክትሬት ተመራማሪዎች
+team_phds: የዶክትሬት ተማሪዎች
+team_mscs: የማስተርስ ተማሪዎች
+team_undergrad: የመጀመሪያ ዲግሪ ተማሪዎች እና ተለማማጆች
+team_visitors: ጎብኚ ተመራማሪዎች
+team_alumni: የቀድሞ አባላት
+team_friends: ወዳጆች
+meet_alumni: የቀድሞ አባላቶቻችንን ይተዋወቁ →
+
+# Partnerships, publications, calendar
+partnerships_lead: ምርምራችንን ወደ ተግባር ለማሸጋገር ከተለያዩ የሙያ ዘርፎችና ተቋማት ጋር በትብብር እንሠራለን።
+publications_lead: >-
+  DENOS Lab ባለፉት አምስት ዓመታት በfederated learning፣ በedge computing፣ በአስተማማኝ ሰው ሰራሽ አስተውሎት እና በጤና ኢንፎርማቲክስ ላይ ካከናወናቸው ሥራዎች የተመረጡ። የተሟላውና ወቅታዊው ዝርዝር በGoogle Scholar ላይ ይገኛል።
+publications_scholar: ሁሉንም ህትመቶች በGoogle Scholar ላይ ይመልከቱ
+calendar_lead: በካናዳ የ2026 የትምህርት ዓመት ሕዝባዊ በዓላት እና ዋና ዋና ቀናት።
+calendar_alt: የካናዳ የ2026 የቀን መቁጠሪያ
+calendar_caption: ካናዳ · 2026
+
+# Footer
+footer_sub: የተሰራጨ ትምህርት እና ኦርኬስትሬሽን
+footer_school: Schulich የምህንድስና ትምህርት ቤት፣ ካልጋሪ ዩኒቨርሲቲ
+footer_contact: አድራሻ
+footer_room: ICT 539, University of Calgary
+footer_explore: ያስሱ
+footer_about: ስለ ቤተ ሙከራው
+footer_research: ምርምር
+footer_news: ዜና
+footer_blog: ብሎግ
+footer_team: ቡድን
+footer_alumni: የቀድሞ አባላት
+footer_publications: የተመረጡ የምርምር ህትመቶች
+footer_links: ማስፈንጠሪያዎች
+footer_profile: የUCalgary መገለጫ
+footer_rights: "&copy; 2015-2026 DENOS Lab። መብቱ በሕግ የተጠበቀ ነው።"
+
+# Sub-page header links
+back_home: ← ወደ መነሻ ገጽ ተመለስ
+back_research: ← ወደ ምርምር ተመለስ
+back_news: ← ወደ ዜና ተመለስ
+back_blog: ← ወደ ብሎግ ተመለስ
+back_team: ← ወደ ቡድን ተመለስ
+back_team_building: ← ወደ የቡድን ግንባታ ተመለስ
+
+# Project pages
+project_overview: አጠቃላይ እይታ
+project_researchers: ተመራማሪዎች
+project_capstone: በቤተ ሙከራው የተደገፉ የመመረቂያ ፕሮጀክት ቡድኖች
+project_capstone_alt: የመመረቂያ ፕሮጀክት ቡድን
+project_collaborators: ተባባሪዎች
+project_publications: የምርምር ህትመቶች
+project_news: በዜና ውስጥ
+project_paper: ጽሑፍ
+project_all: ← ሁሉም የምርምር ፕሮጀክቶች
+
+# Breadcrumbs in JSON-LD
+crumb_home: መነሻ ገጽ
+crumb_research: ምርምር
+
+# News and team building pages
+news_lead: የDENOS Lab ዜናዎች፣ ሽልማቶች እና ጉልህ ምዕራፎች።
+news_earlier: የቀድሞ ዜናዎች
+all_news: ← ሁሉም የDENOS Lab ዜናዎች
+all_team_building: ← ሁሉም የቡድን ግንባታ ዝግጅቶች
+team_building_lead: የDENOS Lab የምሳ ግብዣዎች፣ ሽርሽሮች እና ክብረ በዓላት፣ ከቅርብ ጊዜው ጀምሮ።
+
+# Blog
+blog_lead: >-
+  ስለ ድህረ ምረቃ ትምህርት፣ ስለ ምርምር አሠራር እና ስለምንገነባቸው ሥርዓቶች ከቤተ ሙከራው የቀረቡ ሰፋ ያሉ ጽሑፎች። የሚፈልጉትን ለማግኘት በምድብ ያጣሩ።
+blog_filter_label: ጽሑፎችን በምድብ ያጣሩ
+blog_all: ሁሉም ጽሑፎች
+blog_read: ጽሑፉን ያንብቡ →
+blog_empty: በዚህ ምድብ ውስጥ ምንም ጽሑፍ የለም።
+all_blog: ← ሁሉም የDENOS Lab የብሎግ ጽሑፎች
+
+# Profiles
+profile_biography: የሕይወት ታሪክ
+profile_projects: ፕሮጀክቶች
+profile_publications: የምርምር ህትመቶች
+profile_achievements: ስኬቶች
+profile_website: ድረ ገጽ
+profile_all: ← ሁሉም የቡድኑ አባላት
+profile_suffix: "። DENOS Lab፣ ካልጋሪ ዩኒቨርሲቲ።"
+
+# Breadcrumbs
+crumb_news: ዜና
+crumb_blog: ብሎግ
+crumb_team_building: የቡድን ግንባታ
+crumb_team: ቡድን
+
+# Partner names
+partner_cemdl: የካልጋሪ የድንገተኛ ሕክምና የመረጃ ቤተ ሙከራ (CEMDL)
+partner_taih_title: የዘርፈ ብዙ ሰው ሰራሽ አስተውሎት ማዕከል
+partner_taih: የዘርፈ ብዙ ሰው ሰራሽ አስተውሎት ማዕከል (TAIH)
+partner_illidan: የብልህ የመረጃ ትንተና ቤተ ሙከራ (ILLIDAN)፣ ሚሺጋን ዩኒቨርሲቲ
+partner_geo_name: የብልህ የጂኦስፓሻል መረጃ ቁፋሮ ቤተ ሙከራ
+partner_geo_sub: ካልጋሪ ዩኒቨርሲቲ
+partner_geo_title: የብልህ የጂኦስፓሻል መረጃ ቁፋሮ ቤተ ሙከራ፣ ካልጋሪ ዩኒቨርሲቲ

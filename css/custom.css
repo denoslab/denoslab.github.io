@@ -36,9 +36,9 @@ html[lang="zh-Hans"] {
   --font-serif:  "Source Serif 4", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
 }
 
-/* Arabic, Hindi, Japanese, and Korean pages likewise keep the Latin faces for
+/* Arabic, Hindi, Japanese, Korean, Persian, Urdu, and Amharic pages likewise keep the Latin faces for
    names and terms and fall back to the system faces for their own script. */
-html[lang="ar"] {
+html[lang="ar"], html[lang="fa"], html[lang="ur"] {
   --font-sans:   "Inter Tight", "Geeza Pro", "SF Arabic", "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
   --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Geeza Pro", "Segoe UI", monospace;
   --font-serif:  "Source Serif 4", "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif;
@@ -58,8 +58,16 @@ html[lang="ko"] {
   --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Apple SD Gothic Neo", "Malgun Gothic", monospace;
   --font-serif:  "Source Serif 4", "AppleMyungjo", "Noto Serif CJK KR", "Noto Serif KR", "Batang", serif;
 }
-/* Letter spacing tuned for Latin reads too tight in Arabic, which joins its letters. */
-html[lang="ar"] body { letter-spacing: 0; }
+/* Persian and Urdu share the Arabic faces. Urdu stays in Naskh on purpose,
+   since a Nastaliq face needs far more line height than the headings and
+   cards allow. Amharic uses the system Ethiopic faces. */
+html[lang="am"] {
+  --font-sans:   "Inter Tight", "Kefa", "Noto Sans Ethiopic", "Ebrima", "Nyala", "Abyssinica SIL", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Kefa", "Noto Sans Ethiopic", "Ebrima", monospace;
+  --font-serif:  "Source Serif 4", "Kefa", "Noto Serif Ethiopic", "Nyala", "Abyssinica SIL", serif;
+}
+/* Letter spacing tuned for Latin reads too tight in the Arabic script, which joins its letters. */
+html[lang="ar"] body, html[lang="fa"] body, html[lang="ur"] body { letter-spacing: 0; }
 html[dir="rtl"] .post-content pre,
 html[dir="rtl"] .diagram,
 html[dir="rtl"] code { direction: ltr; }
@@ -235,9 +243,12 @@ strong, b { font-weight: 600; }
   top: calc(100% + .6rem);
   inset-inline-end: 0;
   z-index: 60;
-  min-width: 16rem;
-  display: flex;
-  flex-direction: column;
+  /* Two columns, so the list stays short as languages are added. */
+  display: grid;
+  grid-template-columns: repeat(2, minmax(15rem, 1fr));
+  gap: 0 .4rem;
+  max-height: calc(100vh - 10rem);
+  overflow-y: auto;
   padding: .6rem;
   background: #fff;
   border: 1px solid var(--line);

@@ -4,7 +4,8 @@
 # attributes, `dir: rtl` marks a right-to-left script. `flag` names the icon
 # in images/flags/ (4:3 SVGs from the MIT-licensed flag-icons package, with
 # Spain's civil flag in place of the one with the coat of arms, which is
-# unreadable at menu size). English uses the Canadian flag.
+# unreadable at menu size). English uses the Canadian flag, Arabic the
+# Egyptian, and Portuguese, written in its Brazilian form, the Brazilian.
 - code: en
   flag: ca
   name: English
@@ -38,3 +39,29 @@
   flag: es
   name: Español
   hreflang: es
+- code: pt
+  flag: br
+  name: Português
+  hreflang: pt
+- code: tr
+  flag: tr
+  name: Türkçe
+  hreflang: tr
+- code: vi
+  flag: vn
+  name: Tiếng Việt
+  hreflang: vi
+- code: fa
+  flag: ir
+  name: فارسی
+  hreflang: fa
+  dir: rtl
+- code: ur
+  flag: pk
+  name: اردو
+  hreflang: ur
+  dir: rtl
+- code: am
+  flag: et
+  name: አማርኛ
+  hreflang: am

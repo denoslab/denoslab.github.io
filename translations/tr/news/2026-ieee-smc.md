@@ -1,0 +1,23 @@
+---
+layout: event
+lang: tr
+title: "Ruili Xu’nun ajan tabanlı orman yangını tahliye simülasyonu çalışması IEEE SMC 2026’da sunuldu"
+permalink: /tr/news/2026-ieee-smc/
+date: 2026-10-07
+display_date: 7 Eki 2026
+description: Dr. Steve Drew, DENOS Lab’e yakında katılacak öğrenci Ruili Xu’nun bir bildiri özetini Washington eyaletinin Bellevue kentinde düzenlenen 2026 IEEE International Conference on Systems, Man, and Cybernetics’te sundu. Çalışma, laboratuvarın orman yangını tahliye simülatörünü LLM ajanlarına dayalı sosyal simülasyon çerçevesi OASIS ile birleştirerek resmi uyarıların, çevredekilerin davranışlarının ve öneri algoritmalarının sakinlerin ne zaman ayrılacağını nasıl biçimlendirdiğini inceliyor.
+hero: /images/news/20261007-ieee-smc/steve-drew-smc-banner.jpg
+hero_alt: Dr. Steve Drew, üzerinde IEEE International Conference on Systems, Man, and Cybernetics, Human-Centric Intelligence Shaping the Digital Future, October 4 to 7, 2026, Bellevue, WA, USA yazan IEEE SMC 2026 afişinin önünde duruyor
+hero_caption: Dr. Steve Drew, bildiri özetini 7 Ekim’de sunduğu Washington eyaletinin Bellevue kentindeki IEEE SMC 2026’da.
+---
+BELLEVUE, WASHINGTON. DENOS Lab direktörü [Dr. Steve Drew](/tr/team/steve-drew/), 4-7 Ekim tarihlerinde Hyatt Regency Bellevue’de “Human-Centric Intelligence: Shaping the Digital Future” temasıyla düzenlenen [2026 IEEE International Conference on Systems, Man, and Cybernetics](https://www.ieeesmc2026.org/) (SMC) için bu ay Seattle bölgesine gitti. Son günün öğleden sonrasında, DENOS Lab’e yakında katılacak öğrenci [Ruili Xu](/tr/team/ruili-xu/) tarafından hazırlanan ve Drew’un ortak yazarı olduğu *Simulating Socially Mediated Wildfire Evacuation Decisions with LLM Agents* başlıklı bildiri özetini sundu.
+
+Konuşma 7 Ekim Çarşamba günü WeB12 oturumunu açtı ve konferansın Social simulations, Artificial Social Intelligence ve Generative AI konu başlıkları altında yer aldı. Çıkış noktası, bir hanenin orman yangınından tahliye olma kararını yalnızca yangının kendisinin belirlemediği. Resmi uyarılar, komşuların ne yaptığı ve sosyal medyada karşılarına çıkanlar kararı bir yöne ya da ötekine doğru iter. Mevcut tahliye simülatörleri trafiği, güzergâh seçimini ve yola çıkış zamanlamasını iyi ele alır, ancak bir sakinin ayrılıp ayrılmayacağına çoğunlukla sabit bir kuralla karar verir. Sabit bir kural ise insanların dakikadan dakikaya değişen ve kendilerine başka insanlar aracılığıyla ulaşan bilgiye nasıl tepki verdiğini izleyemez.
+
+{% include figure.html src="/images/news/20261007-ieee-smc/smc-conference-banners.jpg" alt="Konferans mekânında ayaklı iki afiş, biri AICA 2026 Competition için, diğeri davetli konuşmacılar Mengchu Zhou, Danielle Belgrave ve Hiroshi Ishiguro’yu sıralayan IEEE SMC 2026 için" caption="Hyatt Regency Bellevue’deki konferans afişleri. SMC 2026’nın davetli konuşmalarını Mengchu Zhou, Danielle Belgrave ve Hiroshi Ishiguro yaptı." class="event-figure--portrait" %}
+
+Çalışma, laboratuvarın kendi geliştirdiği orman yangını tahliye simülatörü [AgentEvac](/tr/projects/agent-evac/) ile sosyal medya platformlarını büyük ölçekte simüle etmeye yarayan açık LLM ajan çerçevesi OASIS’i birbirine bağlıyor. Her sakin, resmi duyuruları okuyan, çevresindekilerin davranışlarını izleyen ve bir platform öneri algoritmasının seçtiği gönderileri alan, ardından gidip gitmeyeceğine ve ne zaman gideceğine karar veren bir LLM ajanına dönüşüyor. Bu birleşim, ekibin tahliyeyi trafik mühendisinin değil sakinin bakış açısından incelemesine olanak tanıyor.
+
+Halifax ve 2023 orman yangınlarında tahliye edilen Nova Scotia banliyösü Tantallon örnek alınarak kurulan bir senaryoda tek çalıştırmadan elde edilen ön sonuçlar, ekibin aramaya çıkmadığı bir bulguya işaret ediyor. Simüle edilen tahliye zamanlaması, platformun kullandığı öneri politikasına göre olduğu kadar, en azından aynı ölçüde, alttaki dil modelinin seçimine göre de değişti. Acil durum iletişim stratejilerini sınamak için LLM ajanlarını kullanmayı planlayan herkes için bu, akılda tutulmaya değer bir uyarı, çünkü bir politikaya ilişkin çıkarımlar kısmen ajanları çalıştıran modele ilişkin çıkarımlar olabilir.
+
+Bildiri özeti Xu’nun DENOS Lab’de geçirdiği yazın ürünü ve çalışma, Xu’nun laboratuvara lisansüstü öğrenci olarak katılmasıyla sürüyor. Laboratuvarın dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme alanındaki araştırmalarını genişletiyor. Bu alanda AgentEvac, Protective Action Decision Model’i (PADM) izleyen LLM güdümlü haneleri SUMO trafik simülasyonuyla zaten bir araya getiriyor. Bunun üzerine bir sosyal katman eklemek daha zor bir soruyu gündeme getiriyor, yani bir topluluğun afet sırasında kendi içinde paylaştığı bilginin oradan ne kadar hızlı çıkabileceğini nasıl değiştirdiği sorusunu.

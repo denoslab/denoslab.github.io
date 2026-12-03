@@ -1,12 +1,12 @@
 {%- comment -%}
   The blog index. Posts come from the `blog` collection, newest first, and the
   category chips are derived from the posts themselves so the filter bar never
-  drifts from what is published. A translated page lists the blog_<lang> posts, so its
+  drifts from what is published. A translated page lists the posts under translations/<lang>/blog/, so its
   chips are the Chinese categories. The bar starts `hidden` and js/blog.js reveals
   it, so with scripting off the page still lists every post.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- if page.lang and page.lang != 'en' -%}{%- assign coll = 'blog_' | append: page.lang -%}{%- assign source = site[coll] -%}{%- else -%}{%- assign source = site.blog -%}{%- endif -%}
+{%- if page.lang and page.lang != 'en' -%}{%- assign source = site.pages | where: 'lang', page.lang | where: 'layout', 'post' -%}{%- else -%}{%- assign source = site.blog -%}{%- endif -%}
 {%- assign posts = source | sort: 'date' | reverse -%}
 {%- assign catbuf = '' -%}
 {%- for post in posts -%}

@@ -1,0 +1,167 @@
+# Interface strings for Urdu pages (`lang: ur`). Every key here has a twin
+# in en.yml. Layouts and includes read them as `t.<key>`, where `t` is
+# site.data.i18n[page.lang]. Names of people, venues, and paper titles stay in
+# English, as do postal addresses. Arrows are flipped for right-to-left text.
+
+# Locale
+html_lang: ur
+og_locale: ur_PK
+dir: rtl
+home: /ur/
+# Accessible name of the language menu.
+lang_menu_label: "زبان"
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M] [Y]"
+month_format: "[M] [Y]"
+months: [جنوری, فروری, مارچ, اپریل, مئی, جون, جولائی, اگست, ستمبر, اکتوبر, نومبر, دسمبر]
+# Separator between a member's name and role in the page title.
+name_sep: "، "
+
+# Home page head
+home_title: "DENOS Lab | ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن | یونیورسٹی آف کیلگری"
+home_description: "یونیورسٹی آف کیلگری کی ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن لیب (DENOS Lab)، ڈاکٹر Steve Drew کی سربراہی میں، کلاؤڈ اور ایج انفراسٹرکچر پر ڈسٹری بیوٹڈ لرننگ، ایجنٹک سمیولیشن اور استدلال کے لیے ذہین اور رازداری کے محافظ نظام تیار کرتی ہے، جن کا اطلاق ہیلتھ انفارمیٹکس اور قابلِ اعتماد مصنوعی ذہانت میں ہوتا ہے۔"
+home_keywords: "DENOS Lab, Steve Drew, یونیورسٹی آف کیلگری, شولک اسکول آف انجینئرنگ, ڈسٹری بیوٹڈ لرننگ, ایجنٹک سمیولیشن, استدلال, ایج کمپیوٹنگ, فیڈریٹڈ لرننگ, لارج لینگویج ماڈل ایجنٹ, بلاک چین, ہیلتھ انفارمیٹکس, قابلِ اعتماد مصنوعی ذہانت"
+home_og_title: "یونیورسٹی آف کیلگری میں DENOS Lab"
+home_og_description: "ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن لیب (DENOS Lab)، جس کی سربراہی یونیورسٹی آف کیلگری میں ڈاکٹر Steve Drew کرتے ہیں۔ ڈسٹری بیوٹڈ لرننگ، ایجنٹک سمیولیشن اور استدلال پر تحقیق۔"
+home_h1: "DENOS Lab، یونیورسٹی آف کیلگری کی ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن لیب"
+logo_alt_home: "ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن لیب (DENOS Lab)، یونیورسٹی آف کیلگری"
+logo_alt: "DENOS Lab، یونیورسٹی آف کیلگری"
+logo_alt_og: "DENOS Lab کا لوگو"
+default_description: "یونیورسٹی آف کیلگری میں DENOS Lab، ڈاکٹر Steve Drew کی سربراہی میں۔"
+
+# Menu button
+menu_open: "مینو کھولیں"
+menu_close: "مینو بند کریں"
+submenu_suffix: " کے ذیلی حصے"
+
+# Home section titles
+section_about: "لیب کا تعارف"
+section_news: "خبریں"
+section_research: "تحقیق"
+section_team: "ٹیم"
+section_team_building: "ٹیم بلڈنگ"
+section_partnerships: "شراکتیں"
+section_publications: "منتخب مطبوعات"
+section_calendar: "کیلنڈر"
+
+# About
+intro: >-
+  یونیورسٹی آف کیلگری کی ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن لیب (DENOS Lab) کی بنیاد 2021 میں ڈاکٹر Steve Drew نے رکھی، جو شعبۂ الیکٹریکل اور سافٹ ویئر انجینئرنگ میں ایسوسی ایٹ پروفیسر ہیں۔ ہم ڈسٹری بیوٹڈ لرننگ، ایجنٹک سمیولیشن اور استدلال پر کام کرتے ہیں اور ایسے ذہین اور رازداری کے محافظ نظام بناتے ہیں جو کلاؤڈ اور ایج انفراسٹرکچر دونوں پر پھیلے ہوتے ہیں۔
+join_title: "لیب میں شامل ہوں"
+join_text: >-
+  ہم اس وقت ایجنٹک مصنوعی ذہانت، ڈسٹری بیوٹڈ سسٹمز اور مصنوعی ذہانت&nbsp;+&nbsp;صحت کے شعبوں میں پرعزم پی ایچ ڈی طلبہ کو بھرتی کر رہے ہیں۔ ہم صرف انھی امیدواروں پر غور کریں گے جو پی ایچ ڈی پروگرام میں درخواست دے رہے ہوں یا ایم ایس سی پروگرام کے بعد پی ایچ ڈی کرنے کا ارادہ رکھتے ہوں۔
+join_profile: "سپروائزر کا پروفائل"
+join_apply: "درخواست کا طریقہ"
+
+# News and team building
+news_note: ""
+news_more: "مزید خبریں ←"
+read_story: "پوری خبر پڑھیں ←"
+team_building_more: "مزید ٹیم بلڈنگ ←"
+view_photos: "تصاویر دیکھیں ←"
+
+# Research
+research_lead: >-
+  DENOS Lab ڈسٹری بیوٹڈ لرننگ، ایجنٹک سمیولیشن اور استدلال کے لیے مضبوط اور رازداری کے محافظ نظاموں پر کام کرتی ہے۔ ہمارا موجودہ کام چھ نمایاں سمتوں پر قائم ہے۔
+project_details: "منصوبے کی تفصیل ←"
+
+# Team groups
+team_director: "ڈائریکٹر"
+team_postdocs: "پوسٹ ڈاکٹورل محققین"
+team_phds: "پی ایچ ڈی طلبہ"
+team_mscs: "ایم ایس سی طلبہ"
+team_undergrad: "انڈرگریجویٹ طلبہ اور انٹرن"
+team_visitors: "مہمان محققین"
+team_alumni: "سابق اراکین"
+team_friends: "احباب"
+meet_alumni: "ہمارے سابق اراکین سے ملیے ←"
+
+# Partnerships, publications, calendar
+partnerships_lead: "ہم مختلف شعبوں اور اداروں کے ساتھ مل کر کام کرتے ہیں تاکہ ہماری تحقیق عملی دنیا تک پہنچے۔"
+publications_lead: >-
+  گزشتہ پانچ برسوں میں فیڈریٹڈ لرننگ، ایج کمپیوٹنگ، قابلِ اعتماد مصنوعی ذہانت اور ہیلتھ انفارمیٹکس پر DENOS Lab کا منتخب کام۔ مکمل اور تازہ ترین فہرست Google Scholar پر موجود ہے۔
+publications_scholar: "تمام مطبوعات Google Scholar پر دیکھیں"
+calendar_lead: "کینیڈا میں تعلیمی سال 2026 کی سرکاری تعطیلات اور اہم تاریخیں۔"
+calendar_alt: "کینیڈا کا کیلنڈر 2026"
+calendar_caption: "کینیڈا · 2026"
+
+# Footer
+footer_sub: "ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن"
+footer_school: "شولک اسکول آف انجینئرنگ، یونیورسٹی آف کیلگری"
+footer_contact: "رابطہ"
+footer_room: ICT 539, University of Calgary
+footer_explore: "مزید دیکھیں"
+footer_about: "لیب کا تعارف"
+footer_research: "تحقیق"
+footer_news: "خبریں"
+footer_blog: "بلاگ"
+footer_team: "ٹیم"
+footer_alumni: "سابق اراکین"
+footer_publications: "منتخب مطبوعات"
+footer_links: "روابط"
+footer_profile: "یونیورسٹی آف کیلگری کا پروفائل"
+footer_rights: "&copy; 2015-2026 DENOS Lab۔ جملہ حقوق محفوظ ہیں۔"
+
+# Sub-page header links
+back_home: "→ صفحۂ اول پر واپس"
+back_research: "→ تحقیق پر واپس"
+back_news: "→ خبروں پر واپس"
+back_blog: "→ بلاگ پر واپس"
+back_team: "→ ٹیم پر واپس"
+back_team_building: "→ ٹیم بلڈنگ پر واپس"
+
+# Project pages
+project_overview: "جائزہ"
+project_researchers: "محققین"
+project_capstone: "لیب کی سرپرستی میں کیپ اسٹون ٹیمیں"
+project_capstone_alt: "کیپ اسٹون ٹیم"
+project_collaborators: "شریکِ کار"
+project_publications: "مطبوعات"
+project_news: "خبروں میں"
+project_paper: "مقالہ"
+project_all: "→ تمام تحقیقی منصوبے"
+
+# Breadcrumbs in JSON-LD
+crumb_home: "صفحۂ اول"
+crumb_research: "تحقیق"
+
+# News and team building pages
+news_lead: "DENOS Lab کی خبریں، اعزازات اور سنگِ میل۔"
+news_earlier: "پرانی خبریں"
+all_news: "→ DENOS Lab کی تمام خبریں"
+all_team_building: "→ ٹیم بلڈنگ کی تمام تقریبات"
+team_building_lead: "DENOS Lab کے ظہرانے، سیر و تفریح اور جشن، تازہ ترین سب سے پہلے۔"
+
+# Blog
+blog_lead: >-
+  گریجویٹ تعلیم، تحقیقی عمل اور ہمارے بنائے ہوئے نظاموں پر لیب کی تفصیلی تحریریں۔ اپنی ضرورت کی تحریر تک پہنچنے کے لیے زمرے کے لحاظ سے چھانٹیں۔
+blog_filter_label: "تحریریں زمرے کے لحاظ سے چھانٹیں"
+blog_all: "تمام تحریریں"
+blog_read: "تحریر پڑھیں ←"
+blog_empty: "اس زمرے میں کوئی تحریر نہیں۔"
+all_blog: "→ DENOS Lab بلاگ کی تمام تحریریں"
+
+# Profiles
+profile_biography: "تعارف"
+profile_projects: "منصوبے"
+profile_publications: "مطبوعات"
+profile_achievements: "کامیابیاں"
+profile_website: "ویب سائٹ"
+profile_all: "→ ٹیم کے تمام اراکین"
+profile_suffix: "۔ DENOS Lab، یونیورسٹی آف کیلگری۔"
+
+# Breadcrumbs
+crumb_news: "خبریں"
+crumb_blog: "بلاگ"
+crumb_team_building: "ٹیم بلڈنگ"
+crumb_team: "ٹیم"
+
+# Partner names
+partner_cemdl: "کیلگری ایمرجنسی میڈیسن ڈیٹا لیب (CEMDL)"
+partner_taih_title: "ٹرانس ڈسپلنری آرٹیفیشل انٹیلیجنس ہب"
+partner_taih: "ٹرانس ڈسپلنری آرٹیفیشل انٹیلیجنس ہب (TAIH)"
+partner_illidan: "انٹیلیجنٹ ڈیٹا اینالیٹکس لیب (ILLIDAN)، یونیورسٹی آف مشی گن"
+partner_geo_name: "انٹیلیجنٹ جیو اسپیشل ڈیٹا مائننگ لیب"
+partner_geo_sub: "یونیورسٹی آف کیلگری"
+partner_geo_title: "انٹیلیجنٹ جیو اسپیشل ڈیٹا مائننگ لیب، یونیورسٹی آف کیلگری"

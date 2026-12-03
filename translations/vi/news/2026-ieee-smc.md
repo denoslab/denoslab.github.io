@@ -1,0 +1,23 @@
+---
+layout: event
+lang: vi
+title: "Nghiên cứu của Ruili Xu về mô phỏng tác tử cho sơ tán cháy rừng được trình bày tại IEEE SMC 2026"
+permalink: /vi/news/2026-ieee-smc/
+date: 2026-10-07
+display_date: 7 tháng 10, 2026
+description: TS. Steve Drew đã trình bày một bản tóm tắt của Ruili Xu, sinh viên sắp gia nhập DENOS Lab, tại 2026 IEEE International Conference on Systems, Man, and Cybernetics ở Bellevue, bang Washington. Công trình kết nối trình mô phỏng sơ tán cháy rừng của phòng thí nghiệm với OASIS, một khung mô phỏng xã hội dựa trên tác tử LLM, để nghiên cứu cách các cảnh báo chính thức, hành vi của những người xung quanh và thuật toán gợi ý ảnh hưởng đến thời điểm người dân rời đi.
+hero: /images/news/20261007-ieee-smc/steve-drew-smc-banner.jpg
+hero_alt: TS. Steve Drew đứng trước băng rôn IEEE SMC 2026 với dòng chữ IEEE International Conference on Systems, Man, and Cybernetics, Human-Centric Intelligence Shaping the Digital Future, October 4 to 7, 2026, Bellevue, WA, USA
+hero_caption: TS. Steve Drew tại IEEE SMC 2026 ở Bellevue, bang Washington, nơi ông trình bày bản tóm tắt vào ngày 7 tháng 10.
+---
+BELLEVUE, WASHINGTON. Giám đốc DENOS Lab [TS. Steve Drew](/vi/team/steve-drew/) đã đến vùng Seattle trong tháng này để dự [2026 IEEE International Conference on Systems, Man, and Cybernetics](https://www.ieeesmc2026.org/) (SMC), tổ chức tại Hyatt Regency Bellevue từ ngày 4 đến 7 tháng 10 với chủ đề “Human-Centric Intelligence: Shaping the Digital Future”. Vào buổi chiều cuối cùng, ông trình bày *Simulating Socially Mediated Wildfire Evacuation Decisions with LLM Agents*, một bản tóm tắt do [Ruili Xu](/vi/team/ruili-xu/), sinh viên sắp gia nhập DENOS Lab, hoàn thành với Drew là đồng tác giả.
+
+Bài nói mở đầu phiên WeB12 vào thứ Tư, ngày 7 tháng 10, và thuộc các chủ đề Social simulations, Artificial Social Intelligence và Generative AI của hội nghị. Điểm xuất phát của nó là quyết định sơ tán khỏi cháy rừng của một hộ gia đình chịu tác động của nhiều thứ hơn là bản thân đám cháy. Cảnh báo chính thức, việc hàng xóm đang làm gì và những gì hiện lên trên mạng xã hội đều đẩy quyết định ấy theo hướng này hay hướng khác. Các trình mô phỏng sơ tán hiện có xử lý tốt giao thông, lựa chọn lộ trình và thời điểm khởi hành, nhưng chúng thường quyết định một cư dân có rời đi hay không bằng một quy tắc cố định, mà một quy tắc cố định thì không thể theo kịp cách con người phản ứng với thông tin thay đổi từng phút và đến với họ thông qua người khác.
+
+{% include figure.html src="/images/news/20261007-ieee-smc/smc-conference-banners.jpg" alt="Hai băng rôn đứng tại địa điểm hội nghị, một cho AICA 2026 Competition và một cho IEEE SMC 2026 với danh sách các diễn giả chính Mengchu Zhou, Danielle Belgrave và Hiroshi Ishiguro" caption="Các băng rôn hội nghị tại Hyatt Regency Bellevue. Các bài phát biểu chính của SMC 2026 do Mengchu Zhou, Danielle Belgrave và Hiroshi Ishiguro trình bày." class="event-figure--portrait" %}
+
+Nghiên cứu kết nối trình mô phỏng sơ tán cháy rừng do phòng thí nghiệm tự phát triển, [AgentEvac](/vi/projects/agent-evac/), với OASIS, một khung tác tử LLM mã nguồn mở dùng để mô phỏng các nền tảng mạng xã hội ở quy mô lớn. Mỗi cư dân trở thành một tác tử LLM đọc các thông báo chính thức, quan sát hành vi của những người xung quanh và nhận các bài đăng do thuật toán gợi ý của nền tảng chọn, rồi quyết định có đi hay không và đi vào lúc nào. Sự kết hợp này cho phép nhóm nghiên cứu việc sơ tán từ góc nhìn của người dân thay vì góc nhìn của kỹ sư giao thông.
+
+Các kết quả sơ bộ từ một lần chạy duy nhất trên kịch bản dựng theo Halifax và Tantallon, vùng ngoại ô thuộc Nova Scotia đã phải sơ tán trong các vụ cháy rừng năm 2023, chỉ ra một phát hiện mà nhóm không chủ định tìm kiếm. Thời điểm sơ tán được mô phỏng thay đổi theo lựa chọn mô hình ngôn ngữ nền ít nhất cũng nhiều như theo chính sách gợi ý mà nền tảng sử dụng. Với bất kỳ ai định dùng tác tử LLM để thử nghiệm các chiến lược truyền thông khẩn cấp, đó là một lời cảnh báo đáng ghi nhớ, bởi kết luận về một chính sách có thể một phần là kết luận về mô hình đang vận hành các tác tử.
+
+Bản tóm tắt hình thành từ mùa hè của Xu tại DENOS Lab, và công việc tiếp tục khi Xu gia nhập phòng thí nghiệm với tư cách học viên sau đại học. Công trình mở rộng nghiên cứu của phòng thí nghiệm về học phân tán, mô phỏng tác tử và suy luận, trong đó AgentEvac đã ghép các hộ gia đình do LLM điều khiển, tuân theo Protective Action Decision Model (PADM), với mô phỏng giao thông SUMO. Việc thêm một tầng xã hội lên trên đặt ra một câu hỏi khó hơn, đó là thông tin mà một cộng đồng tự chia sẻ với nhau trong thảm họa làm thay đổi tốc độ thoát ra của cộng đồng ấy như thế nào.

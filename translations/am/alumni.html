@@ -1,0 +1,19 @@
+---
+layout: page
+lang: am
+title: የቀድሞ አባላት
+seo_title: የቀድሞ አባላት | DENOS Lab፣ ካልጋሪ ዩኒቨርሲቲ
+permalink: /am/alumni/
+description: ከዶ/ር Steve Drew ጋር በተሰራጨ ትምህርት፣ በኤጀንቶች በሚመራ ሲሙሌሽን እና በምክንያታዊ አስተሳሰብ ላይ የሠሩ የካልጋሪ ዩኒቨርሲቲ DENOS Lab የቀድሞ ተማሪዎች፣ ተለማማጆች እና ተመራማሪዎች።
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  የካልጋሪ ዩኒቨርሲቲ DENOS Lab የቀድሞ ተማሪዎች፣ ተለማማጆች እና ተመራማሪዎች። በቤተ ሙከራው ስላሳለፉት ጊዜ፣ ስለ ፕሮጀክቶቻቸውና ስለ ምርምር ህትመቶቻቸው የበለጠ ለማወቅ ስም ይምረጡ። አንዳንድ የቀድሞ አባላት በስማቸውና በፎቶአቸው ብቻ ተዘርዝረዋል።
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

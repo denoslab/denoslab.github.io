@@ -5,6 +5,7 @@
 - `_config.yml`: Jekyll configuration (site, collections, plugins).
 - `_layouts/` and `_includes/`: HTML/Liquid templates and partials.
 - `_team/`: Team member Markdown files with front matter (collection).
+- `translations/<code>/`: Everything one language owns, laid out like its URLs. See the Languages section of `CLAUDE.md`.
 - `images/`, `css/`, `js/`: Static assets.
 - `_site/`: Generated output. Do not edit by hand.
 

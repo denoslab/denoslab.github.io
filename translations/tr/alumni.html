@@ -1,0 +1,19 @@
+---
+layout: page
+lang: tr
+title: Mezunlar
+seo_title: Mezunlar | DENOS Lab, Calgary Üniversitesi
+permalink: /tr/alumni/
+description: Calgary Üniversitesi’ndeki DENOS Lab’de Dr. Steve Drew ile dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme üzerine çalışmış eski öğrenciler, stajyerler ve araştırmacılar.
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  Calgary Üniversitesi’ndeki DENOS Lab’in eski öğrencileri, stajyerleri ve araştırmacıları. Laboratuvarda geçirdikleri dönemi, projelerini ve yayınlarını okumak için bir isim seçin. Bazı mezunlar yalnızca adları ve fotoğraflarıyla yer alıyor.
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

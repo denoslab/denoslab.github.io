@@ -1,0 +1,165 @@
+# Interface strings for Turkish pages (`lang: tr`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses.
+
+# Locale
+html_lang: tr
+og_locale: tr_TR
+home: /tr/
+# Accessible name of the language menu.
+lang_menu_label: Dil
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M] [Y]"
+month_format: "[M] [Y]"
+months: [Ocak, Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım, Aralık]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
+
+# Home page head
+home_title: DENOS Lab | Dağıtık Öğrenme ve Orkestrasyon | Calgary Üniversitesi
+home_description: Calgary Üniversitesi’nde Dr. Steve Drew’un yönettiği Dağıtık Öğrenme ve Orkestrasyon Laboratuvarı (DENOS Lab), bulut ve uç altyapılarında dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme için akıllı ve gizliliği koruyan sistemler geliştirir, çalışmalarını sağlık bilişimi ve güvenilir yapay zeka alanlarında uygular.
+home_keywords: DENOS Lab, Steve Drew, Calgary Üniversitesi, Schulich Mühendislik Fakültesi, dağıtık öğrenme, ajan tabanlı simülasyon, akıl yürütme, uç bilişim, federe öğrenme, büyük dil modeli ajanları, blokzincir, sağlık bilişimi, güvenilir yapay zeka
+home_og_title: Calgary Üniversitesi’nde DENOS Lab
+home_og_description: Calgary Üniversitesi’nde Dr. Steve Drew’un yönettiği Dağıtık Öğrenme ve Orkestrasyon Laboratuvarı (DENOS Lab). Dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme üzerine araştırmalar.
+home_h1: DENOS Lab, Calgary Üniversitesi Dağıtık Öğrenme ve Orkestrasyon Laboratuvarı
+logo_alt_home: Dağıtık Öğrenme ve Orkestrasyon Laboratuvarı (DENOS Lab), Calgary Üniversitesi
+logo_alt: DENOS Lab, Calgary Üniversitesi
+logo_alt_og: DENOS Lab logosu
+default_description: Calgary Üniversitesi’nde Dr. Steve Drew’un yönettiği DENOS Lab.
+
+# Menu button
+menu_open: Menüyü aç
+menu_close: Menüyü kapat
+submenu_suffix: " bölümleri"
+
+# Home section titles
+section_about: Laboratuvar hakkında
+section_news: Haberler
+section_research: Araştırma
+section_team: Ekip
+section_team_building: Ekip Etkinlikleri
+section_partnerships: İş Birlikleri
+section_publications: Seçme Yayınlar
+section_calendar: Takvim
+
+# About
+intro: >-
+  Calgary Üniversitesi Dağıtık Öğrenme ve Orkestrasyon Laboratuvarı (DENOS Lab), Elektrik ve Yazılım Mühendisliği Bölümü’nde doçent olan Dr. Steve Drew tarafından 2021 yılında kuruldu. Dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme üzerine çalışıyor, bulut ve uç altyapılarına yayılan akıllı ve gizliliği koruyan sistemler geliştiriyoruz.
+join_title: Laboratuvara katılın
+join_text: >-
+  Ajan tabanlı yapay zeka, dağıtık sistemler ve yapay zeka&nbsp;+&nbsp;sağlık alanlarında çalışmak isteyen istekli doktora öğrencileri arıyoruz. Yalnızca doktora programına başvuran veya yüksek lisansın ardından doktoraya devam etmeyi planlayan adayları değerlendiriyoruz.
+join_profile: Danışman profili
+join_apply: Nasıl başvurulur
+
+# News and team building
+news_note: ""
+news_more: Daha fazla haber →
+read_story: Haberi oku →
+team_building_more: Daha fazla ekip etkinliği →
+view_photos: Fotoğrafları gör →
+
+# Research
+research_lead: >-
+  DENOS Lab, dağıtık öğrenme, ajan tabanlı simülasyon ve akıl yürütme için dayanıklı ve gizliliği koruyan sistemler üzerinde çalışır. Güncel çalışmalarımız altı ana araştırma yönü etrafında şekilleniyor.
+project_details: Proje ayrıntıları →
+
+# Team groups
+team_director: Direktör
+team_postdocs: Doktora Sonrası Araştırmacılar
+team_phds: Doktora Öğrencileri
+team_mscs: Yüksek Lisans Öğrencileri
+team_undergrad: Lisans Öğrencileri ve Stajyerler
+team_visitors: Ziyaretçi Araştırmacılar
+team_alumni: Mezunlar
+team_friends: Laboratuvarın Dostları
+meet_alumni: Mezunlarımızla tanışın →
+
+# Partnerships, publications, calendar
+partnerships_lead: Araştırmalarımızı uygulamaya taşımak için farklı disiplinler ve kurumlarla iş birliği yapıyoruz.
+publications_lead: >-
+  DENOS Lab’in son beş yılda federe öğrenme, uç bilişim, güvenilir yapay zeka ve sağlık bilişimi alanlarında yayımladığı çalışmalardan bir seçki. Eksiksiz ve güncel liste Google Scholar’da yer alıyor.
+publications_scholar: Tüm yayınları Google Scholar’da görüntüle
+calendar_lead: Kanada’da 2026 akademik yılının resmî tatilleri ve önemli tarihleri.
+calendar_alt: Kanada 2026 takvimi
+calendar_caption: Kanada · 2026
+
+# Footer
+footer_sub: Dağıtık Öğrenme ve Orkestrasyon
+footer_school: Schulich Mühendislik Fakültesi, Calgary Üniversitesi
+footer_contact: İletişim
+footer_room: ICT 539, University of Calgary
+footer_explore: Keşfet
+footer_about: Laboratuvar hakkında
+footer_research: Araştırma
+footer_news: Haberler
+footer_blog: Blog
+footer_team: Ekip
+footer_alumni: Mezunlar
+footer_publications: Seçme yayınlar
+footer_links: Bağlantılar
+footer_profile: UCalgary Profili
+footer_rights: "&copy; 2015-2026 DENOS Lab. Tüm hakları saklıdır."
+
+# Sub-page header links
+back_home: ← Ana sayfaya dön
+back_research: ← Araştırmaya dön
+back_news: ← Haberlere dön
+back_blog: ← Bloga dön
+back_team: ← Ekibe dön
+back_team_building: ← Ekip etkinliklerine dön
+
+# Project pages
+project_overview: Genel bakış
+project_researchers: Araştırmacılar
+project_capstone: Desteklenen bitirme projesi ekipleri
+project_capstone_alt: bitirme projesi ekibi
+project_collaborators: İş birliği yapılanlar
+project_publications: Yayınlar
+project_news: Haberlerde
+project_paper: makale
+project_all: ← Tüm araştırma projeleri
+
+# Breadcrumbs in JSON-LD
+crumb_home: Ana sayfa
+crumb_research: Araştırma
+
+# News and team building pages
+news_lead: DENOS Lab’den haberler, ödüller ve kilometre taşları.
+news_earlier: Daha eski haberler
+all_news: ← Tüm DENOS Lab haberleri
+all_team_building: ← Tüm ekip etkinlikleri
+team_building_lead: DENOS Lab’den yemekler, geziler ve kutlamalar, en yeniden en eskiye.
+
+# Blog
+blog_lead: >-
+  Lisansüstü eğitim, araştırma pratiği ve geliştirdiğimiz sistemler üzerine laboratuvardan daha kapsamlı yazılar. Aradığınızı bulmak için kategoriye göre filtreleyin.
+blog_filter_label: Yazıları kategoriye göre filtrele
+blog_all: Tüm yazılar
+blog_read: Yazıyı oku →
+blog_empty: Bu kategoride yazı yok.
+all_blog: ← Tüm DENOS Lab blog yazıları
+
+# Profiles
+profile_biography: Biyografi
+profile_projects: Projeler
+profile_publications: Yayınlar
+profile_achievements: Başarılar
+profile_website: Web sitesi
+profile_all: ← Tüm ekip üyeleri
+profile_suffix: ". DENOS Lab, Calgary Üniversitesi."
+
+# Breadcrumbs
+crumb_news: Haberler
+crumb_blog: Blog
+crumb_team_building: Ekip Etkinlikleri
+crumb_team: Ekip
+
+# Partner names
+partner_cemdl: Calgary Acil Tıp Veri Laboratuvarı (CEMDL)
+partner_taih_title: Disiplinler Ötesi Yapay Zeka Merkezi
+partner_taih: Disiplinler Ötesi Yapay Zeka Merkezi (TAIH)
+partner_illidan: Akıllı Veri Analitiği Laboratuvarı (ILLIDAN), Michigan Üniversitesi
+partner_geo_name: Akıllı Coğrafi Veri Madenciliği Laboratuvarı
+partner_geo_sub: Calgary Üniversitesi
+partner_geo_title: Akıllı Coğrafi Veri Madenciliği Laboratuvarı, Calgary Üniversitesi

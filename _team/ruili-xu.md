@@ -21,6 +21,12 @@ summary_ar: "<br/>\nالمحاكاة القائمة على الوكلاء، وك
 summary_hi: "<br/>\nएजेंटिक सिमुलेशन, LLM एजेंट, जंगल की आग से निकासी\n<br/>"
 summary_ja: "<br/>\nエージェント型シミュレーション、LLM エージェント、山火事避難\n<br/>"
 summary_es: "<br/>\nSimulación agéntica, agentes LLM, evacuación por incendios forestales\n<br/>"
+summary_pt: "<br/>\nSimulação agêntica, agentes LLM, evacuação em incêndios florestais\n<br/>"
+summary_tr: "<br/>\nAjan Tabanlı Simülasyon, LLM Ajanları, Orman Yangını Tahliyesi\n<br/>"
+summary_vi: "<br/>\nMô phỏng tác tử, tác tử LLM, sơ tán cháy rừng\n<br/>"
+summary_fa: "<br/>\nشبیه‌سازی عامل‌محور، عامل‌های LLM، تخلیه در آتش‌سوزی جنگلی\n<br/>"
+summary_ur: "<br/>\nایجنٹک سمیولیشن، LLM ایجنٹ، جنگل کی آگ سے انخلا\n<br/>"
+summary_am: "<br/>\nበኤጀንቶች የሚመራ ሲሙሌሽን፣ የLLM ኤጀንቶች፣ በሰደድ እሳት ወቅት የሚደረግ የሕዝብ ማስወጣት\n<br/>"
 links:
   website: https://vimisthebest.org/
 projects:
@@ -39,6 +45,12 @@ title_ar: "طالب ماجستير مقبول، الهندسة الكهربائ�
 title_hi: "आगामी MSc छात्र, इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग, कैलगरी विश्वविद्यालय"
 title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課程入学予定者"
 title_es: "Estudiante de maestría de próximo ingreso, Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_pt: "Ingressante no mestrado, Engenharia Elétrica e de Software, Universidade de Calgary"
+title_tr: "Yeni Yüksek Lisans Öğrencisi, Elektrik ve Yazılım Mühendisliği, Calgary Üniversitesi"
+title_vi: "Học viên thạc sĩ sắp nhập học, ngành Kỹ thuật Điện và Phần mềm, Đại học Calgary"
+title_fa: "دانشجوی تازه‌پذیرفته کارشناسی ارشد، مهندسی برق و نرم‌افزار، دانشگاه کلگری"
+title_ur: "ایم ایس سی میں نیا داخلہ، الیکٹریکل اور سافٹ ویئر انجینئرنگ، یونیورسٹی آف کیلگری"
+title_am: "በቅርቡ የሚጀምሩ የማስተርስ ተማሪ፣ ኤሌክትሪካል እና ሶፍትዌር ምህንድስና፣ ካልጋሪ ዩኒቨርሲቲ"
 ---
 
 Ruili Xu is an incoming MSc student at DENOS Lab, holding a BSc from the University of Toronto. Ruili first joined the lab as a summer intern in 2026 and continues as a graduate student in the Department of Electrical and Software Engineering.
