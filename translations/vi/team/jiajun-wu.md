@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "Tóm tắt hai giai đoạn chạy ngoại tuyến trên thiết bị nhúng, giúp bác sĩ cấp cứu nhận được các phát hiện có cấu trúc mà dữ liệu bệnh nhân không rời khỏi thiết bị."
 achievements:
+  - "Thành viên nhóm DENOS Lab nhận Giải Bài báo Xuất sắc nhất tại 2025 IEEE International Conference on Autonomous and Trusted Computing ở Calgary."
   - "Topology-aware Federated Learning in Edge Computing được chọn giới thiệu tại [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "Giải ba hạng mục trực quan hóa dữ liệu tại CANIS Hackathon do Schulich Ignite tổ chức, cùng Leo Wei và Yunkai Bao."
 ---

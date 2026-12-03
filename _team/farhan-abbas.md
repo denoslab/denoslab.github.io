@@ -33,12 +33,18 @@ projects:
 publications:
   - title: "Starfish-FL: Harnessing Agentic Federated Analytics"
     authors: "Yunkai Bao, Zainab Saad, Farhan Abbas, Kaue Duarte, Tolulope Sajobi, Bijoy Menon, Jiayu Zhou, and **Steve Drew**"
-    venue: "ACM Transactions on Computing for Healthcare"
+    venue: "ACM HEALTH"
     year: 2026
     url: "https://doi.org/10.1145/3843774"
-  - title: "Privacy-Preserving Federated Analysis Reproduces Non-Inferiority Results from the AcT Multicentre Stroke Trial"
-    authors: "Yunkai Bao, Zainab Saad, K. Duarte, Farhan Abbas, T. Sajobi, Jessalyn K. Holodinsky, Bijoy K. Menon, et al."
-    venue: "SSRN"
+  - title: "Privacy-preserving Federated Analysis Reproduces Multicentre Alteplase Compared to Tenecteplase (AcT) Stroke Trial"
+    authors: "Yunkai Bao, Zainab Saad, Kaue Duarte, Farhan Abbas, Tolulope Sajobi, Jessalyn Holodinsky, Bijoy Menon, and **Steve Drew**"
+    venue: "Scientific Reports"
+    year: 2026
+    url: "https://www.nature.com/articles/s41598-026-79654-0"
+  - title: "LLM Monitoring for Catastrophic Forgetting in Edge Federated Continual Learning"
+    authors: "Farhan Abbas, Jiajun Wu, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2026
 title_fr: "Stagiaire d’été, 2026"
 title_ja: "夏季インターン、2026 年"
 title_es: "Estudiante en prácticas de verano, 2026"
@@ -53,5 +59,4 @@ title_ko: "여름 인턴, 2026"
 title_ar: "متدرّب صيفي، 2026"
 title_hi: "ग्रीष्मकालीन इंटर्न, 2026"
 ---
-
 Farhan Abbas joined DENOS Lab as a summer intern in 2026 and is the software developer of Starfish-FL, the federated learning component of the lab's STARFISH project for secure and transactable health data sharing. He also contributes to the lab's privacy-preserving federated analysis of multicentre stroke trial data.

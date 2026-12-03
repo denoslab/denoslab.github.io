@@ -35,9 +35,23 @@ projects:
 publications:
   - title: "Starfish-FL: Harnessing Agentic Federated Analytics"
     authors: "Yunkai Bao, Zainab Saad, Farhan Abbas, Kaue Duarte, Tolulope Sajobi, Bijoy Menon, Jiayu Zhou, and **Steve Drew**"
-    venue: "ACM Transactions on Computing for Healthcare"
+    venue: "ACM HEALTH"
     year: 2026
     url: "https://doi.org/10.1145/3843774"
+  - title: "Privacy-preserving Federated Analysis Reproduces Multicentre Alteplase Compared to Tenecteplase (AcT) Stroke Trial"
+    authors: "Yunkai Bao, Zainab Saad, Kaue Duarte, Farhan Abbas, Tolulope Sajobi, Jessalyn Holodinsky, Bijoy Menon, and **Steve Drew**"
+    venue: "Scientific Reports"
+    year: 2026
+    url: "https://www.nature.com/articles/s41598-026-79654-0"
+  - title: "Patient-governed Agentic Health Data Exchange"
+    authors: "**Steve Drew**, Guojun Tang, Zainab Saad, Jiayu Zhou, Yong Chen, and Fei Wang"
+    venue: "npj Health Systems"
+    year: 2026
+    url: "https://www.nature.com/articles/s44401-026-00155-3"
+  - title: "Beyond Rule-Based Mutation Testing: Test-Aware Mutant Generation Using Large Language Models"
+    authors: "N. Kiele, Zainab Saad, Zirui Wang, **Steve Drew**, and S. Kahou"
+    venue: "ESEM"
+    year: 2026
   - title: "Towards Carbon-Aware Container Orchestration: Predicting Workload Energy Consumption with Federated Learning"
     authors: "Zainab Saad, Jialin Yang, Henry Leung, and **Steve Drew**"
     venue: "IEEE SWC"
@@ -48,9 +62,6 @@ publications:
     venue: "arXiv"
     year: 2025
     url: "https://arxiv.org/abs/2508.05949"
-  - title: "Privacy-Preserving Federated Analysis Reproduces Non-Inferiority Results from the AcT Multicentre Stroke Trial"
-    authors: "Yunkai Bao, Zainab Saad, K. Duarte, Farhan Abbas, T. Sajobi, Jessalyn K. Holodinsky, Bijoy K. Menon, et al."
-    venue: "SSRN"
 title_fr: "Étudiante à la maîtrise en génie électrique et logiciel, Université de Calgary"
 title_es: "Estudiante de maestría en Ingeniería Eléctrica y de Software, Universidad de Calgary"
 title_pt: "Estudante de mestrado em Engenharia Elétrica e de Software, Universidade de Calgary"
@@ -64,6 +75,7 @@ title_ko: "캘거리 대학교 전기 및 소프트웨어 공학 석사과정"
 title_ar: "طالبة ماجستير في الهندسة الكهربائية وهندسة البرمجيات، جامعة كالغاري"
 title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課程学生"
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में MSc छात्रा, कैलगरी विश्वविद्यालय"
+achievements:
+  - "Mitacs Globalink Research Internship at DENOS Lab in 2024, from the National University of Sciences and Technology (NUST)."
 ---
-
 Zainab Saad is a Master's student at DENOS Lab working on large language model applications and federated learning. Her research builds a federated learning framework for carbon-aware container orchestration, predicting workload energy consumption while keeping sensitive operational data inside each enterprise, and she also contributes to the lab's privacy-preserving federated analysis of clinical trial data.

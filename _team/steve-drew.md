@@ -46,4 +46,19 @@ summary_hi: "डॉ. Steve Drew, DENOS Lab का नेतृत्व कर�
 links:
   scholar: https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en
   website: https://profiles.ucalgary.ca/steve-drew
+achievements:
+  - "Elevated to IEEE Senior Member, November 2026."
+  - "CVPR 2026 Outstanding Reviewer."
+  - "Best Paper Award at the 2025 IEEE International Conference on Autonomous and Trusted Computing for *SPEAR: Soft Prompt Enhanced Anomaly Recognition for Time Series Data*."
+  - "IEEE Smart World Congress Technical Achievement Award, 2025."
+  - "New Frontiers in Research Fund Exploration grant, 2025, for optimizing emergency department operations with multi-agent large language models."
+  - "Privacy-Enhancing Technologies (PETs) Prize Challenge award, 2023, with a UCalgary and Michigan State University team."
 ---
+
+Dr. Steve Drew is an Associate Professor in the Department of Electrical and Software Engineering at the Schulich School of Engineering, University of Calgary, where he leads DENOS Lab. He joined the university in July 2021 and was promoted to Associate Professor with tenure in July 2026. His research spans federated learning, edge computing, distributed systems, blockchain, and AI for health, and the lab's current focus is distributed learning, agentic simulation and reasoning.
+
+He received his PhD in Electrical and Computer Engineering from Carleton University, with a thesis on availability-aware secure application offloading for mobile edge computing, after a Master of Science in Engineering from the Chinese Academy of Sciences and a Bachelor of Science in computer science from Beijing Jiaotong University. Before his faculty appointment he was a Senior Cloud Engineer at Cisco Systems Canada, working on network function virtualization and cloud orchestration, and he founded BitQubic, a start-up in cloud-native service orchestration for financial services. He holds ten patents.
+
+He has published more than seventy refereed journal articles and conference papers, in venues including NeurIPS, ICML, AAAI, ACM Computing Surveys, and npj Digital Medicine. He serves as an Associate Editor of the IEEE Internet of Things Journal and Neurocomputing and as Local Chair of the IEEE World Forum on Internet of Things 2027 in Calgary. He is a Senior Member of the IEEE, a Professional Engineer registered with APEGA, and a full member of the Hotchkiss Brain Institute and the O'Brien Institute for Public Health.
+
+Find Dr. Drew on [Google Scholar](https://scholar.google.com/citations?user=mGMBNN4AAAAJ&hl=en) and his [UCalgary Profile](https://profiles.ucalgary.ca/steve-drew).

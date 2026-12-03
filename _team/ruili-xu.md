@@ -37,7 +37,7 @@ projects:
 publications:
   - title: "Simulating Socially Mediated Wildfire Evacuation Decisions with LLM Agents"
     authors: "Ruili Xu and **Steve Drew**"
-    venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), abstract"
+    venue: "IEEE SMC Abstract"
     year: 2026
     url: "/news/2026-ieee-smc/"
 title_fr: "Nouvelle recrue à la maîtrise, génie électrique et logiciel, Université de Calgary"

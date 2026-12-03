@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "Gömülü cihazlarda çevrimdışı çalışan ve hasta verileri cihazdan çıkmadan acil hekimlerine yapılandırılmış bulgular sunan iki aşamalı özetleme."
 achievements:
+  - "Calgary’de düzenlenen 2025 IEEE International Conference on Autonomous and Trusted Computing konferansında en iyi makale ödülünü alan DENOS Lab ekibinin üyesi."
   - "Topology-aware Federated Learning in Edge Computing, [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader) için seçildi."
   - "Leo Wei ve Yunkai Bao ile birlikte, Schulich Ignite’ın düzenlediği CANIS hackathonunda veri görselleştirme dalında üçüncülük."
 ---

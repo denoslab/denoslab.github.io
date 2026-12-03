@@ -32,7 +32,7 @@ projects:
     description: "Offline two-device summarization of emergency department patient charts, evaluated on MIMIC-IV and de-identified real electronic health records."
 publications:
   - title: "Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians"
-    authors: "Jiajun Wu, Swaleh Zaidi, et al."
+    authors: "Jiajun Wu, Swaleh Zaidi, B. Teitge, Henry Leung, Jiayu Zhou, Jessalyn Holodinsky, and **Steve Drew**"
     venue: "IEEE AIoT"
     year: 2025
     url: "https://ieeexplore.ieee.org/document/11416170"
@@ -49,6 +49,7 @@ title_zh-hk: "暑期實習生，2025"
 title_ko: "여름 인턴, 2025"
 title_ar: "متدرّب صيفي، 2025"
 title_hi: "ग्रीष्मकालीन इंटर्न, 2025"
+achievements:
+  - "NSERC Undergraduate Student Research Award (USRA), 2025."
 ---
-
 Swaleh Zaidi joined DENOS Lab as a summer intern in 2025 and is the main contributor to the lab's dual-stage patient chart summarization work. The system runs entirely offline across two Jetson Nano devices, one retrieving the relevant sections of a patient record and the other generating a structured summary, so emergency physicians get critical findings in under thirty seconds without patient data leaving the device.

@@ -38,24 +38,34 @@ projects:
 publications:
   - title: "Starfish-FL: Harnessing Agentic Federated Analytics"
     authors: "Yunkai Bao, Zainab Saad, Farhan Abbas, Kaue Duarte, Tolulope Sajobi, Bijoy Menon, Jiayu Zhou, and **Steve Drew**"
-    venue: "ACM Transactions on Computing for Healthcare"
+    venue: "ACM HEALTH"
     year: 2026
     url: "https://doi.org/10.1145/3843774"
+  - title: "Privacy-preserving Federated Analysis Reproduces Multicentre Alteplase Compared to Tenecteplase (AcT) Stroke Trial"
+    authors: "Yunkai Bao, Zainab Saad, Kaue Duarte, Farhan Abbas, Tolulope Sajobi, Jessalyn Holodinsky, Bijoy Menon, and **Steve Drew**"
+    venue: "Scientific Reports"
+    year: 2026
+    url: "https://www.nature.com/articles/s41598-026-79654-0"
+  - title: "Green Offloading and Model Size Adaptation for Federated Learning in IoT and Next-Generation Networks"
+    authors: "Yunkai Bao, Ali Abbasi, Khoa Nguyen, Xin Wang, and **Steve Drew**"
+    venue: "Future Internet"
+    year: 2026
+  - title: "Decentralized Maneuver-Prototype Gossip for Trajectory Prediction under Intermittent Connectivity and Faulty Nodes"
+    authors: "Yunkai Bao, Xin Wang, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2026
+  - title: "Semi-decentralized Federated Time Series Prediction with Client Availability Budgets"
+    authors: "Yunkai Bao, R. Safarzadeh, Xin Wang, and **Steve Drew**"
+    venue: "IEEE INFOCOM-W"
+    year: 2025
   - title: "Energy-efficient Federated Learning with Dynamic Model Size Allocation"
-    authors: "M. S. C. Kumar, Yunkai Bao, Xin Wang, and **Steve Drew**"
+    authors: "M. S. C. Kumar, S. S. Narayana, Yunkai Bao, Xin Wang, and **Steve Drew**"
     venue: "IEEE BigData"
     year: 2024
   - title: "Federated Learning with Client Availability Budgets"
     authors: "Yunkai Bao, **Steve Drew**, Xin Wang, Jiayu Zhou, and Xiaoguang Niu"
     venue: "IEEE GLOBECOM"
     year: 2023
-  - title: "Semi-decentralized Federated Time Series Prediction with Client Availability Budgets"
-    authors: "Yunkai Bao, R. Safarzadeh, Xin Wang, and **Steve Drew**"
-    venue: "IEEE INFOCOM-W"
-    year: 2025
-  - title: "Privacy-Preserving Federated Analysis Reproduces Non-Inferiority Results from the AcT Multicentre Stroke Trial"
-    authors: "Yunkai Bao, Zainab Saad, K. Duarte, Farhan Abbas, T. Sajobi, Jessalyn K. Holodinsky, Bijoy K. Menon, et al."
-    venue: "SSRN"
 title_fr: "Doctorant en génie électrique et logiciel, Université de Calgary"
 title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
 title_pt: "Estudante de doutorado em Engenharia Elétrica e de Software, Universidade de Calgary"
@@ -72,5 +82,4 @@ title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課�
 achievements:
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Leo Wei and Jiajun Wu."
 ---
-
 Yunkai Bao is a PhD student at DENOS Lab working on machine learning, federated learning, IoT, and agentic AI. His research centres on training under real client constraints, including availability budgets and energy limits, and extends to privacy-preserving federated analysis of multicentre clinical trial data.

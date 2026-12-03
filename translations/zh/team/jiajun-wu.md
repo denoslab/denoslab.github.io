@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "在嵌入式设备上离线运行的双阶段摘要方法，让急诊医生获得结构化的关键发现，而患者数据始终不离开设备。"
 achievements:
+  - "作为 DENOS 团队成员，在卡尔加里举办的 2025 年 IEEE 自主与可信计算国际会议上获得最佳论文奖。"
   - "Topology-aware Federated Learning in Edge Computing 入选 [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)。"
   - "与 Leo Wei、Yunkai Bao 一同在 Schulich Ignite 主办的 CANIS 黑客马拉松中获得数据可视化第三名。"
 ---

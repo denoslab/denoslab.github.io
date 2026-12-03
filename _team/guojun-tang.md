@@ -37,6 +37,11 @@ projects:
     url: "https://amia.secure-platform.com/symposium/gallery/rounds/82001/details/10668"
     description: "Federated prediction of diabetes in Canadian adults using real-world cross-province primary care data."
 publications:
+  - title: "Patient-governed Agentic Health Data Exchange"
+    authors: "**Steve Drew**, Guojun Tang, Zainab Saad, Jiayu Zhou, Yong Chen, and Fei Wang"
+    venue: "npj Health Systems"
+    year: 2026
+    url: "https://www.nature.com/articles/s44401-026-00155-3"
   - title: "COLA-GLM: Collaborative one-shot and lossless algorithms of generalized linear models for decentralized observational healthcare data"
     authors: "Qiong Wu, Jenna M. Reps, Lu Li, Guojun Tang, **Steve Drew**, Jiayu Zhou, David A. Asch, and Yong Chen"
     venue: "npj Dig Med"
@@ -46,9 +51,18 @@ publications:
     venue: "npj Dig Med"
     year: 2025
     url: "https://www.nature.com/articles/s41746-025-01846-1"
+  - title: "Lightweight and Robust Federated Data Valuation"
+    authors: "Guojun Tang, Jiayu Zhou, M. Mamun, and **Steve Drew**"
+    venue: "IEEE ICDM-W"
+    year: 2025
+  - title: "Bitcoin Cross-Chain Bridge: A Taxonomy and Its Promise in Artificial Intelligence of Things"
+    authors: "Guojun Tang, C. Chan, N. Nan, S. Yang, Jiayu Zhou, Henry Leung, M. Mamun, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2025
   - title: "Federated Diabetes Prediction in Canadian Adults Using Real-world Cross-Province Primary Care Data"
-    authors: "Guojun Tang, et al."
+    authors: "Guojun Tang, J. Black, T. Williamson, and **Steve Drew**"
     venue: "AMIA"
+    year: 2024
     url: "https://amia.secure-platform.com/symposium/gallery/rounds/82001/details/10668"
 title_fr: "Doctorant en génie électrique et logiciel, Université de Calgary"
 title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
@@ -64,5 +78,4 @@ title_ar: "طالب دكتوراه في الهندسة الكهربائية وه
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD छात्र, कैलगरी विश्वविद्यालय"
 title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課程学生"
 ---
-
 Guojun Tang is a PhD student at DENOS Lab working on federated learning for health data. He is a co-author of COLA-GLM, the lab's collaborative one-shot and lossless algorithm for generalized linear models on decentralized healthcare data, and his research addresses robustness under non-IID data and adversarial clients through adaptive aggregation and efficient client contribution computation. His work also spans blockchain-based federated learning.

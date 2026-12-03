@@ -19,7 +19,7 @@ title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課�
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में MSc छात्र, कैलगरी विश्वविद्यालय"
 picture: /images/profile/alex-burn.jpeg
 category: 2
-badges: [msc]
+badges: [msc, paper-submitted]
 summary: |
   <br/>
   Large Language Model Application
@@ -47,4 +47,4 @@ projects:
     description: "Large language model simulation of an emergency department, with autonomous agents for patients, nurses, and physicians."
 ---
 
-Alexander Burn is a Master's student at DENOS Lab working on large language model applications.
+Alexander Burn is a Master's student at DENOS Lab working on large language model applications. Alexander joined the lab in September 2025, with a thesis on optimizing emergency department workflows using agentic AI, carried out jointly with the Calgary Emergency Medicine Data Lab.

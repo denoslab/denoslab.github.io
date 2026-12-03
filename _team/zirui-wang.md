@@ -19,7 +19,7 @@ title_ja: "カルガリー大学 電気・ソフトウェア工学科 修士課�
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में MSc छात्र, कैलगरी विश्वविद्यालय"
 picture: /images/profile/Zirui-Wang.jpg
 category: 2
-badges: [msc]
+badges: [msc, paper-accepted]
 summary: |
   <br/>
   Large Language Model Application
@@ -45,6 +45,22 @@ projects:
   - name: "EDSim"
     url: "/projects/edsim/"
     description: "Agentic simulator for emergency department operations built on large language model agents for patients, nurses, and physicians."
+publications:
+  - title: "FL-MAESTRO: Multi-Agent LLM Orchestration for Resource-Constrained Federated Learning"
+    authors: "Jiajun Wu, Zirui Wang, Jiayu Zhou, Q. Ye, and **Steve Drew**"
+    venue: "IEEE GLOBECOM"
+    year: 2026
+  - title: "Beyond Rule-Based Mutation Testing: Test-Aware Mutant Generation Using Large Language Models"
+    authors: "N. Kiele, Zainab Saad, Zirui Wang, **Steve Drew**, and S. Kahou"
+    venue: "ESEM"
+    year: 2026
+  - title: "Small Language Models for Emergency Departments Decision Support: A Benchmark Study"
+    authors: "Zirui Wang, Jiajun Wu, B. Teitge, Jessalyn Holodinsky, and **Steve Drew**"
+    venue: "IEEE ATC"
+    year: 2025
+    url: "https://ieeexplore.ieee.org/abstract/document/11395121/"
+achievements:
+  - "Alberta Innovates Summer Research Studentship, 2024."
 ---
 
-Zirui Wang is a Master's student at DENOS Lab working on large language model applications. He contributes to EDSim, the lab's agentic simulator for emergency department operations, where autonomous agents model patients, staff, and workflows so that hospitals can find bottlenecks and test changes without disrupting real care.
+Zirui Wang is a Master's student at DENOS Lab working on large language model applications. He first joined the lab in the summer of 2024 as an undergraduate researcher on an Alberta Innovates Summer Research Studentship, working on record summarization for emergency physicians, and began his MSc in September 2025 with a thesis on optimizing emergency department workflows using agentic AI. He contributes to EDSim, the lab's agentic simulator for emergency department operations, where autonomous agents model patients, staff, and workflows so that hospitals can find bottlenecks and test changes without disrupting real care. He is the lead author of the lab's benchmark of small language models for emergency department decision support and a co-author of FL-MAESTRO, which orchestrates federated learning on resource-constrained devices with multiple large language model agents.
