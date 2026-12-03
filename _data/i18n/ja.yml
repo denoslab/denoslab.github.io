@@ -41,7 +41,6 @@ section_team: メンバー
 section_team_building: チームビルディング
 section_partnerships: パートナーシップ
 section_publications: 主要論文
-section_calendar: カレンダー
 
 # About
 intro: >-
@@ -75,14 +74,11 @@ team_alumni: 修了生
 team_friends: 友人
 meet_alumni: 修了生を紹介 →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: 私たちは分野や機関の枠を越えて協力し、研究成果を実社会へとつなげています。
 publications_lead: >-
   連合学習、エッジコンピューティング、信頼できる AI、ヘルスインフォマティクスに関する DENOS Lab の過去 5 年間の主要な成果です。最新の全論文リストは Google Scholar でご覧いただけます。
 publications_scholar: Google Scholar で全論文を見る
-calendar_lead: カナダにおける 2026 年度の法定祝日と主要な日程です。
-calendar_alt: カナダ 2026 年カレンダー
-calendar_caption: カナダ · 2026
 
 # Footer
 footer_sub: 分散学習・オーケストレーション研究室

@@ -42,7 +42,6 @@ section_team: Team
 section_team_building: Team Building
 section_partnerships: Partnerships
 section_publications: Selected Publications
-section_calendar: Calendar
 
 # About
 intro: >-
@@ -83,15 +82,12 @@ team_alumni: Alumni
 team_friends: Friends
 meet_alumni: Meet our alumni →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: We collaborate across disciplines and institutions to move our research into practice.
 publications_lead: >-
   Selected work from DENOS Lab over the last five years on federated learning, edge computing,
   trustworthy AI, and health informatics. The full and up-to-date list is on Google Scholar.
 publications_scholar: View all publications on Google Scholar
-calendar_lead: Statutory holidays and key dates for the 2026 academic year in Canada.
-calendar_alt: Canada 2026 calendar
-calendar_caption: Canada · 2026
 
 # Footer
 footer_sub: Distributed Learning and Orchestration

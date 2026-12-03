@@ -42,7 +42,6 @@ section_team: ቡድን
 section_team_building: የቡድን ግንባታ
 section_partnerships: አጋርነቶች
 section_publications: የተመረጡ የምርምር ህትመቶች
-section_calendar: የቀን መቁጠሪያ
 
 # About
 intro: >-
@@ -76,14 +75,11 @@ team_alumni: የቀድሞ አባላት
 team_friends: ወዳጆች
 meet_alumni: የቀድሞ አባላቶቻችንን ይተዋወቁ →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: ምርምራችንን ወደ ተግባር ለማሸጋገር ከተለያዩ የሙያ ዘርፎችና ተቋማት ጋር በትብብር እንሠራለን።
 publications_lead: >-
   DENOS Lab ባለፉት አምስት ዓመታት በfederated learning፣ በedge computing፣ በአስተማማኝ ሰው ሰራሽ አስተውሎት እና በጤና ኢንፎርማቲክስ ላይ ካከናወናቸው ሥራዎች የተመረጡ። የተሟላውና ወቅታዊው ዝርዝር በGoogle Scholar ላይ ይገኛል።
 publications_scholar: ሁሉንም ህትመቶች በGoogle Scholar ላይ ይመልከቱ
-calendar_lead: በካናዳ የ2026 የትምህርት ዓመት ሕዝባዊ በዓላት እና ዋና ዋና ቀናት።
-calendar_alt: የካናዳ የ2026 የቀን መቁጠሪያ
-calendar_caption: ካናዳ · 2026
 
 # Footer
 footer_sub: የተሰራጨ ትምህርት እና ኦርኬስትሬሽን

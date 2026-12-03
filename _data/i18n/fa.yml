@@ -43,7 +43,6 @@ section_team: "اعضا"
 section_team_building: "دورهمی‌های تیمی"
 section_partnerships: "همکاری‌ها"
 section_publications: "گزیده انتشارات"
-section_calendar: "تقویم"
 
 # About
 intro: >-
@@ -77,14 +76,11 @@ team_alumni: "دانش‌آموختگان"
 team_friends: "دوستان"
 meet_alumni: "با دانش‌آموختگان ما آشنا شوید ←"
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: "ما با رشته‌ها و نهادهای گوناگون همکاری می‌کنیم تا پژوهش‌هایمان به عمل راه یابد."
 publications_lead: >-
   گزیده‌ای از کارهای DENOS Lab در پنج سال گذشته در زمینه یادگیری فدرال، رایانش لبه، هوش مصنوعی قابل‌اعتماد و انفورماتیک سلامت. فهرست کامل و به‌روز در Google Scholar در دسترس است.
 publications_scholar: "دیدن همه انتشارات در Google Scholar"
-calendar_lead: "تعطیلات رسمی و تاریخ‌های مهم سال تحصیلی 2026 در کانادا."
-calendar_alt: "تقویم 2026 کانادا"
-calendar_caption: "کانادا · 2026"
 
 # Footer
 footer_sub: "آزمایشگاه یادگیری توزیع‌شده و هماهنگ‌سازی"

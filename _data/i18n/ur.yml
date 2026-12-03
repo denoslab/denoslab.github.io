@@ -43,7 +43,6 @@ section_team: "ٹیم"
 section_team_building: "ٹیم بلڈنگ"
 section_partnerships: "شراکتیں"
 section_publications: "منتخب مطبوعات"
-section_calendar: "کیلنڈر"
 
 # About
 intro: >-
@@ -77,14 +76,11 @@ team_alumni: "سابق اراکین"
 team_friends: "احباب"
 meet_alumni: "ہمارے سابق اراکین سے ملیے ←"
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: "ہم مختلف شعبوں اور اداروں کے ساتھ مل کر کام کرتے ہیں تاکہ ہماری تحقیق عملی دنیا تک پہنچے۔"
 publications_lead: >-
   گزشتہ پانچ برسوں میں فیڈریٹڈ لرننگ، ایج کمپیوٹنگ، قابلِ اعتماد مصنوعی ذہانت اور ہیلتھ انفارمیٹکس پر DENOS Lab کا منتخب کام۔ مکمل اور تازہ ترین فہرست Google Scholar پر موجود ہے۔
 publications_scholar: "تمام مطبوعات Google Scholar پر دیکھیں"
-calendar_lead: "کینیڈا میں تعلیمی سال 2026 کی سرکاری تعطیلات اور اہم تاریخیں۔"
-calendar_alt: "کینیڈا کا کیلنڈر 2026"
-calendar_caption: "کینیڈا · 2026"
 
 # Footer
 footer_sub: "ڈسٹری بیوٹڈ لرننگ اور آرکیسٹریشن"

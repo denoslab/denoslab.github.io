@@ -43,7 +43,6 @@ section_team: "الفريق"
 section_team_building: "الأنشطة الجماعية"
 section_partnerships: "الشراكات"
 section_publications: "منشورات مختارة"
-section_calendar: "التقويم"
 
 # About
 intro: >-
@@ -77,14 +76,11 @@ team_alumni: "الخرّيجون"
 team_friends: "الأصدقاء"
 meet_alumni: "تعرّف إلى خرّيجينا ←"
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: "نتعاون عبر التخصصات والمؤسسات لننقل أبحاثنا إلى حيّز التطبيق."
 publications_lead: >-
   أعمال مختارة من DENOS Lab خلال السنوات الخمس الأخيرة في التعلّم الاتحادي والحوسبة الطرفية والذكاء الاصطناعي الجدير بالثقة والمعلوماتية الصحية. القائمة الكاملة والمحدّثة متاحة على Google Scholar.
 publications_scholar: "عرض جميع المنشورات على Google Scholar"
-calendar_lead: "العطل الرسمية والتواريخ المهمة للعام الأكاديمي 2026 في كندا."
-calendar_alt: "تقويم كندا 2026"
-calendar_caption: "كندا · 2026"
 
 # Footer
 footer_sub: "مختبر التعلّم الموزّع والتنسيق"
