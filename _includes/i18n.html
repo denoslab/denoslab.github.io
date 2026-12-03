@@ -5,10 +5,10 @@
   page), and two parallel arrays in languages.yml order, `alt_urls` (this page
   in each language) and `alt_found` ('y' where that translation exists).
 
-  A translation lives at /<code> + the English URL, as a page in site.pages or a
-  document in one of that language's collections (projects_<code>, team_<code>,
-  blog_<code>, team_building_<code>). Where it does not exist yet, the language
-  menu falls back to that language's home page and no hreflang link is emitted.
+  A translation lives at /<code> + the English URL, as a page under
+  translations/<code>/ with that permalink. Where it does not exist yet, the
+  language menu falls back to that language's home page and no hreflang link
+  is emitted.
 
   Includes that render inside page content (team-list, team-card, badges) run
   before the layout, so they set `t` and `prefix` themselves.
@@ -25,6 +25,8 @@
 {%- assign alt_urls = '' -%}
 {%- assign alt_found = '' -%}
 {%- assign alt_count = 0 -%}
+{%- comment -%} One pass over site.pages builds a |url|url| index, so each lookup below is a string test instead of another walk of every page. {%- endcomment -%}
+{%- assign url_index = site.pages | map: "url" | join: "|" | prepend: "|" | append: "|" -%}
 {%- for l in site.data.languages -%}
   {%- if l.code == lang -%}
     {%- assign u = page.url -%}{%- assign ok = 'y' -%}
@@ -32,13 +34,8 @@
     {%- assign u = base_url -%}{%- assign ok = 'y' -%}
   {%- else -%}
     {%- assign u = '/' | append: l.code | append: base_url -%}
-    {%- assign hits = site.pages | where: "url", u -%}
-    {%- if hits.size == 0 -%}
-      {%- assign c1 = 'projects_' | append: l.code -%}{%- assign c2 = 'team_' | append: l.code -%}
-      {%- assign c3 = 'blog_' | append: l.code -%}{%- assign c4 = 'team_building_' | append: l.code -%}
-      {%- assign hits = site[c1] | concat: site[c2] | concat: site[c3] | concat: site[c4] | where: "url", u -%}
-    {%- endif -%}
-    {%- if hits.size > 0 -%}{%- assign ok = 'y' -%}{%- else -%}{%- assign ok = 'n' -%}{%- assign u = '/' | append: l.code | append: '/' -%}{%- endif -%}
+    {%- assign needle = '|' | append: u | append: '|' -%}
+    {%- if url_index contains needle -%}{%- assign ok = 'y' -%}{%- else -%}{%- assign ok = 'n' -%}{%- assign u = '/' | append: l.code | append: '/' -%}{%- endif -%}
   {%- endif -%}
   {%- if ok == 'y' -%}{%- assign alt_count = alt_count | plus: 1 -%}{%- endif -%}
   {%- assign alt_urls = alt_urls | append: u | append: '|' -%}

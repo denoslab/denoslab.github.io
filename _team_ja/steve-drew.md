@@ -1,4 +1,0 @@
----
-layout: profile
-lang: ja
----

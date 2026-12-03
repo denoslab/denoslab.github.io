@@ -5,12 +5,11 @@
 <div class="research-grid">
 {% assign projects = site.projects | sort: 'order' %}
 {% for p in projects %}
-  {%- comment -%} English projects own the order and logo. On a translated page the text comes from the projects_<lang> twin at /<lang> + the same URL, when one exists. {%- endcomment -%}
+  {%- comment -%} English projects own the order and logo. On a translated page the text comes from the translations/<lang>/projects/ twin at /<lang> + the same URL, when one exists. {%- endcomment -%}
   {%- assign tp = p -%}
   {%- if lang != 'en' -%}
     {%- assign tr_url = prefix | append: p.url -%}
-    {%- assign tr_coll = 'projects_' | append: lang -%}
-    {%- assign tr_doc = site[tr_coll] | where: "url", tr_url | first -%}
+    {%- assign tr_doc = site.pages | where: "url", tr_url | first -%}
     {%- if tr_doc -%}{%- assign tp = tr_doc -%}{%- endif -%}
   {%- endif %}
   <article class="research-card">

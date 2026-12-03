@@ -2,12 +2,11 @@
 {%- assign events = site.team_building | sort: "date" | reverse -%}
 {%- assign event_limit = include.limit | default: events.size -%}
 {% for event in events limit: event_limit %}
-{%- comment -%} English events own the order and photos. A translated page takes the title, date, and link from the _team_building_<lang> twin when there is one. {%- endcomment -%}
+{%- comment -%} English events own the order and photos. A translated page takes the title, date, and link from the translations/<lang>/team-building/ twin when there is one. {%- endcomment -%}
 {%- assign te = event -%}
 {%- if page.lang and page.lang != 'en' -%}
   {%- assign tr_url = '/' | append: page.lang | append: event.url -%}
-  {%- assign tr_coll = 'team_building_' | append: page.lang -%}
-  {%- assign tr_event = site[tr_coll] | where: "url", tr_url | first -%}
+  {%- assign tr_event = site.pages | where: "url", tr_url | first -%}
   {%- if tr_event -%}{%- assign te = tr_event -%}{%- endif -%}
 {%- endif %}
 <a class="news-feature" href="{{ te.url | relative_url }}">

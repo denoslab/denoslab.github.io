@@ -1,0 +1,35 @@
+---
+layout: event
+lang: vi
+title: Bài báo của DENOS Lab về trao đổi dữ liệu y tế bằng tác tử do bệnh nhân làm chủ được đăng trên npj Health Systems
+seo_title: STARFISH, trao đổi dữ liệu y tế do bệnh nhân làm chủ, được đăng trên npj Health Systems
+permalink: /vi/news/2026-starfish-npj-health-systems/
+date: 2026-09-25
+display_date: 25 tháng 9, 2026
+description: Bài Perspective của DENOS Lab, Patient-governed agentic health data exchange, được đăng trên npj Health Systems, trình bày STARFISH, một khung trong đó các tác tử AI y tế cá nhân đàm phán, cấp phép và nhận thanh toán cho dữ liệu y tế theo điều kiện của từng bệnh nhân.
+hero: /images/news/20260925-starfish-npj/starfish-fig1.png
+hero_alt: Tổng quan kiến trúc STARFISH, trong đó một Personal Health Agent quản lý hồ sơ sức khỏe từ hệ thống bệnh án điện tử, ứng dụng chăm sóc sức khỏe, thiết bị đeo và thiết bị thông minh, còn một Research Agent hành động thay mặt các thử nghiệm lâm sàng, cơ quan y tế công cộng, nhà nghiên cứu và công ty dược, với một mạng thanh toán ở giữa
+hero_caption: Kiến trúc STARFISH. Một Personal Health Agent làm sạch, lọc, quảng bá, đàm phán và chuyển giao dữ liệu y tế của một người, một Research Agent tìm kiếm, đối sánh, đàm phán, ký kết và thanh toán thay mặt bên sử dụng dữ liệu, và một mạng thanh toán quyết toán giữa hai bên. Hình 1 trong Drew và cộng sự, npj Health Systems, 2026, theo giấy phép CC BY-NC-ND 4.0.
+hero_link: https://www.nature.com/articles/s44401-026-00155-3/figures/1
+---
+<p class="event-downloads">
+  <a class="btn btn--ghost" href="https://www.nature.com/articles/s44401-026-00155-3" target="_blank" rel="noopener">Đọc bài báo trên npj Health Systems</a>
+</p>
+
+CALGARY. Sẽ ra sao nếu mỗi bệnh nhân có một trợ lý AI với nhiệm vụ duy nhất là canh giữ dữ liệu y tế của họ, và giúp họ được trả tiền khi họ chọn chia sẻ nó? Đó là tương lai mà một nhóm do các nhà nghiên cứu Đại học Calgary dẫn đầu phác họa trong một bài báo mới đăng hôm thứ Sáu trên *npj Health Systems*, một tạp chí thuộc Nature Portfolio.
+
+Bài Perspective, [*Patient-governed agentic health data exchange*](https://www.nature.com/articles/s44401-026-00155-3), do giám đốc DENOS Lab [TS. Steve Drew](/vi/team/steve-drew/), nghiên cứu sinh [Guojun Tang](/vi/team/guojun-tang/) và học viên cao học [Zainab Saad](/vi/team/zainab-saad/) của Khoa Kỹ thuật Điện và Phần mềm thuộc Trường Kỹ thuật Schulich thực hiện, cùng TS. Jiayu Zhou của Trường Thông tin thuộc Đại học Michigan, TS. Yong Chen của Trường Y Perelman thuộc Đại học Pennsylvania và TS. Fei Wang của Weill Cornell Medicine. Bài báo trình bày STARFISH, tức Secure Transactable Agentic Research Framework for Interoperable Sharing of Health data, và được xuất bản dưới dạng truy cập mở.
+
+Vấn đề mà bài báo giải quyết vốn quen thuộc với bất kỳ ai từng thử chuyển một hồ sơ bệnh án. Dữ liệu y tế nằm trong hệ thống của bệnh viện, cơ sở dữ liệu xét nghiệm, vòng đeo theo dõi sức khỏe và ứng dụng điện thoại, những nơi hiếm khi trao đổi với nhau, còn việc chia sẻ nó cho nghiên cứu vẫn dựa vào giấy tờ thủ công, các thỏa thuận riêng lẻ và những mẫu chấp thuận ít ai đọc. Các tác giả dẫn một phân tích gộp toàn cầu năm 2025 cho thấy 77 phần trăm người dân sẵn lòng chia sẻ dữ liệu y tế của mình cho nghiên cứu nếu có biện pháp bảo vệ thích đáng, trong khi niềm tin vào cách dữ liệu đó được sử dụng giảm xuống còn khoảng 54 phần trăm khi bên nhận là một công ty tư nhân. Những bệnh nhân đã chia sẻ hiếm khi nhận lại được gì.
+
+Theo STARFISH, mỗi người sẽ có một Personal Health Agent (PHA), một trợ lý AI hoàn toàn nằm trong quyền kiểm soát của họ, có nhiệm vụ gom hồ sơ của họ từ phòng khám, thiết bị đeo, xét nghiệm di truyền và ứng dụng chăm sóc sức khỏe vào một hồ sơ riêng tư xuyên suốt theo thời gian. Bệnh viện, cơ quan y tế công cộng, đơn vị tổ chức thử nghiệm và hãng dược sẽ vận hành các Research Agent để đăng nhu cầu về loại dữ liệu họ đang tìm. Khi một yêu cầu khớp với hồ sơ của bệnh nhân và những ưu tiên mà bệnh nhân đó đã thiết lập bằng ngôn ngữ thông thường, hai tác tử sẽ đàm phán về phạm vi, mục đích, thời hạn và mức thù lao, và Personal Health Agent sẽ hỏi ý bệnh nhân trước khi đồng ý với bất cứ điều gì mới hoặc có rủi ro cao.
+
+Thỏa thuận được chốt bằng một Consent Mandate, một hợp đồng số được ký bằng khóa riêng của bệnh nhân, nêu rõ ai nhận dữ liệu nào, cho mục đích gì, trong bao lâu và theo điều khoản nào, và không thể bị lặng lẽ sửa đổi hay giả mạo. Khi hồ sơ gốc quá nhạy cảm để rời khỏi tay bệnh nhân, một Analysis Mandate sẽ gửi chính nghiên cứu đến với dữ liệu. Nhờ học liên kết, mô hình của tác tử nghiên cứu được huấn luyện ngay trên thiết bị của bệnh nhân và chỉ những bản cập nhật đã học mới được gửi về, đây cũng là cách tiếp cận đứng sau [Starfish-FL](/vi/news/starfish-fl-acm-health/), khung mã nguồn mở của phòng thí nghiệm được công bố trên ACM Transactions on Computing for Healthcare tháng trước.
+
+Việc thanh toán được tích hợp sẵn. Dựa trên Agent Payments Protocol (AP2), STARFISH gắn thù lao vào ủy quyền để dữ liệu chỉ được chuyển giao khi khoản thanh toán đã thỏa thuận đến nơi, dù đó là tiền, token kỹ thuật số hay tín dụng dịch vụ. Một tầng tuân thủ xác định luật nào được áp dụng dựa trên nơi ở của bệnh nhân và bên yêu cầu, nên dữ liệu của một bệnh nhân châu Âu do một công ty Mỹ yêu cầu sẽ được đối chiếu với cả GDPR lẫn HIPAA trước khi được chuyển đi. Bệnh nhân có thể xem lại mọi quyết định đã được ghi nhật ký của tác tử, thay đổi ưu tiên của mình bất cứ lúc nào hoặc rút lại hoàn toàn sự chấp thuận.
+
+Các tác giả nhìn thấy những lợi ích sớm lớn nhất ở các thử nghiệm về bệnh hiếm, nơi bệnh nhân đủ điều kiện vừa ít vừa phân tán. Một tác tử nghiên cứu có thể công bố tiêu chí tuyển chọn và nhận phản hồi từ các tác tử cá nhân phù hợp trong vòng vài ngày thay vì hàng tháng trời như việc tuyển bệnh nhân thường đòi hỏi, qua đó mở rộng thử nghiệm ra ngoài các trung tâm học thuật lớn. Việc giám sát an toàn của thuốc và thiết bị cũng có thể vận hành theo cách tương tự, với các tác tử cá nhân phát hiện biến cố bất lợi từ nhật ký dùng thuốc và dữ liệu thiết bị đeo ngay khi chúng xảy ra thay vì chờ các báo cáo tự nguyện.
+
+Bài báo thẳng thắn về những trở ngại phía trước. Trao đổi bằng tác tử giả định có Internet ổn định, thiết bị tương thích và hiểu biết về công nghệ số mà bệnh nhân ở nông thôn, người cao tuổi và người thu nhập thấp có thể không có, và các khoản thanh toán có nguy cơ trở thành sức hút quá mức đối với những người đang cần tiền. Các tác tử AI vẫn mắc sai lầm, và pháp luật gần như chưa nói gì về việc ai chịu trách nhiệm khi điều đó xảy ra. Dữ liệu đã trao cho bên thứ ba không thể được bảo đảm là sẽ bị xóa sau khi sự chấp thuận được rút lại. Các tác giả kêu gọi triển khai thí điểm, xây dựng các bộ đánh giá an toàn cho hành vi của tác tử và các khuôn khổ thử nghiệm pháp lý được xây dựng với sự tham gia của bệnh nhân, cơ quan quản lý và hệ thống y tế.
+
+Bài báo hình thành từ [dự án STARFISH](/vi/projects/starfish/) của phòng thí nghiệm về chia sẻ dữ liệu y tế an toàn và có thể giao dịch, một phần trong hướng nghiên cứu về học phân tán, mô phỏng tác tử và suy luận.

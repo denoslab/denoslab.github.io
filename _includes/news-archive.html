@@ -7,4 +7,4 @@
 
 <h2 class="subhead">{{ t.news_earlier }}</h2>
 
-{% if page.lang and page.lang != 'en' %}{% assign earlier = 'news-earlier-' | append: page.lang | append: '.html' %}{% include {{ earlier }} %}{% else %}{% include news-earlier.html %}{% endif %}
+{% assign earlier_lang = page.lang | default: 'en' %}{% assign earlier = 'news-earlier/' | append: earlier_lang | append: '.html' %}{% include {{ earlier }} %}

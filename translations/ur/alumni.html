@@ -1,0 +1,19 @@
+---
+layout: page
+lang: ur
+title: "سابق اراکین"
+seo_title: "سابق اراکین | DENOS Lab، یونیورسٹی آف کیلگری"
+permalink: /ur/alumni/
+description: "یونیورسٹی آف کیلگری میں DENOS Lab کے سابق طلبہ، انٹرن اور محققین، جنھوں نے ڈاکٹر Steve Drew کے ساتھ ڈسٹری بیوٹڈ لرننگ، ایجنٹک سمیولیشن اور استدلال پر کام کیا۔"
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  یونیورسٹی آف کیلگری میں DENOS Lab کے سابق طلبہ، انٹرن اور محققین۔ کسی بھی رکن کے لیب میں گزارے ہوئے وقت، منصوبوں اور مطبوعات کے بارے میں پڑھنے کے لیے اس کا نام منتخب کریں۔ کچھ سابق اراکین صرف نام اور تصویر کے ساتھ درج ہیں۔
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

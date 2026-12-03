@@ -1,0 +1,19 @@
+---
+layout: page
+lang: fa
+title: "دانش‌آموختگان"
+seo_title: "دانش‌آموختگان | DENOS Lab، دانشگاه کلگری"
+permalink: /fa/alumni/
+description: "دانشجویان، کارآموزان و پژوهشگران پیشین DENOS Lab در دانشگاه کلگری که با دکتر Steve Drew در زمینه یادگیری توزیع‌شده، شبیه‌سازی عامل‌محور و استدلال کار کرده‌اند."
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  دانشجویان، کارآموزان و پژوهشگران پیشین DENOS Lab در دانشگاه کلگری. برای خواندن درباره دوران حضور هر عضو در آزمایشگاه و پروژه‌ها و انتشاراتش نام او را انتخاب کنید. برخی از دانش‌آموختگان تنها با نام و عکس معرفی شده‌اند.
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

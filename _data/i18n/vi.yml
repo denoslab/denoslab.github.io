@@ -1,0 +1,165 @@
+# Interface strings for Vietnamese pages (`lang: vi`). Every key here has a twin
+# in en.yml. Names of people, venues, and paper titles stay in English, as do
+# postal addresses.
+
+# Locale
+html_lang: vi
+og_locale: vi_VN
+home: /vi/
+# Accessible name of the language menu.
+lang_menu_label: Ngôn ngữ
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[d] [M], [Y]"
+month_format: "[M] năm [Y]"
+months: [tháng 1, tháng 2, tháng 3, tháng 4, tháng 5, tháng 6, tháng 7, tháng 8, tháng 9, tháng 10, tháng 11, tháng 12]
+# Separator between a member's name and role in the page title.
+name_sep: ", "
+
+# Home page head
+home_title: DENOS Lab | Học phân tán và điều phối | Đại học Calgary
+home_description: Phòng thí nghiệm Học phân tán và Điều phối (DENOS Lab) tại Đại học Calgary, do TS. Steve Drew dẫn dắt, xây dựng các hệ thống thông minh và bảo vệ quyền riêng tư cho học phân tán, mô phỏng tác tử và suy luận trên hạ tầng đám mây và biên, với các ứng dụng trong tin học y tế và AI đáng tin cậy.
+home_keywords: DENOS Lab, Steve Drew, Đại học Calgary, Trường Kỹ thuật Schulich, học phân tán, mô phỏng tác tử, suy luận, điện toán biên, học liên kết, tác tử mô hình ngôn ngữ lớn, chuỗi khối, tin học y tế, AI đáng tin cậy
+home_og_title: DENOS Lab tại Đại học Calgary
+home_og_description: Phòng thí nghiệm Học phân tán và Điều phối (DENOS Lab), do TS. Steve Drew dẫn dắt tại Đại học Calgary. Nghiên cứu về học phân tán, mô phỏng tác tử và suy luận.
+home_h1: DENOS Lab, Phòng thí nghiệm Học phân tán và Điều phối tại Đại học Calgary
+logo_alt_home: Phòng thí nghiệm Học phân tán và Điều phối (DENOS Lab), Đại học Calgary
+logo_alt: DENOS Lab, Đại học Calgary
+logo_alt_og: Logo của DENOS Lab
+default_description: DENOS Lab tại Đại học Calgary, do TS. Steve Drew dẫn dắt.
+
+# Menu button
+menu_open: Mở menu
+menu_close: Đóng menu
+submenu_suffix: ", các mục con"
+
+# Home section titles
+section_about: Giới thiệu phòng thí nghiệm
+section_news: Tin tức
+section_research: Nghiên cứu
+section_team: Thành viên
+section_team_building: Gắn kết đội nhóm
+section_partnerships: Hợp tác
+section_publications: Công bố tiêu biểu
+section_calendar: Lịch
+
+# About
+intro: >-
+  Phòng thí nghiệm Học phân tán và Điều phối (DENOS Lab) tại Đại học Calgary được thành lập năm 2021 bởi TS. Steve Drew, Phó Giáo sư tại Khoa Kỹ thuật Điện và Phần mềm. Chúng tôi nghiên cứu học phân tán, mô phỏng tác tử và suy luận, xây dựng các hệ thống thông minh và bảo vệ quyền riêng tư trải rộng trên hạ tầng đám mây và biên.
+join_title: Gia nhập phòng thí nghiệm
+join_text: >-
+  Chúng tôi hiện đang tuyển các nghiên cứu sinh tiến sĩ giàu động lực trong các hướng AI tác tử, hệ thống phân tán và AI&nbsp;+&nbsp;Y tế. Chúng tôi chỉ xem xét những ứng viên nộp hồ sơ vào chương trình tiến sĩ hoặc dự định học tiếp tiến sĩ sau chương trình thạc sĩ.
+join_profile: Hồ sơ người hướng dẫn
+join_apply: Cách nộp hồ sơ
+
+# News and team building
+news_note: ""
+news_more: Xem thêm tin tức →
+read_story: Đọc bài viết →
+team_building_more: Xem thêm hoạt động gắn kết →
+view_photos: Xem ảnh →
+
+# Research
+research_lead: >-
+  DENOS Lab theo đuổi các hệ thống bền vững và bảo vệ quyền riêng tư cho học phân tán, mô phỏng tác tử và suy luận. Sáu hướng nghiên cứu chủ lực định hình công việc hiện nay của chúng tôi.
+project_details: Chi tiết dự án →
+
+# Team groups
+team_director: Giám đốc
+team_postdocs: Nghiên cứu viên sau tiến sĩ
+team_phds: Nghiên cứu sinh tiến sĩ
+team_mscs: Học viên thạc sĩ
+team_undergrad: Sinh viên đại học và thực tập sinh
+team_visitors: Học giả thỉnh giảng
+team_alumni: Cựu thành viên
+team_friends: Bạn bè của phòng thí nghiệm
+meet_alumni: Gặp gỡ các cựu thành viên →
+
+# Partnerships, publications, calendar
+partnerships_lead: Chúng tôi hợp tác liên ngành và liên cơ sở để đưa nghiên cứu vào thực tiễn.
+publications_lead: >-
+  Những công trình tiêu biểu của DENOS Lab trong năm năm qua về học liên kết, điện toán biên, AI đáng tin cậy và tin học y tế. Danh sách đầy đủ và cập nhật nhất có trên Google Scholar.
+publications_scholar: Xem tất cả công bố trên Google Scholar
+calendar_lead: Các ngày lễ theo luật định và mốc thời gian quan trọng của năm học 2026 tại Canada.
+calendar_alt: Lịch Canada năm 2026
+calendar_caption: Canada · 2026
+
+# Footer
+footer_sub: Học phân tán và điều phối
+footer_school: Trường Kỹ thuật Schulich, Đại học Calgary
+footer_contact: Liên hệ
+footer_room: ICT 539, University of Calgary
+footer_explore: Khám phá
+footer_about: Giới thiệu phòng thí nghiệm
+footer_research: Nghiên cứu
+footer_news: Tin tức
+footer_blog: Blog
+footer_team: Thành viên
+footer_alumni: Cựu thành viên
+footer_publications: Công bố tiêu biểu
+footer_links: Liên kết
+footer_profile: Hồ sơ UCalgary
+footer_rights: "&copy; 2015-2026 DENOS Lab. Bảo lưu mọi quyền."
+
+# Sub-page header links
+back_home: ← Về trang chủ
+back_research: ← Về mục nghiên cứu
+back_news: ← Về mục tin tức
+back_blog: ← Về blog
+back_team: ← Về mục thành viên
+back_team_building: ← Về mục gắn kết đội nhóm
+
+# Project pages
+project_overview: Tổng quan
+project_researchers: Nhà nghiên cứu
+project_capstone: Các nhóm đồ án tốt nghiệp được bảo trợ
+project_capstone_alt: nhóm đồ án tốt nghiệp
+project_collaborators: Cộng tác viên
+project_publications: Công bố
+project_news: Trên tin tức
+project_paper: bài báo
+project_all: ← Tất cả dự án nghiên cứu
+
+# Breadcrumbs in JSON-LD
+crumb_home: Trang chủ
+crumb_research: Nghiên cứu
+
+# News and team building pages
+news_lead: Tin bài, giải thưởng và dấu mốc của DENOS Lab.
+news_earlier: Tin cũ hơn
+all_news: ← Tất cả tin tức của DENOS Lab
+all_team_building: ← Tất cả hoạt động gắn kết đội nhóm
+team_building_lead: Những bữa trưa, chuyến đi chơi và buổi liên hoan của DENOS Lab, mới nhất xếp trước.
+
+# Blog
+blog_lead: >-
+  Những bài viết dài hơn của phòng thí nghiệm về việc học sau đại học, thực hành nghiên cứu và các hệ thống chúng tôi xây dựng. Hãy lọc theo chuyên mục để tìm nội dung bạn cần.
+blog_filter_label: Lọc bài viết theo chuyên mục
+blog_all: Tất cả bài viết
+blog_read: Đọc bài viết →
+blog_empty: Chưa có bài viết nào trong chuyên mục này.
+all_blog: ← Tất cả bài viết trên blog của DENOS Lab
+
+# Profiles
+profile_biography: Tiểu sử
+profile_projects: Dự án
+profile_publications: Công bố
+profile_achievements: Thành tích
+profile_website: Trang web
+profile_all: ← Tất cả thành viên
+profile_suffix: ". DENOS Lab, Đại học Calgary."
+
+# Breadcrumbs
+crumb_news: Tin tức
+crumb_blog: Blog
+crumb_team_building: Gắn kết đội nhóm
+crumb_team: Thành viên
+
+# Partner names
+partner_cemdl: Phòng thí nghiệm Dữ liệu Y học Cấp cứu Calgary (CEMDL)
+partner_taih_title: Trung tâm Trí tuệ nhân tạo Xuyên ngành
+partner_taih: Trung tâm Trí tuệ nhân tạo Xuyên ngành (TAIH)
+partner_illidan: Phòng thí nghiệm Phân tích Dữ liệu Thông minh (ILLIDAN), Đại học Michigan
+partner_geo_name: Phòng thí nghiệm Khai phá Dữ liệu Không gian Địa lý Thông minh
+partner_geo_sub: Đại học Calgary
+partner_geo_title: Phòng thí nghiệm Khai phá Dữ liệu Không gian Địa lý Thông minh, Đại học Calgary

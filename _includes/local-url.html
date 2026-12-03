@@ -1,16 +1,13 @@
 {%- comment -%}
   Sets `local_url` to the current language's copy of the English site path
   `include.url` when that translation exists, and to `include.url` otherwise.
-  Looks in site.pages and in the language's collections.
+  Every translation is a page under translations/<code>/, so site.pages has it.
 {%- endcomment -%}
 {%- assign local_url = include.url -%}
 {%- if page.lang and page.lang != 'en' -%}
   {%- assign lu_try = '/' | append: page.lang | append: include.url -%}
-  {%- assign lu_hits = site.pages | where: "url", lu_try -%}
-  {%- if lu_hits.size == 0 -%}
-    {%- assign lu_c1 = 'projects_' | append: page.lang -%}{%- assign lu_c2 = 'team_' | append: page.lang -%}
-    {%- assign lu_c3 = 'blog_' | append: page.lang -%}{%- assign lu_c4 = 'team_building_' | append: page.lang -%}
-    {%- assign lu_hits = site[lu_c1] | concat: site[lu_c2] | concat: site[lu_c3] | concat: site[lu_c4] | where: "url", lu_try -%}
-  {%- endif -%}
-  {%- if lu_hits.size > 0 -%}{%- assign local_url = lu_try -%}{%- endif -%}
+  {%- comment -%} Built once per render pass and reused by every later call on the page. {%- endcomment -%}
+  {%- unless url_index -%}{%- assign url_index = site.pages | map: "url" | join: "|" | prepend: "|" | append: "|" -%}{%- endunless -%}
+  {%- assign lu_needle = '|' | append: lu_try | append: '|' -%}
+  {%- if url_index contains lu_needle -%}{%- assign local_url = lu_try -%}{%- endif -%}
 {%- endif -%}

@@ -21,6 +21,12 @@ summary_ar: "<br/>\nقائد علم البيانات في Imperial Oil\n<br/>"
 summary_hi: "<br/>\nImperial Oil में डेटा साइंस प्रमुख\n<br/>"
 summary_ja: "<br/>\nImperial Oil データサイエンス責任者\n<br/>"
 summary_es: "<br/>\nResponsable de ciencia de datos en Imperial Oil\n<br/>"
+summary_pt: "<br/>\nLíder de ciência de dados na Imperial Oil\n<br/>"
+summary_tr: "<br/>\nImperial Oil’de Veri Bilimi Lideri\n<br/>"
+summary_vi: "<br/>\nTrưởng nhóm Khoa học Dữ liệu tại Imperial Oil\n<br/>"
+summary_fa: "<br/>\nسرپرست علم داده در Imperial Oil\n<br/>"
+summary_ur: "<br/>\nImperial Oil میں ڈیٹا سائنس لیڈ\n<br/>"
+summary_am: "<br/>\nበImperial Oil የዳታ ሳይንስ መሪ\n<br/>"
 projects:
   - name: "LLMs for data engineering"
     description: "Using large language models to generate data engineering code, bringing the lab research into industrial data platforms."
@@ -35,6 +41,12 @@ title_ar: "طالب دكتوراه في الهندسة الكهربائية وه
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD छात्र, कैलगरी विश्वविद्यालय"
 title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士課程学生"
 title_es: "Estudiante de doctorado en Ingeniería Eléctrica y de Software, Universidad de Calgary"
+title_pt: "Estudante de doutorado em Engenharia Elétrica e de Software, Universidade de Calgary"
+title_tr: "Elektrik ve Yazılım Mühendisliği Doktora Öğrencisi, Calgary Üniversitesi"
+title_vi: "Nghiên cứu sinh tiến sĩ ngành Kỹ thuật Điện và Phần mềm, Đại học Calgary"
+title_fa: "دانشجوی دکتری مهندسی برق و نرم‌افزار، دانشگاه کلگری"
+title_ur: "الیکٹریکل اور سافٹ ویئر انجینئرنگ میں پی ایچ ڈی کے طالب علم، یونیورسٹی آف کیلگری"
+title_am: "በኤሌክትሪካል እና ሶፍትዌር ምህንድስና የዶክትሬት ተማሪ፣ ካልጋሪ ዩኒቨርሲቲ"
 ---
 
 Bart Maciszewski is a PhD student at DENOS Lab and Head of Analytics at the Imperial Oil Upstream Digital Accelerator. He holds a Bachelor of Computer Engineering and a Master of Engineering in Industrial Engineering from the University of Toronto, and brings more than twenty years across software engineering, data architecture, systems analysis, data science, operations research, and AI to his research on applying large language models to data engineering work.
