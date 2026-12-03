@@ -27,6 +27,7 @@ summary_vi: "<br/>\nTrưởng nhóm Khoa học Dữ liệu tại Imperial Oil\n<
 summary_fa: "<br/>\nسرپرست علم داده در Imperial Oil\n<br/>"
 summary_ur: "<br/>\nImperial Oil میں ڈیٹا سائنس لیڈ\n<br/>"
 summary_am: "<br/>\nበImperial Oil የዳታ ሳይንስ መሪ\n<br/>"
+summary_zh-hk: "<br/>\nImperial Oil 數據科學負責人\n<br/>"
 projects:
   - name: "LLMs for data engineering"
     description: "Using large language models to generate data engineering code, bringing the lab research into industrial data platforms."
@@ -47,6 +48,7 @@ title_vi: "Nghiên cứu sinh tiến sĩ ngành Kỹ thuật Điện và Phần 
 title_fa: "دانشجوی دکتری مهندسی برق و نرم‌افزار، دانشگاه کلگری"
 title_ur: "الیکٹریکل اور سافٹ ویئر انجینئرنگ میں پی ایچ ڈی کے طالب علم، یونیورسٹی آف کیلگری"
 title_am: "በኤሌክትሪካል እና ሶፍትዌር ምህንድስና የዶክትሬት ተማሪ፣ ካልጋሪ ዩኒቨርሲቲ"
+title_zh-hk: "卡加利大學電氣與軟件工程博士研究生"
 ---
 
 Bart Maciszewski is a PhD student at DENOS Lab and Head of Analytics at the Imperial Oil Upstream Digital Accelerator. He holds a Bachelor of Computer Engineering and a Master of Engineering in Industrial Engineering from the University of Toronto, and brings more than twenty years across software engineering, data architecture, systems analysis, data science, operations research, and AI to his research on applying large language models to data engineering work.

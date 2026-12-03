@@ -1,0 +1,19 @@
+---
+layout: page
+lang: zh-hk
+title: 校友
+seo_title: 校友 | DENOS Lab，卡加利大學
+permalink: /zh-hk/alumni/
+description: 卡加利大學 DENOS Lab 的歷屆學生、實習生與研究人員，他們曾與 Steve Drew 博士一起從事分佈式學習、智能體仿真與推理研究。
+schema_type: CollectionPage
+---
+<p class="section-lead">
+  DENOS Lab 在卡加利大學的歷屆學生、實習生與研究人員。點擊姓名，可了解他們在實驗室期間的工作、項目與論文。部分校友僅列出姓名與照片。
+</p>
+
+{% include badge-sprite.html %}
+{%- assign alumni = site.team | where_exp: "m", "m.category == 8" | sort: "last_name" -%}
+<div class="team-grid">
+  {% for member in alumni %}{% include team-card.html member=member %}{% endfor %}
+  {% include alumni-static.html %}
+</div>

@@ -1,0 +1,165 @@
+# Interface strings for Traditional Chinese pages in Hong Kong usage (`lang: zh-hk`). Every key here
+# has a twin in en.yml. Names of people, venues, and paper titles stay in
+# English, as do postal addresses.
+
+# Locale
+html_lang: zh-Hant-HK
+og_locale: zh_HK
+home: /zh-hk/
+# Accessible name of the language menu.
+lang_menu_label: 語言
+
+# Dates. Tokens are [d] day, [m] month number, [M] month name, [Y] year.
+date_format: "[Y]年[m]月[d]日"
+month_format: "[Y]年[m]月"
+months: [1月, 2月, 3月, 4月, 5月, 6月, 7月, 8月, 9月, 10月, 11月, 12月]
+# Separator between a member's name and role in the page title.
+name_sep: "，"
+
+# Home page head
+home_title: DENOS Lab | 分佈式學習與編排實驗室 | 卡加利大學
+home_description: 卡加利大學分佈式學習與編排實驗室（DENOS Lab）由 Steve Drew 博士領導，面向分佈式學習、智能體仿真與推理，構建橫跨雲邊基礎設施的智能化、隱私保護系統，並應用於健康資訊學與可信人工智能。
+home_keywords: DENOS Lab, Steve Drew, 卡加利大學, 舒立克工程學院, 分佈式學習, 智能體仿真, 推理, 邊緣運算, 聯邦學習, 大型語言模型智能體, 區塊鏈, 健康資訊學, 可信人工智能
+home_og_title: 卡加利大學 DENOS Lab
+home_og_description: 卡加利大學分佈式學習與編排實驗室（DENOS Lab），由 Steve Drew 博士領導，研究分佈式學習、智能體仿真與推理。
+home_h1: DENOS Lab，卡加利大學分佈式學習與編排實驗室
+logo_alt_home: 卡加利大學分佈式學習與編排實驗室（DENOS Lab）
+logo_alt: 卡加利大學 DENOS Lab
+logo_alt_og: DENOS Lab 標誌
+default_description: 卡加利大學 DENOS Lab，由 Steve Drew 博士領導。
+
+# Menu button
+menu_open: 開啟選單
+menu_close: 關閉選單
+submenu_suffix: 欄目
+
+# Home section titles
+section_about: 關於實驗室
+section_news: 新聞
+section_research: 研究方向
+section_team: 團隊
+section_team_building: 團隊活動
+section_partnerships: 合作夥伴
+section_publications: 代表性論文
+section_calendar: 日曆
+
+# About
+intro: >-
+  卡加利大學分佈式學習與編排實驗室（DENOS Lab）由電氣與軟件工程系副教授 Steve Drew 博士於 2021 年創立。我們專注於分佈式學習、智能體仿真與推理，構建橫跨雲邊基礎設施的智能化、隱私保護系統。
+join_title: 加入我們
+join_text: >-
+  實驗室正在招收對智能體 AI、分佈式系統以及 AI&nbsp;+&nbsp;醫療健康方向充滿熱情的博士研究生。我們只考慮申請博士項目，或計劃在碩士畢業後繼續攻讀博士學位的候選人。
+join_profile: 導師網頁
+join_apply: 申請指南
+
+# News and team building
+news_note: ""
+news_more: 更多新聞 →
+read_story: 閱讀全文 →
+team_building_more: 更多團隊活動 →
+view_photos: 查看照片 →
+
+# Research
+research_lead: >-
+  DENOS Lab 致力於為分佈式學習、智能體仿真與推理構建高韌性、保護隱私的系統。以下六個旗艦方向構成了我們當前研究的核心。
+project_details: 項目詳情 →
+
+# Team groups
+team_director: 實驗室主任
+team_postdocs: 博士後研究員
+team_phds: 博士研究生
+team_mscs: 碩士研究生
+team_undergrad: 本科生與實習生
+team_visitors: 訪問學者
+team_alumni: 校友
+team_friends: 朋友
+meet_alumni: 認識我們的校友 →
+
+# Partnerships, publications, calendar
+partnerships_lead: 我們跨越學科與機構開展合作，推動研究成果走向實際應用。
+publications_lead: >-
+  以下是 DENOS Lab 近五年在聯邦學習、邊緣運算、可信人工智能與健康資訊學方向的代表性成果。完整且最新的論文列表請見 Google Scholar。
+publications_scholar: 在 Google Scholar 查看全部論文
+calendar_lead: 2026 學年加拿大法定假期與重要日期。
+calendar_alt: 2026 年加拿大日曆
+calendar_caption: 加拿大 · 2026
+
+# Footer
+footer_sub: 分佈式學習與編排實驗室
+footer_school: 卡加利大學舒立克工程學院
+footer_contact: 聯絡我們
+footer_room: ICT 539, University of Calgary
+footer_explore: 瀏覽
+footer_about: 關於實驗室
+footer_research: 研究方向
+footer_news: 新聞
+footer_blog: 網誌
+footer_team: 團隊
+footer_alumni: 校友
+footer_publications: 代表性論文
+footer_links: 連結
+footer_profile: 卡加利大學個人網頁
+footer_rights: "&copy; 2015-2026 DENOS Lab 版權所有。"
+
+# Sub-page header links
+back_home: ← 返回首頁
+back_research: ← 返回研究方向
+back_news: ← 返回新聞
+back_blog: ← 返回網誌
+back_team: ← 返回團隊
+back_team_building: ← 返回團隊活動
+
+# Project pages
+project_overview: 概述
+project_researchers: 研究人員
+project_capstone: 贊助的畢業設計團隊
+project_capstone_alt: 畢業設計團隊
+project_collaborators: 合作者
+project_publications: 論文
+project_news: 相關新聞
+project_paper: 論文
+project_all: ← 全部研究項目
+
+# Breadcrumbs in JSON-LD
+crumb_home: 首頁
+crumb_research: 研究方向
+
+# News and team building pages
+news_lead: DENOS Lab 的新聞、獎項與里程碑。
+news_earlier: 往期新聞
+all_news: ← 全部 DENOS Lab 新聞
+all_team_building: ← 全部團隊活動
+team_building_lead: DENOS Lab 的聚餐、外出與慶祝活動，按時間由近及遠排列。
+
+# Blog
+blog_lead: >-
+  實驗室關於研究生學習、科研實踐以及我們所構建系統的長篇文章。可按類別篩選，快速找到所需內容。
+blog_filter_label: 按類別篩選文章
+blog_all: 全部文章
+blog_read: 閱讀文章 →
+blog_empty: 該類別下暫無文章。
+all_blog: ← 全部 DENOS Lab 網誌文章
+
+# Profiles
+profile_biography: 個人簡介
+profile_projects: 項目
+profile_publications: 論文
+profile_achievements: 成就
+profile_website: 個人網站
+profile_all: ← 全部團隊成員
+profile_suffix: "。卡加利大學 DENOS Lab。"
+
+# Breadcrumbs
+crumb_news: 新聞
+crumb_blog: 網誌
+crumb_team_building: 團隊活動
+crumb_team: 團隊
+
+# Partner names
+partner_cemdl: 卡加利急症醫學數據實驗室（CEMDL）
+partner_taih_title: 跨學科人工智能中心
+partner_taih: 跨學科人工智能中心（TAIH）
+partner_illidan: 密歇根大學智能數據分析（ILLIDAN）實驗室
+partner_geo_name: 智能地理空間數據挖掘實驗室
+partner_geo_sub: 卡加利大學
+partner_geo_title: 卡加利大學智能地理空間數據挖掘實驗室
