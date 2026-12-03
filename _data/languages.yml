@@ -18,6 +18,10 @@
   flag: cn
   name: 简体中文
   hreflang: zh-Hans
+- code: zh-hk
+  flag: hk
+  name: 繁體中文
+  hreflang: zh-Hant-HK
 - code: ar
   flag: eg
   name: العربية

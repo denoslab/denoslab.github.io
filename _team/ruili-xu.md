@@ -27,6 +27,7 @@ summary_vi: "<br/>\nMô phỏng tác tử, tác tử LLM, sơ tán cháy rừng\
 summary_fa: "<br/>\nشبیه‌سازی عامل‌محور، عامل‌های LLM، تخلیه در آتش‌سوزی جنگلی\n<br/>"
 summary_ur: "<br/>\nایجنٹک سمیولیشن، LLM ایجنٹ، جنگل کی آگ سے انخلا\n<br/>"
 summary_am: "<br/>\nበኤጀንቶች የሚመራ ሲሙሌሽን፣ የLLM ኤጀንቶች፣ በሰደድ እሳት ወቅት የሚደረግ የሕዝብ ማስወጣት\n<br/>"
+summary_zh-hk: "<br/>\n智能體仿真、LLM 智能體、山火疏散\n<br/>"
 links:
   website: https://vimisthebest.org/
 projects:
@@ -51,6 +52,7 @@ title_vi: "Học viên thạc sĩ sắp nhập học, ngành Kỹ thuật Điệ
 title_fa: "دانشجوی تازه‌پذیرفته کارشناسی ارشد، مهندسی برق و نرم‌افزار، دانشگاه کلگری"
 title_ur: "ایم ایس سی میں نیا داخلہ، الیکٹریکل اور سافٹ ویئر انجینئرنگ، یونیورسٹی آف کیلگری"
 title_am: "በቅርቡ የሚጀምሩ የማስተርስ ተማሪ፣ ኤሌክትሪካል እና ሶፍትዌር ምህንድስና፣ ካልጋሪ ዩኒቨርሲቲ"
+title_zh-hk: "卡加利大學電氣與軟件工程準碩士研究生"
 ---
 
 Ruili Xu is an incoming MSc student at DENOS Lab, holding a BSc from the University of Toronto. Ruili first joined the lab as a summer intern in 2026 and continues as a graduate student in the Department of Electrical and Software Engineering.

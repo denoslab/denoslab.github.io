@@ -10,7 +10,7 @@ DENOS Lab was founded in 2021 by Dr. Steve Drew, Associate Professor in the Depa
 
 Canonical site: {{ '/' | absolute_url }}
 
-The whole site is also published in French (/fr/), Simplified Chinese (/zh/), Arabic (/ar/), Hindi (/hi/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), Portuguese (/pt/), Turkish (/tr/), Vietnamese (/vi/), Persian (/fa/), Urdu (/ur/), and Amharic (/am/), where every page sits at the language code followed by its English path, for example {{ '/fr/team/' | absolute_url }}.
+The whole site is also published in French (/fr/), Simplified Chinese (/zh/), Traditional Chinese (/zh-hk/), Arabic (/ar/), Hindi (/hi/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), Portuguese (/pt/), Turkish (/tr/), Vietnamese (/vi/), Persian (/fa/), Urdu (/ur/), and Amharic (/am/), where every page sits at the language code followed by its English path, for example {{ '/fr/team/' | absolute_url }}.
 
 ## Research
 {% assign projects = site.projects | sort: 'order' -%}

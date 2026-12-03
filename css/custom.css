@@ -36,6 +36,14 @@ html[lang="zh-Hans"] {
   --font-serif:  "Source Serif 4", "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
 }
 
+/* Traditional Chinese in Hong Kong usage, the same approach with the Hong Kong
+   and Traditional system faces. */
+html[lang="zh-Hant-HK"] {
+  --font-sans:   "Inter Tight", "PingFang HK", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK HK", "Noto Sans HK", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+  --font-mono:   "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang HK", "Microsoft JhengHei", monospace;
+  --font-serif:  "Source Serif 4", "Songti TC", "Noto Serif CJK HK", "Noto Serif HK", "Noto Serif CJK TC", "Noto Serif TC", PMingLiU, serif;
+}
+
 /* Arabic, Hindi, Japanese, Korean, Persian, Urdu, and Amharic pages likewise keep the Latin faces for
    names and terms and fall back to the system faces for their own script. */
 html[lang="ar"], html[lang="fa"], html[lang="ur"] {
