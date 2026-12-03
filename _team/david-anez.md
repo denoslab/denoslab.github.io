@@ -20,6 +20,10 @@ title_hi: "इलेक्ट्रिकल और सॉफ़्टवेय�
 picture: /images/profile/david-anez.jpg
 category: 2
 badges: [msc]
+projects:
+  - name: "SENSE"
+    url: "/projects/sense/"
+    description: "Wearable stress monitoring for nurses, pairing sensor data with machine learning to help frontline staff manage stress in real time."
 ---
 
-David Anez is a Master's student in Electrical and Software Engineering at the University of Calgary and a member of DENOS Lab.
+David Anez is a Master's student in Electrical and Software Engineering at the University of Calgary who joined DENOS Lab in September 2026, co-supervised by Dr. Steve Drew and Dr. Linda Duffett-Leger. The thesis research is part of [SENSE](/projects/sense/), the lab's project on wearable stress monitoring for nurses, which pairs physiological signals from wearable sensors with machine learning to estimate stress during a shift.

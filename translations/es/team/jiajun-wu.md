@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "Resumen en dos etapas que se ejecuta sin conexión en dispositivos embebidos, para que los médicos de urgencias obtengan hallazgos estructurados sin que los datos del paciente salgan del dispositivo."
 achievements:
+  - "Formó parte del equipo de DENOS que recibió el premio al mejor artículo en la 2025 IEEE International Conference on Autonomous and Trusted Computing, celebrada en Calgary."
   - "Topology-aware Federated Learning in Edge Computing fue seleccionado para el [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "Tercer puesto en visualización de datos en el CANIS Hackathon organizado por Schulich Ignite, junto con Leo Wei y Yunkai Bao."
 ---

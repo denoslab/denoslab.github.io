@@ -781,10 +781,14 @@ strong, b { font-weight: 600; }
   border-top: 1px solid var(--line);
 }
 .pub-item:first-child { border-top: 0; }
+.pub-item::after { content: ""; display: block; clear: both; }
+/* The venue tag and the year float into the item's start padding, stacked,
+   so a tag that wraps onto several lines pushes the year down instead of covering it. */
 .pub-venue {
-  position: absolute;
-  inset-inline-start: 0;
-  top: 2.2rem;
+  float: inline-start;
+  clear: inline-start;
+  margin-inline-start: -11rem;
+  margin-block: .2rem .6rem;
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 1.05rem;
@@ -800,7 +804,7 @@ strong, b { font-weight: 600; }
   white-space: normal;
   overflow-wrap: anywhere;
 }
-.pub-year { position: absolute; inset-inline-start: 0; top: 5rem; font-size: 1.3rem; font-weight: 600; color: var(--muted-soft); padding-inline-start: .2rem; }
+.pub-year { float: inline-start; clear: inline-start; margin-inline-start: -11rem; width: 9.6rem; font-size: 1.3rem; font-weight: 600; color: var(--muted-soft); padding-inline-start: .2rem; }
 .pub-title { font-size: 1.95rem; font-weight: 500; letter-spacing: -.01em; line-height: 1.4; color: var(--navy-900); margin: 0 0 .5rem; }
 .pub-authors { font-size: 1.45rem; line-height: 1.55; color: var(--muted); margin: 0; }
 .pub-authors strong { color: var(--ink); }
@@ -915,7 +919,8 @@ strong, b { font-weight: 600; }
   .news-feature-img { min-height: 180px; max-height: 210px; }
   .news-feature-body { padding: 2.2rem; }
   .pub-item { padding-inline-start: 0; }
-  .pub-venue, .pub-year { position: static; display: inline-block; margin: 0 .6rem .8rem 0; top: auto; }
+  .pub-venue, .pub-year { float: none; width: auto; display: inline-block; margin: 0 .6rem .8rem 0; }
+  .pub-venue { max-width: none; }
   .footer-grid { grid-template-columns: 1fr; gap: 2.4rem; }
 }
 

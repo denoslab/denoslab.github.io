@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "دو مرحلہ جاتی خلاصہ نگاری جو ایمبیڈڈ آلات پر آف لائن چلتی ہے، تاکہ ایمرجنسی کے معالجین کو منظم نتائج ملیں اور مریض کا ڈیٹا آلے سے باہر نہ جائے۔"
 achievements:
+  - "DENOS کی اس ٹیم کے رکن جسے کیلگری میں منعقدہ 2025 IEEE International Conference on Autonomous and Trusted Computing میں Best Paper Award ملا۔"
   - "Topology-aware Federated Learning in Edge Computing کو [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader) کے لیے منتخب کیا گیا۔"
   - "Leo Wei اور Yunkai Bao کے ساتھ Schulich Ignite کی میزبانی میں ہونے والے CANIS Hackathon میں ڈیٹا ویژولائزیشن کے زمرے میں تیسری پوزیشن۔"
 ---

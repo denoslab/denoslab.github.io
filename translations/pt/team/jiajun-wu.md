@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "Sumarização em duas etapas que roda offline em dispositivos embarcados e entrega aos médicos emergencistas achados estruturados sem que os dados dos pacientes saiam do dispositivo."
 achievements:
+  - "Integrante da equipe do DENOS Lab que recebeu um prêmio de melhor artigo na 2025 IEEE International Conference on Autonomous and Trusted Computing, em Calgary."
   - "Topology-aware Federated Learning in Edge Computing selecionado para o [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "Terceiro lugar em visualização de dados no hackathon CANIS, organizado pela Schulich Ignite, com Leo Wei e Yunkai Bao."
 ---

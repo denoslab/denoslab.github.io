@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "組み込みデバイス上でオフラインに動作する 2 段階の要約手法で、患者データをデバイスの外に出すことなく、救急医に構造化された所見を届けます。"
 achievements:
+  - "カルガリーで開催された 2025 年 IEEE 自律・高信頼コンピューティング国際会議で最優秀論文賞を受賞した DENOS チームの一員です。"
   - "Topology-aware Federated Learning in Edge Computing が [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader) に選出されました。"
   - "Leo Wei、Yunkai Bao とともに、Schulich Ignite 主催の CANIS ハッカソンのデータ可視化部門で 3 位に入賞しました。"
 ---

@@ -10,6 +10,7 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "تلخيص على مرحلتين يعمل دون اتصال على أجهزة مدمجة، فيحصل أطباء الطوارئ على نتائج منظّمة دون أن تغادر بيانات المريض الجهاز."
 achievements:
+  - "عضو في فريق DENOS الذي نال جائزة أفضل ورقة بحثية في مؤتمر 2025 IEEE International Conference on Autonomous and Trusted Computing في كالغاري."
   - "اختيار Topology-aware Federated Learning in Edge Computing ضمن [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "المركز الثالث في فئة تصوير البيانات في هاكاثون CANIS الذي استضافته Schulich Ignite، مع Leo Wei وYunkai Bao."
 ---

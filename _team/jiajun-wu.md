@@ -38,37 +38,8 @@ projects:
     url: "https://arxiv.org/html/2510.06263v1"
     description: "Dual-stage summarization that runs offline on embedded devices so emergency physicians get structured findings without patient data leaving the device."
 publications:
-  - title: "Topology-aware Federated Learning in Edge Computing: A Comprehensive Survey"
-    authors: "Jiajun Wu, Fan Dong, Henry Leung, Zhuangdi Zhu, Jiayu Zhou, and **Steve Drew**"
-    venue: "ACM CSUR"
-    year: 2024
-    url: "https://dl.acm.org/doi/10.1145/3659205"
-  - title: "FedLE: Federated Learning Client Selection with Lifespan Extension for Edge IoT Networks"
-    authors: "Jiajun Wu, **Steve Drew**, and Jiayu Zhou"
-    venue: "IEEE ICC"
-    year: 2023
-    url: "https://arxiv.org/abs/2302.07305"
-  - title: "Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians"
-    authors: "Jiajun Wu, Swaleh Zaidi, et al."
-    venue: "IEEE AIoT"
-    year: 2025
-    url: "https://arxiv.org/html/2510.06263v1"
-  - title: "Small Language Models for Emergency Departments Decision Support: A Benchmark Study"
-    authors: "Jiajun Wu, et al."
-    venue: "IEEE ATC"
-    year: 2025
-    url: https://ieeexplore.ieee.org/abstract/document/11395121/
-  - title: "A Survey on Task Scheduling in Carbon-aware Container Orchestration"
-    authors: "Jialin Yang, Zainab Saad, Jiajun Wu, Xiaoguang Niu, Henry Leung, and **Steve Drew**"
-    venue: "arXiv"
-    year: 2025
-    url: "https://arxiv.org/abs/2508.05949"
-  - title: "Enhancing Equitable Access to AI in Housing and Homelessness System of Care through Federated Learning"
-    authors: "Musa Taib, Jiajun Wu, **Steve Drew**, and Geoffrey Messier"
-    venue: "AAAI/ACM AIES"
-    year: 2024
-  - title: "Can human-aware agentic artificial intelligence transform emergency care workflows?"
-    authors: "Jiajun Wu, et al."
+  - title: "Can Human-aware Agentic Artificial Intelligence Transform Emergency Care Workflows?"
+    authors: "B. Teitge, Jessalyn Holodinsky, Jiajun Wu, E. Lang, and **Steve Drew**"
     venue: "CJEM"
     year: 2026
   - title: "Structural Rationale Distillation via Reasoning Space Compression"
@@ -78,8 +49,61 @@ publications:
     url: "https://arxiv.org/abs/2605.07139"
   - title: "The Device Decides: Benchmarking the Reliability of Agentic SLMs at the Edge"
     authors: "Jiajun Wu, Jiayu Zhou, and **Steve Drew**"
-    venue: "NeurIPS SLM-Agents Workshop"
+    venue: "NeurIPS-W"
     year: 2026
+  - title: "Quantize with Care: Mapping the Safe-Deployment Boundary for Federated Unlearning on AIoT"
+    authors: "Jiajun Wu, Henry Leung, Xiaoguang Niu, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2026
+  - title: "FL-MAESTRO: Multi-Agent LLM Orchestration for Resource-Constrained Federated Learning"
+    authors: "Jiajun Wu, Zirui Wang, Jiayu Zhou, Q. Ye, and **Steve Drew**"
+    venue: "IEEE GLOBECOM"
+    year: 2026
+  - title: "LLM Monitoring for Catastrophic Forgetting in Edge Federated Continual Learning"
+    authors: "Farhan Abbas, Jiajun Wu, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2026
+  - title: "Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians"
+    authors: "Jiajun Wu, Swaleh Zaidi, B. Teitge, Henry Leung, Jiayu Zhou, Jessalyn Holodinsky, and **Steve Drew**"
+    venue: "IEEE AIoT"
+    year: 2025
+    url: "https://arxiv.org/html/2510.06263v1"
+  - title: "Small Language Models for Emergency Departments Decision Support: A Benchmark Study"
+    authors: "Zirui Wang, Jiajun Wu, B. Teitge, Jessalyn Holodinsky, and **Steve Drew**"
+    venue: "IEEE ATC"
+    year: 2025
+    url: "https://ieeexplore.ieee.org/abstract/document/11395121/"
+  - title: "A Survey on Task Scheduling in Carbon-aware Container Orchestration"
+    authors: "Jialin Yang, Zainab Saad, Jiajun Wu, Xiaoguang Niu, Henry Leung, and **Steve Drew**"
+    venue: "arXiv"
+    year: 2025
+    url: "https://arxiv.org/abs/2508.05949"
+  - title: "SPEAR: Soft Prompt Enhanced Anomaly Recognition for Time Series Data"
+    authors: "Leo Wei, Jiajun Wu, Jialin Yang, Henry Leung, and **Steve Drew**"
+    venue: "IEEE ATC"
+    year: 2025
+  - title: "HVAdam: A Full-Dimension Adaptive Optimizer"
+    authors: "Y. Zhang, S. Wu, Y. Xu, Jiajun Wu, S. Xu, **Steve Drew**, and Xiaoguang Niu"
+    venue: "AAAI"
+    year: 2025
+  - title: "Topology-aware Federated Learning in Edge Computing: A Comprehensive Survey"
+    authors: "Jiajun Wu, Fan Dong, Henry Leung, Zhuangdi Zhu, Jiayu Zhou, and **Steve Drew**"
+    venue: "ACM CSUR"
+    year: 2024
+    url: "https://dl.acm.org/doi/10.1145/3659205"
+  - title: "Enhancing Equitable Access to AI in Housing and Homelessness System of Care through Federated Learning"
+    authors: "Musa Taib, Jiajun Wu, **Steve Drew**, and Geoffrey Messier"
+    venue: "AAAI/ACM AIES"
+    year: 2024
+  - title: "FedLE: Federated Learning Client Selection with Lifespan Extension for Edge IoT Networks"
+    authors: "Jiajun Wu, **Steve Drew**, and Jiayu Zhou"
+    venue: "IEEE ICC"
+    year: 2023
+    url: "https://arxiv.org/abs/2302.07305"
+  - title: "Federated Blood Supply Chain Demand Forecasting: A Case Study"
+    authors: "Leo Wei, Na Li, Jiajun Wu, Jiayu Zhou, and **Steve Drew**"
+    venue: "FL4Data-Mining"
+    year: 2023
 title_fr: "Candidat au doctorat en génie électrique et logiciel, Université de Calgary"
 title_es: "Candidato a doctor en Ingeniería Eléctrica y de Software, Universidad de Calgary"
 title_pt: "Candidato ao doutorado em Engenharia Elétrica e de Software, Universidade de Calgary"
@@ -94,8 +118,8 @@ title_ar: "مرشّح لنيل الدكتوراه في الهندسة الكهر
 title_hi: "इलेक्ट्रिकल और सॉफ़्टवेयर इंजीनियरिंग में PhD उम्मीदवार, कैलगरी विश्वविद्यालय"
 title_ja: "カルガリー大学 電気・ソフトウェア工学科 博士候補者"
 achievements:
+  - "Part of the DENOS team that received a Best Paper Award at the 2025 IEEE International Conference on Autonomous and Trusted Computing in Calgary."
   - "Topology-aware Federated Learning in Edge Computing selected for the [ACM Showcase](https://www.growkudos.com/publications/10.1145%25252F3659205/reader)."
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Leo Wei and Yunkai Bao."
 ---
-
 Jiajun Wu is a PhD candidate at DENOS Lab working on federated learning and large language model applications. His survey Topology-aware Federated Learning in Edge Computing is published in ACM Computing Surveys and was selected for the ACM Showcase, and his work now extends to clinical decision support, where he leads the lab's patient chart summarization and small language model benchmarking for emergency departments.

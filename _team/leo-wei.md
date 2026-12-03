@@ -35,8 +35,12 @@ projects:
 publications:
   - title: "SPEAR: Soft Prompt Enhanced Anomaly Recognition for Time Series Data"
     authors: "Leo Wei, Jiajun Wu, Jialin Yang, Henry Leung, and **Steve Drew**"
-    venue: "IEEE SWC"
+    venue: "IEEE ATC"
     year: 2025
+  - title: "Federated Blood Supply Chain Demand Forecasting: A Case Study"
+    authors: "Leo Wei, Na Li, Jiajun Wu, Jiayu Zhou, and **Steve Drew**"
+    venue: "FL4Data-Mining"
+    year: 2023
 title_fr: "Étudiant à la maîtrise de 2023 à 2025, aujourd’hui responsable technique en IA chez <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a>"
 title_ja: "修士課程学生（2023–2025 年）、現在は <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a> AI テクニカルリード"
 title_es: "Estudiante de maestría, 2023-2025. Responsable técnico de IA en <a href=\"https://www.citizenrelations.com/en/\" target=\"_blank\" rel=\"noopener\">Citizen Relations</a>"
@@ -54,5 +58,4 @@ achievements:
   - "Part of the DENOS team that received a Best Paper Award at the 2025 IEEE International Conference on Autonomous and Trusted Computing in Calgary."
   - "Third place in data visualization at the CANIS Hackathon hosted by Schulich Ignite, with Yunkai Bao and Jiajun Wu."
 ---
-
 Leo Wei was a Master's student at DENOS Lab from 2023 to 2025, co-supervised by Dr. Na Li. His research on federated learning for supply chain demand forecasting brought privacy preserving machine learning to real forecasting problems. He is now AI Technical Lead at Citizen Relations, a public relations agency headquartered in Toronto with offices around the world.
