@@ -817,28 +817,6 @@ strong, b { font-weight: 600; }
 }
 .pub-links a:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
 
-/* Calendar ---------------------------------------------------------------- */
-.calendar-card {
-  margin: 0;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.6rem;
-  box-shadow: var(--shadow-sm);
-  max-width: 760px;
-}
-.calendar-image { width: 100%; height: auto; display: block; border-radius: var(--radius-sm); }
-.calendar-caption {
-  margin-top: 1.2rem;
-  font-family: var(--font-mono);
-  font-size: 1.1rem;
-  font-weight: 500;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: var(--muted-soft);
-  text-align: center;
-}
-
 /* Partnerships ------------------------------------------------------------ */
 .partner-grid {
   display: grid;

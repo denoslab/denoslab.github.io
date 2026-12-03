@@ -41,7 +41,6 @@ section_team: Ekip
 section_team_building: Ekip Etkinlikleri
 section_partnerships: İş Birlikleri
 section_publications: Seçme Yayınlar
-section_calendar: Takvim
 
 # About
 intro: >-
@@ -75,14 +74,11 @@ team_alumni: Mezunlar
 team_friends: Laboratuvarın Dostları
 meet_alumni: Mezunlarımızla tanışın →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: Araştırmalarımızı uygulamaya taşımak için farklı disiplinler ve kurumlarla iş birliği yapıyoruz.
 publications_lead: >-
   DENOS Lab’in son beş yılda federe öğrenme, uç bilişim, güvenilir yapay zeka ve sağlık bilişimi alanlarında yayımladığı çalışmalardan bir seçki. Eksiksiz ve güncel liste Google Scholar’da yer alıyor.
 publications_scholar: Tüm yayınları Google Scholar’da görüntüle
-calendar_lead: Kanada’da 2026 akademik yılının resmî tatilleri ve önemli tarihleri.
-calendar_alt: Kanada 2026 takvimi
-calendar_caption: Kanada · 2026
 
 # Footer
 footer_sub: Dağıtık Öğrenme ve Orkestrasyon

@@ -41,7 +41,6 @@ section_team: 团队
 section_team_building: 团队活动
 section_partnerships: 合作伙伴
 section_publications: 代表性论文
-section_calendar: 日历
 
 # About
 intro: >-
@@ -75,14 +74,11 @@ team_alumni: 校友
 team_friends: 朋友
 meet_alumni: 认识我们的校友 →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: 我们跨越学科与机构开展合作，推动研究成果走向实际应用。
 publications_lead: >-
   以下是 DENOS Lab 近五年在联邦学习、边缘计算、可信人工智能与健康信息学方向的代表性成果。完整且最新的论文列表请见 Google Scholar。
 publications_scholar: 在 Google Scholar 查看全部论文
-calendar_lead: 2026 学年加拿大法定节假日与重要日期。
-calendar_alt: 2026 年加拿大日历
-calendar_caption: 加拿大 · 2026
 
 # Footer
 footer_sub: 分布式学习与编排实验室

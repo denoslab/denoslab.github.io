@@ -41,7 +41,6 @@ section_team: Thành viên
 section_team_building: Gắn kết đội nhóm
 section_partnerships: Hợp tác
 section_publications: Công bố tiêu biểu
-section_calendar: Lịch
 
 # About
 intro: >-
@@ -75,14 +74,11 @@ team_alumni: Cựu thành viên
 team_friends: Bạn bè của phòng thí nghiệm
 meet_alumni: Gặp gỡ các cựu thành viên →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: Chúng tôi hợp tác liên ngành và liên cơ sở để đưa nghiên cứu vào thực tiễn.
 publications_lead: >-
   Những công trình tiêu biểu của DENOS Lab trong năm năm qua về học liên kết, điện toán biên, AI đáng tin cậy và tin học y tế. Danh sách đầy đủ và cập nhật nhất có trên Google Scholar.
 publications_scholar: Xem tất cả công bố trên Google Scholar
-calendar_lead: Các ngày lễ theo luật định và mốc thời gian quan trọng của năm học 2026 tại Canada.
-calendar_alt: Lịch Canada năm 2026
-calendar_caption: Canada · 2026
 
 # Footer
 footer_sub: Học phân tán và điều phối

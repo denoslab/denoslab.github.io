@@ -41,7 +41,6 @@ section_team: Equipe
 section_team_building: Integração da equipe
 section_partnerships: Parcerias
 section_publications: Publicações selecionadas
-section_calendar: Calendário
 
 # About
 intro: >-
@@ -75,14 +74,11 @@ team_alumni: Ex-membros
 team_friends: Amigos do laboratório
 meet_alumni: Conheça nossos ex-membros →
 
-# Partnerships, publications, calendar
+# Partnerships, publications
 partnerships_lead: Colaboramos com diferentes disciplinas e instituições para levar nossa pesquisa à prática.
 publications_lead: >-
   Trabalhos selecionados do DENOS Lab nos últimos cinco anos sobre aprendizado federado, computação de borda, IA confiável e informática em saúde. A lista completa e atualizada está no Google Scholar.
 publications_scholar: Ver todas as publicações no Google Scholar
-calendar_lead: Feriados oficiais e datas importantes do ano letivo de 2026 no Canadá.
-calendar_alt: Calendário de 2026 do Canadá
-calendar_caption: Canadá · 2026
 
 # Footer
 footer_sub: Aprendizado distribuído e orquestração
