@@ -13,6 +13,7 @@ hero_caption: O doutorando Jialin Yang, à esquerda, e Jiankun Wang, da Universi
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">Leia o preprint do D-RPC no arXiv</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">Veja o artigo na programação do NeurIPS 2026</a>
 </p>
 
 ATLANTA. [Jialin Yang](/pt/team/jialin-yang/), doutorando do DENOS Lab, apresentou neste mês o artigo do laboratório, [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139), no NeurIPS 2026, em Atlanta. O NeurIPS, a Conference on Neural Information Processing Systems, é um dos eventos mais concorridos da pesquisa em inteligência artificial. Yang ficou junto ao pôster com Jiankun Wang, da Universidade de Michigan, que divide com ele a primeira autoria, e os dois explicaram aos visitantes como um pequeno modelo de linguagem aprende a raciocinar melhor quando seu professor explica problemas semelhantes sempre da mesma maneira.

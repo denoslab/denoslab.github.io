@@ -13,6 +13,7 @@ hero_caption: "अटलांटा में NeurIPS 2026 में अपन�
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">arXiv पर D-RPC प्रीप्रिंट पढ़ें</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">NeurIPS 2026 कार्यक्रम में शोधपत्र देखें</a>
 </p>
 
 अटलांटा। DENOS Lab के PhD छात्र [Jialin Yang](/hi/team/jialin-yang/) ने इस महीने अटलांटा में NeurIPS 2026 में लैब का शोधपत्र [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139) प्रस्तुत किया। Conference on Neural Information Processing Systems यानी NeurIPS कृत्रिम बुद्धिमत्ता शोध के सबसे प्रतिस्पर्धी मंचों में से एक है। Yang पोस्टर पर मिशिगन विश्वविद्यालय के Jiankun Wang के साथ खड़े रहे, जो उनके साथ संयुक्त प्रथम लेखक हैं, और दोनों ने आगंतुकों को समझाया कि जब शिक्षक मॉडल मिलती-जुलती समस्याओं को हर बार एक ही तरीक़े से समझाता है, तो एक स्मॉल लैंग्वेज मॉडल बेहतर तर्क करना कैसे सीखता है।

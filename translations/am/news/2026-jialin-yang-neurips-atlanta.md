@@ -13,6 +13,7 @@ hero_caption: የዶክትሬት ተማሪ Jialin Yang፣ በግራ፣ እና �
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">የD-RPC ቅድመ ኅትመትን በarXiv ያንብቡ</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">ጽሑፉን በNeurIPS 2026 መርሐ ግብር ላይ ይመልከቱ</a>
 </p>
 
 አትላንታ። የDENOS Lab የዶክትሬት ተማሪ [Jialin Yang](/am/team/jialin-yang/) የቤተ ሙከራውን የምርምር ጽሑፍ [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139) በዚህ ወር በአትላንታ በተካሄደው NeurIPS 2026 አቅርቧል። NeurIPS ማለትም Conference on Neural Information Processing Systems በሰው ሰራሽ አስተውሎት ምርምር እጅግ ከፍተኛ ፉክክር ካለባቸው መድረኮች አንዱ ነው። Yang ቀዳሚ ጸሐፊነትን ከሚጋራው ከሚሺጋን ዩኒቨርሲቲው Jiankun Wang ጋር ፖስተሩ አጠገብ ቆሞ፣ ሁለቱም አንድ ትንሽ የቋንቋ ሞዴል አስተማሪው ተመሳሳይ ችግሮችን ሁልጊዜ በአንድ ዓይነት መንገድ ሲያብራራለት እንዴት በተሻለ ሁኔታ ማመዛዘን እንደሚማር ለጎብኚዎች አስረድተዋል።

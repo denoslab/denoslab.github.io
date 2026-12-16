@@ -13,6 +13,7 @@ hero_caption: Nghiên cứu sinh Jialin Yang, bên trái, và đồng tác giả
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">Đọc bản tiền ấn phẩm D-RPC trên arXiv</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">Xem bài báo trong chương trình NeurIPS 2026</a>
 </p>
 
 ATLANTA. Nghiên cứu sinh của DENOS Lab [Jialin Yang](/vi/team/jialin-yang/) đã trình bày bài báo của phòng thí nghiệm, [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139), tại NeurIPS 2026 ở Atlanta trong tháng này. NeurIPS, tức Conference on Neural Information Processing Systems, là một trong những diễn đàn cạnh tranh nhất của nghiên cứu trí tuệ nhân tạo. Yang đứng bên tấm poster cùng Jiankun Wang của Đại học Michigan, đồng tác giả chính của bài báo, và cả hai đã giải thích cho khách ghé thăm vì sao một mô hình ngôn ngữ nhỏ học suy luận tốt hơn khi người thầy của nó lần nào cũng giải thích các bài toán tương tự theo cùng một cách.
