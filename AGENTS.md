@@ -4,9 +4,10 @@
 - `index.html`: Site entry point.
 - `_config.yml`: Jekyll configuration (site, collections, plugins).
 - `_layouts/` and `_includes/`: HTML/Liquid templates and partials.
-- `_team/`: Team member Markdown files with front matter (collection).
+- `collections/`: The Jekyll collections (`_team/`, `_blog/`, `_projects/`, `_team_building/`), Markdown files with front matter.
+- `pages/`: English standalone pages (hubs, news stories), each with an explicit `permalink`.
 - `translations/<code>/`: Everything one language owns, laid out like its URLs. See the Languages section of `CLAUDE.md`.
-- `images/`, `css/`, `js/`: Static assets.
+- `images/` and `assets/` (`css/`, `js/`, `fonts/`): Static assets.
 - `_site/`: Generated output. Do not edit by hand.
 
 ## Build, Test, and Development Commands
@@ -21,7 +22,7 @@
 - Filenames: kebab-case (e.g., `team-member.html`, `jiayu-zhou.md`).
 - Liquid: Keep logic in layouts/includes; keep pages mostly declarative.
 - Assets: Place images under `images/` and reference with absolute paths (e.g., `/images/...`).
-- Team entries: `_team/*.md` with front matter:
+- Team entries: `collections/_team/*.md` with front matter:
   ```yaml
   ---
   layout: team-member
