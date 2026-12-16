@@ -13,6 +13,7 @@ hero_caption: "بائیں جانب پی ایچ ڈی کے طالب علم Jialin 
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">arXiv پر D-RPC کا پری پرنٹ پڑھیں</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">NeurIPS 2026 کے پروگرام میں مقالہ دیکھیں</a>
 </p>
 
 اٹلانٹا۔ DENOS Lab کے پی ایچ ڈی کے طالب علم [Jialin Yang](/ur/team/jialin-yang/) نے اس ماہ اٹلانٹا میں NeurIPS 2026 میں لیب کا مقالہ [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139) پیش کیا۔ NeurIPS، یعنی Conference on Neural Information Processing Systems، مصنوعی ذہانت کی تحقیق کے سب سے زیادہ مسابقتی فورمز میں شمار ہوتی ہے۔ Yang پوسٹر پر یونیورسٹی آف مشی گن کے Jiankun Wang کے ساتھ کھڑے رہے، جو ان کے ساتھ مشترکہ طور پر مصنف اول ہیں، اور دونوں نے آنے والوں کو سمجھایا کہ ایک اسمال لینگویج ماڈل استدلال اس وقت بہتر سیکھتا ہے جب اس کا استاد ملتے جلتے مسائل کی وضاحت ہر بار ایک ہی انداز میں کرے۔

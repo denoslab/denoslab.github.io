@@ -13,6 +13,7 @@ hero_caption: 左為博士研究生 Jialin Yang，右為並列第一作者、密
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">在 arXiv 閱讀 D-RPC 預印本</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">在 NeurIPS 2026 會議日程中查看論文</a>
 </p>
 
 亞特蘭大訊。DENOS Lab 博士研究生 [Jialin Yang](/zh-hk/team/jialin-yang/) 本月在亞特蘭大舉行的 NeurIPS 2026 上展示了實驗室的論文 [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139)。NeurIPS 即神經資訊處理系統大會，是人工智能研究領域競爭最激烈的會議之一。Yang 與並列第一作者、密歇根大學的 Jiankun Wang 一同站在海報前，向來訪者講解當教師模型每次都用同樣的方式講解相似的問題時，小型語言模型如何學會更好地推理。

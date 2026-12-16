@@ -13,6 +13,7 @@ hero_caption: "طالب الدكتوراه Jialin Yang، إلى اليسار، �
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">اقرأ النسخة الأولية من D-RPC على arXiv</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">اطّلع على الورقة في برنامج NeurIPS 2026</a>
 </p>
 
 أتلانتا. عرض [Jialin Yang](/ar/team/jialin-yang/)، طالب الدكتوراه في DENOS Lab، ورقة المختبر [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139) في NeurIPS 2026 في أتلانتا هذا الشهر. وNeurIPS، مؤتمر أنظمة معالجة المعلومات العصبية، هو أحد أشد محافل أبحاث الذكاء الاصطناعي تنافسية. ووقف Yang عند الملصق مع Jiankun Wang من جامعة ميشيغان، الذي يتقاسم معه صفة المؤلف الأول، وشرح الاثنان للزوار كيف يتعلم نموذج لغوي صغير الاستدلال على نحو أفضل حين يشرح له معلّمه المسائل المتشابهة بالطريقة نفسها في كل مرة.

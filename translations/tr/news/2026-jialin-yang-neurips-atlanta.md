@@ -13,6 +13,7 @@ hero_caption: Solda doktora öğrencisi Jialin Yang ve ilk yazarlığı paylaşt
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">D-RPC ön baskısını arXiv’de okuyun</a>
+  <a class="btn btn--ghost" href="https://neurips.cc/virtual/2026/poster/152271" target="_blank" rel="noopener">Makaleyi NeurIPS 2026 programında görüntüleyin</a>
 </p>
 
 ATLANTA. DENOS Lab doktora öğrencisi [Jialin Yang](/tr/team/jialin-yang/), laboratuvarın [*Structural Rationale Distillation via Reasoning Space Compression*](https://arxiv.org/abs/2605.07139) başlıklı bildirisini bu ay Atlanta’da düzenlenen NeurIPS 2026’da sundu. NeurIPS, yani Conference on Neural Information Processing Systems, yapay zeka araştırmalarının en rekabetçi platformlarından biri. Yang, ilk yazarlığı paylaştığı Michigan Üniversitesi’nden Jiankun Wang ile birlikte posterin başında durdu ve ikisi ziyaretçilere, küçük bir dil modelinin, öğretmeni benzer problemleri her seferinde aynı biçimde açıkladığında akıl yürütmeyi nasıl daha iyi öğrendiğini anlattı.
