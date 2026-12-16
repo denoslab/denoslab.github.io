@@ -7,9 +7,10 @@ permalink: /ur/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: "9 دسمبر 2026"
 description: "DENOS Lab کے پی ایچ ڈی کے طالب علم Jialin Yang نے اٹلانٹا میں NeurIPS 2026 میں مقالہ Structural Rationale Distillation via Reasoning Space Compression پیش کیا، اور ان کے ساتھ یونیورسٹی آف مشی گن کے Jiankun Wang تھے جو مشترکہ طور پر مصنف اول ہیں۔"
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: "Jialin Yang اور Jiankun Wang، NeurIPS کے پوسٹر ہال میں بورڈ A410 پر لگے اپنے تحقیقی پوسٹر Structural Rationale Distillation via Reasoning Space Compression کے دونوں جانب کھڑے ہیں"
-hero_caption: "بائیں جانب پی ایچ ڈی کے طالب علم Jialin Yang اور یونیورسٹی آف مشی گن کے مشترکہ مصنف اول Jiankun Wang، اٹلانٹا میں NeurIPS 2026 میں اپنے پوسٹر کے ساتھ۔"
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang اپنا NeurIPS بیج پہنے D-RPC پوسٹر کے پاس کھڑے ہیں، پیچھے پوسٹر کا پائپ لائن خاکہ اور نتائج کے جدول نظر آ رہے ہیں"
+hero_caption: "Jialin Yang، D-RPC پوسٹر کے پاس۔"
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">arXiv پر D-RPC کا پری پرنٹ پڑھیں</a>
@@ -20,7 +21,7 @@ hero_caption: "بائیں جانب پی ایچ ڈی کے طالب علم Jialin 
 
 یہ مقالہ، جو [ستمبر میں مرکزی کانفرنس کے لیے منظور ہوا تھا](/ur/news/2026-neurips-d-rpc/)، اس بات کا جائزہ لیتا ہے کہ لارج لینگویج ماڈلز (LLMs) کو مختصر ماڈلز میں کیسے ڈسٹل کیا جاتا ہے۔ ایک چھوٹے طالب علم ماڈل کو عموماً ان ہزاروں حل شدہ جوابات پر تربیت دی جاتی ہے جو ایک بڑے استاد ماڈل نے لکھے ہوتے ہیں، اور استاد شاذ ہی دو ملتے جلتے مسائل ایک ہی طریقے سے حل کرتا ہے۔ ٹیم کا طریقہ Distillation through Reasoning Path Compression، جسے مختصراً D-RPC کہا جاتا ہے، طالب علم کی تربیت سے پہلے استاد کے استدلالی ڈھانچوں کو دوبارہ قابل استعمال ریزننگ پاتھس کے ایک مختصر بینک میں سمو دیتا ہے۔ ہر نئے سوال کے لیے استاد ایک موزوں پاتھ نکالتا ہے اور اسی کی پیروی کرتا ہے، چنانچہ ملتے جلتے مسائل کی وضاحتیں ملتی جلتی ہو جاتی ہیں اور طالب علم ایسی حکمت عملیاں سیکھتا ہے جو دوبارہ کام آ سکیں۔
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang اپنا NeurIPS بیج پہنے D-RPC پوسٹر کے پاس کھڑے ہیں، پیچھے پوسٹر کا پائپ لائن خاکہ اور نتائج کے جدول نظر آ رہے ہیں" caption="Jialin Yang، D-RPC پوسٹر کے پاس۔" class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang اور Jiankun Wang، NeurIPS کے پوسٹر ہال میں بورڈ A410 پر لگے اپنے تحقیقی پوسٹر Structural Rationale Distillation via Reasoning Space Compression کے دونوں جانب کھڑے ہیں" caption="بائیں جانب پی ایچ ڈی کے طالب علم Jialin Yang اور یونیورسٹی آف مشی گن کے مشترکہ مصنف اول Jiankun Wang، اٹلانٹا میں NeurIPS 2026 میں اپنے پوسٹر کے ساتھ۔" %}
 
 پوسٹر پر نمایاں نتائج درج تھے۔ Meta کے Llama 3.1 8B Instruct کو طالب علم بنا کر D-RPC نے ریاضی اور عام فہم استدلال کے پانچ بینچ مارکس پر اوسطاً 73.75 فیصد درستی حاصل کی، جبکہ معیاری چین آف تھاٹ ڈسٹلیشن کا اوسط 70.16 فیصد تھا۔ کہیں چھوٹے Qwen 3 1.7B کے ساتھ اس نے مقابلے کی سطح کے MATH بینچ مارک پر درستی کو 49.21 فیصد سے بڑھا کر 59.72 فیصد تک پہنچا دیا۔ درمیانے سائز کا بینک سب سے بہتر رہا، جیسا کہ مقالے کا PAC-Bayes تجزیہ پیش گوئی کرتا ہے۔
 

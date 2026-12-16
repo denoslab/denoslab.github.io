@@ -7,9 +7,10 @@ permalink: /es/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: 9 dic 2026
 description: Jialin Yang, estudiante de doctorado de DENOS Lab, presentó Structural Rationale Distillation via Reasoning Space Compression en NeurIPS 2026 en Atlanta, junto con Jiankun Wang, de la Universidad de Míchigan, con quien comparte la primera autoría.
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: Jialin Yang y Jiankun Wang de pie a ambos lados de su póster de investigación, Structural Rationale Distillation via Reasoning Space Compression, en el panel A410 de la sala de pósteres de NeurIPS
-hero_caption: El estudiante de doctorado Jialin Yang, a la izquierda, y Jiankun Wang, de la Universidad de Míchigan, con quien comparte la primera autoría, junto a su póster en NeurIPS 2026 en Atlanta.
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang con su acreditación de NeurIPS, de pie junto al póster de D-RPC, con el diagrama del proceso y las tablas de resultados detrás"
+hero_caption: "Jialin Yang junto al póster de D-RPC."
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">Leer el preprint de D-RPC en arXiv</a>
@@ -20,7 +21,7 @@ ATLANTA. [Jialin Yang](/es/team/jialin-yang/), estudiante de doctorado de DENOS 
 
 El artículo, [aceptado en la conferencia principal en septiembre](/es/news/2026-neurips-d-rpc/), estudia cómo se destilan los grandes modelos de lenguaje (LLM) en modelos compactos. Un modelo estudiante pequeño suele entrenarse con miles de soluciones desarrolladas escritas por un gran modelo maestro, y el maestro rara vez resuelve dos problemas similares de la misma manera. El método del equipo, Distillation through Reasoning Path Compression o D-RPC, comprime las estructuras de razonamiento del maestro en un banco compacto de trayectorias de razonamiento reutilizables antes de entrenar al estudiante. Para cada pregunta nueva, el maestro recupera una trayectoria adecuada y la sigue, de modo que los problemas similares reciben explicaciones similares y el estudiante aprende estrategias reutilizables.
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang con su acreditación de NeurIPS, de pie junto al póster de D-RPC, con el diagrama del proceso y las tablas de resultados detrás" caption="Jialin Yang junto al póster de D-RPC." class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang y Jiankun Wang de pie a ambos lados de su póster de investigación, Structural Rationale Distillation via Reasoning Space Compression, en el panel A410 de la sala de pósteres de NeurIPS" caption="El estudiante de doctorado Jialin Yang, a la izquierda, y Jiankun Wang, de la Universidad de Míchigan, con quien comparte la primera autoría, junto a su póster en NeurIPS 2026 en Atlanta." %}
 
 El póster recogía los resultados principales. Con Llama 3.1 8B Instruct de Meta como estudiante, D-RPC alcanzó una media del 73,75 % en cinco bancos de pruebas de razonamiento matemático y de sentido común, frente al 70,16 % de la destilación estándar por cadena de pensamiento. Con el mucho más pequeño Qwen 3 1.7B, elevó la precisión en MATH, un banco de pruebas de nivel de competición, al 59,72 % desde el 49,21 %. Un banco de tamaño intermedio dio los mejores resultados, tal como predice el análisis PAC-Bayes del artículo.
 

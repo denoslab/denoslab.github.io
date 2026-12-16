@@ -7,9 +7,10 @@ permalink: /vi/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: 9 tháng 12, 2026
 description: Nghiên cứu sinh của DENOS Lab Jialin Yang đã trình bày Structural Rationale Distillation via Reasoning Space Compression tại NeurIPS 2026 ở Atlanta, cùng đồng tác giả chính Jiankun Wang của Đại học Michigan.
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: Jialin Yang và Jiankun Wang đứng hai bên tấm poster nghiên cứu Structural Rationale Distillation via Reasoning Space Compression trên bảng A410 trong khu trưng bày poster của NeurIPS
-hero_caption: Nghiên cứu sinh Jialin Yang, bên trái, và đồng tác giả chính Jiankun Wang của Đại học Michigan bên tấm poster tại NeurIPS 2026 ở Atlanta.
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang đeo thẻ NeurIPS, đứng cạnh tấm poster D-RPC, phía sau là sơ đồ quy trình và các bảng kết quả"
+hero_caption: "Jialin Yang bên tấm poster D-RPC."
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">Đọc bản tiền ấn phẩm D-RPC trên arXiv</a>
@@ -20,7 +21,7 @@ ATLANTA. Nghiên cứu sinh của DENOS Lab [Jialin Yang](/vi/team/jialin-yang/)
 
 Bài báo, [được chấp nhận tại hội nghị chính vào tháng 9](/vi/news/2026-neurips-d-rpc/), xem xét cách các mô hình ngôn ngữ lớn (LLM) được chưng cất thành những mô hình gọn nhẹ. Một mô hình học trò nhỏ thường được huấn luyện trên hàng nghìn lời giải chi tiết do một mô hình thầy lớn viết ra, và mô hình thầy hiếm khi giải hai bài toán tương tự theo cùng một cách. Phương pháp của nhóm, Distillation through Reasoning Path Compression hay D-RPC, nén các cấu trúc suy luận của mô hình thầy thành một ngân hàng gọn gồm những lộ trình suy luận có thể tái sử dụng trước khi mô hình học trò được huấn luyện. Với mỗi câu hỏi mới, mô hình thầy truy xuất một lộ trình phù hợp và đi theo nó, nên các bài toán tương tự nhận được những lời giải thích tương tự và mô hình học trò học được những chiến lược có thể dùng lại.
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang đeo thẻ NeurIPS, đứng cạnh tấm poster D-RPC, phía sau là sơ đồ quy trình và các bảng kết quả" caption="Jialin Yang bên tấm poster D-RPC." class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang và Jiankun Wang đứng hai bên tấm poster nghiên cứu Structural Rationale Distillation via Reasoning Space Compression trên bảng A410 trong khu trưng bày poster của NeurIPS" caption="Nghiên cứu sinh Jialin Yang, bên trái, và đồng tác giả chính Jiankun Wang của Đại học Michigan bên tấm poster tại NeurIPS 2026 ở Atlanta." %}
 
 Tấm poster nêu những kết quả nổi bật nhất. Với Llama 3.1 8B Instruct của Meta làm mô hình học trò, D-RPC đạt trung bình 73,75 phần trăm trên năm bộ đánh giá về suy luận toán học và suy luận thường thức, so với 70,16 phần trăm của phương pháp chưng cất chain-of-thought tiêu chuẩn. Với Qwen 3 1.7B nhỏ hơn nhiều, phương pháp nâng độ chính xác trên bộ đánh giá MATH ở cấp độ thi đấu lên 59,72 phần trăm từ mức 49,21 phần trăm. Một ngân hàng cỡ trung bình cho kết quả tốt nhất, đúng như phân tích PAC-Bayes của bài báo dự đoán.
 

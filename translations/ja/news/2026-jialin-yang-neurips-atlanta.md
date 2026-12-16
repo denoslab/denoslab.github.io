@@ -7,9 +7,10 @@ permalink: /ja/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: 2026年12月9日
 description: "DENOS Lab の博士課程学生 Jialin Yang は、筆頭著者を分け合うミシガン大学の Jiankun Wang とともに、アトランタで開かれた NeurIPS 2026 で Structural Rationale Distillation via Reasoning Space Compression を発表しました。"
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: "NeurIPS のポスター会場で、ボード A410 に掲示された研究ポスター Structural Rationale Distillation via Reasoning Space Compression の両脇に立つ Jialin Yang と Jiankun Wang"
-hero_caption: "左は博士課程学生 Jialin Yang、右は筆頭著者を分け合うミシガン大学の Jiankun Wang。アトランタの NeurIPS 2026 でポスターとともに。"
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "NeurIPS の参加証を首に下げ、パイプライン図と結果の表が載った D-RPC のポスターの横に立つ Jialin Yang"
+hero_caption: "D-RPC のポスターの横に立つ Jialin Yang。"
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">arXiv で D-RPC のプレプリントを読む</a>
@@ -20,7 +21,7 @@ hero_caption: "左は博士課程学生 Jialin Yang、右は筆頭著者を分�
 
 [9 月に本会議に採録された](/ja/news/2026-neurips-d-rpc/)この論文は、大規模言語モデル（LLM）をコンパクトなモデルへ蒸留する方法を扱っています。小さな生徒モデルは通常、大きな教師モデルが書いた何千もの解答例で学習しますが、教師が似た 2 つの問題を同じやり方で解くことはめったにありません。チームの手法である Distillation through Reasoning Path Compression、略して D-RPC は、生徒を学習させる前に、教師の推論構造を再利用可能な推論パスからなるコンパクトなバンクへと圧縮します。新しい問題ごとに教師は適したパスを取り出してそれに沿って解くため、似た問題には似た説明が与えられ、生徒は再利用できる戦略を学びます。
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="NeurIPS の参加証を首に下げ、パイプライン図と結果の表が載った D-RPC のポスターの横に立つ Jialin Yang" caption="D-RPC のポスターの横に立つ Jialin Yang。" class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="NeurIPS のポスター会場で、ボード A410 に掲示された研究ポスター Structural Rationale Distillation via Reasoning Space Compression の両脇に立つ Jialin Yang と Jiankun Wang" caption="左は博士課程学生 Jialin Yang、右は筆頭著者を分け合うミシガン大学の Jiankun Wang。アトランタの NeurIPS 2026 でポスターとともに。" %}
 
 ポスターには主要な結果が示されました。Meta の Llama 3.1 8B Instruct を生徒とした場合、D-RPC は数学と常識推論に関する 5 つのベンチマークで平均 73.75% を記録し、標準的な思考連鎖蒸留の 70.16% を上回りました。はるかに小さな Qwen 3 1.7B では、競技レベルの MATH ベンチマークの精度を 49.21% から 59.72% へ引き上げました。バンクは中間的な大きさのときに最もよく機能し、これは論文の PAC-Bayes 解析の予測どおりです。
 

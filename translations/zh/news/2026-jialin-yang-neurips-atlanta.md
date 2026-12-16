@@ -7,9 +7,10 @@ permalink: /zh/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: 2026年12月9日
 description: DENOS Lab 博士研究生 Jialin Yang 与并列第一作者、密歇根大学的 Jiankun Wang 一同在亚特兰大举行的 NeurIPS 2026 上展示了论文 Structural Rationale Distillation via Reasoning Space Compression。
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: Jialin Yang 与 Jiankun Wang 分立于 NeurIPS 海报展厅 A410 号展板两侧，展板上是他们的研究海报 Structural Rationale Distillation via Reasoning Space Compression
-hero_caption: 左为博士研究生 Jialin Yang，右为并列第一作者、密歇根大学的 Jiankun Wang，两人在亚特兰大 NeurIPS 2026 的海报前合影。
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang 佩戴 NeurIPS 参会证站在 D-RPC 海报旁，身后是海报上的流程图与结果表格"
+hero_caption: "Jialin Yang 在 D-RPC 海报旁。"
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">在 arXiv 阅读 D-RPC 预印本</a>
@@ -20,7 +21,7 @@ hero_caption: 左为博士研究生 Jialin Yang，右为并列第一作者、密
 
 这篇论文已于 [9 月被主会录用](/zh/news/2026-neurips-d-rpc/)，研究的是如何将大语言模型（LLM）蒸馏为紧凑的小模型。小型学生模型通常用大型教师模型写出的数千份解题过程来训练，而教师模型很少用同一种方法解决两道相似的题目。团队提出的方法是基于推理路径压缩的蒸馏方法，简称 D-RPC，它在训练学生模型之前，先把教师模型的推理结构压缩成一个紧凑的、可复用的推理路径库。对于每一道新题，教师模型检索出一条合适的路径并沿着它作答，于是相似的问题得到相似的讲解，学生模型学到的是可以反复使用的策略。
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang 佩戴 NeurIPS 参会证站在 D-RPC 海报旁，身后是海报上的流程图与结果表格" caption="Jialin Yang 在 D-RPC 海报旁。" class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang 与 Jiankun Wang 分立于 NeurIPS 海报展厅 A410 号展板两侧，展板上是他们的研究海报 Structural Rationale Distillation via Reasoning Space Compression" caption="左为博士研究生 Jialin Yang，右为并列第一作者、密歇根大学的 Jiankun Wang，两人在亚特兰大 NeurIPS 2026 的海报前合影。" %}
 
 海报上列出了最主要的结果。以 Meta 的 Llama 3.1 8B Instruct 为学生模型时，D-RPC 在五个数学与常识推理基准测试上的平均准确率达到 73.75%，而标准思维链蒸馏为 70.16%。以规模小得多的 Qwen 3 1.7B 为学生模型时，它将竞赛级 MATH 基准上的准确率从 49.21% 提升到 59.72%。中等规模的路径库效果最好，这与论文中 PAC-Bayes 分析的预测一致。
 

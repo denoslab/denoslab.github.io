@@ -7,9 +7,10 @@ permalink: /fa/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: "9 دسامبر 2026"
 description: "Jialin Yang، دانشجوی دکتری DENOS Lab، مقاله Structural Rationale Distillation via Reasoning Space Compression را همراه با Jiankun Wang از دانشگاه میشیگان، نویسنده اول مشترک، در NeurIPS 2026 در آتلانتا ارائه کرد."
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: "Jialin Yang و Jiankun Wang که در دو سوی پوستر پژوهشی خود با عنوان Structural Rationale Distillation via Reasoning Space Compression روی تابلوی A410 در تالار پوسترهای NeurIPS ایستاده‌اند"
-hero_caption: "دانشجوی دکتری Jialin Yang، سمت چپ، و نویسنده اول مشترک Jiankun Wang از دانشگاه میشیگان در کنار پوسترشان در NeurIPS 2026 در آتلانتا."
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang با نشان NeurIPS بر گردن که کنار پوستر D-RPC ایستاده است و نمودار مراحل روش و جدول‌های نتایج پشت سر او دیده می‌شود"
+hero_caption: "Jialin Yang در کنار پوستر D-RPC."
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">پیش‌چاپ D-RPC را در arXiv بخوانید</a>
@@ -20,7 +21,7 @@ hero_caption: "دانشجوی دکتری Jialin Yang، سمت چپ، و نویس
 
 این مقاله که [در سپتامبر در کنفرانس اصلی پذیرفته شد](/fa/news/2026-neurips-d-rpc/) به شیوه تقطیر مدل‌های زبانی بزرگ (LLM) در مدل‌های فشرده می‌پردازد. یک مدل دانش‌آموز کوچک معمولاً روی هزاران راه‌حل گام‌به‌گام که یک معلم بزرگ نوشته است آموزش می‌بیند و معلم به‌ندرت دو مسئله مشابه را به یک شیوه حل می‌کند. روش این تیم، Distillation through Reasoning Path Compression یا D-RPC، پیش از آموزش دانش‌آموز ساختارهای استدلال معلم را در بانکی فشرده از مسیرهای استدلال قابل استفاده مجدد فشرده می‌کند. برای هر پرسش تازه، معلم مسیری مناسب را بازیابی و دنبال می‌کند. بدین‌سان مسئله‌های مشابه توضیح‌های مشابه می‌گیرند و دانش‌آموز راهبردهایی می‌آموزد که بتواند دوباره به کار ببرد.
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang با نشان NeurIPS بر گردن که کنار پوستر D-RPC ایستاده است و نمودار مراحل روش و جدول‌های نتایج پشت سر او دیده می‌شود" caption="Jialin Yang در کنار پوستر D-RPC." class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang و Jiankun Wang که در دو سوی پوستر پژوهشی خود با عنوان Structural Rationale Distillation via Reasoning Space Compression روی تابلوی A410 در تالار پوسترهای NeurIPS ایستاده‌اند" caption="دانشجوی دکتری Jialin Yang، سمت چپ، و نویسنده اول مشترک Jiankun Wang از دانشگاه میشیگان در کنار پوسترشان در NeurIPS 2026 در آتلانتا." %}
 
 پوستر نتایج اصلی را نشان می‌داد. با Llama 3.1 8B Instruct از Meta در نقش دانش‌آموز، میانگین D-RPC در پنج محک استدلال ریاضی و عقل سلیم 73.75 درصد بود، در برابر 70.16 درصد برای تقطیر استاندارد زنجیره تفکر. با Qwen 3 1.7B بسیار کوچک‌تر، این روش دقت را در محک MATH که در سطح مسابقات است از 49.21 درصد به 59.72 درصد رساند. بانکی با اندازه میانه بهترین عملکرد را داشت، همان‌گونه که تحلیل PAC-Bayes مقاله پیش‌بینی می‌کند.
 

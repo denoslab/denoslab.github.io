@@ -7,9 +7,10 @@ permalink: /am/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: ዲሴምበር 9፣ 2026
 description: የDENOS Lab የዶክትሬት ተማሪ Jialin Yang፣ Structural Rationale Distillation via Reasoning Space Compression የተሰኘውን የምርምር ጽሑፍ ቀዳሚ ጸሐፊነትን ከሚጋራው ከሚሺጋን ዩኒቨርሲቲው Jiankun Wang ጋር በመሆን በአትላንታ በተካሄደው NeurIPS 2026 አቅርቧል።
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: Jialin Yang እና Jiankun Wang በNeurIPS የፖስተር አዳራሽ በA410 ሰሌዳ ላይ ከተሰቀለው Structural Rationale Distillation via Reasoning Space Compression ከተሰኘው የምርምር ፖስተራቸው ግራና ቀኝ ቆመው
-hero_caption: የዶክትሬት ተማሪ Jialin Yang፣ በግራ፣ እና ቀዳሚ ጸሐፊነትን የሚጋራው የሚሺጋን ዩኒቨርሲቲው Jiankun Wang በአትላንታ በተካሄደው NeurIPS 2026 ከፖስተራቸው ጋር።
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang የNeurIPS ባጁን አድርጎ ከD-RPC ፖስተር አጠገብ ቆሞ፣ ከኋላው የፖስተሩ የሥራ ሂደት ሥዕላዊ መግለጫ እና የውጤት ሠንጠረዦች ይታያሉ"
+hero_caption: "Jialin Yang ከD-RPC ፖስተር አጠገብ።"
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">የD-RPC ቅድመ ኅትመትን በarXiv ያንብቡ</a>
@@ -20,7 +21,7 @@ hero_caption: የዶክትሬት ተማሪ Jialin Yang፣ በግራ፣ እና �
 
 [በሴፕቴምበር በዋናው ኮንፈረንስ ተቀባይነት ያገኘው](/am/news/2026-neurips-d-rpc/) ጽሑፍ ትልልቅ የቋንቋ ሞዴሎች (LLMs) ወደ አነስተኛ ሞዴሎች እንዴት distill እንደሚደረጉ ይመለከታል። አንድ ትንሽ ተማሪ ሞዴል አብዛኛውን ጊዜ ትልቅ አስተማሪ ሞዴል በጻፋቸው በሺዎች በሚቆጠሩ ደረጃ በደረጃ የተሠሩ መፍትሔዎች ላይ ይሠለጥናል፣ አስተማሪው ደግሞ ሁለት ተመሳሳይ ችግሮችን በአንድ ዓይነት መንገድ የሚፈታው አልፎ አልፎ ብቻ ነው። የቡድኑ ዘዴ Distillation through Reasoning Path Compression ወይም D-RPC ተማሪው ሞዴል ከመሠልጠኑ በፊት የአስተማሪውን የማመዛዘን አወቃቀሮች መልሰው ጥቅም ላይ ሊውሉ ወደሚችሉ የማመዛዘን መንገዶች አጭር ክምችት ይጨምቃቸዋል። ለእያንዳንዱ አዲስ ጥያቄ አስተማሪው የሚስማማ መንገድ ከክምችቱ አውጥቶ ይከተለዋል፣ በዚህም ተመሳሳይ ችግሮች ተመሳሳይ ማብራሪያ ያገኛሉ፣ ተማሪውም መልሶ ሊጠቀምባቸው የሚችላቸውን ስልቶች ይማራል።
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang የNeurIPS ባጁን አድርጎ ከD-RPC ፖስተር አጠገብ ቆሞ፣ ከኋላው የፖስተሩ የሥራ ሂደት ሥዕላዊ መግለጫ እና የውጤት ሠንጠረዦች ይታያሉ" caption="Jialin Yang ከD-RPC ፖስተር አጠገብ።" class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang እና Jiankun Wang በNeurIPS የፖስተር አዳራሽ በA410 ሰሌዳ ላይ ከተሰቀለው Structural Rationale Distillation via Reasoning Space Compression ከተሰኘው የምርምር ፖስተራቸው ግራና ቀኝ ቆመው" caption="የዶክትሬት ተማሪ Jialin Yang፣ በግራ፣ እና ቀዳሚ ጸሐፊነትን የሚጋራው የሚሺጋን ዩኒቨርሲቲው Jiankun Wang በአትላንታ በተካሄደው NeurIPS 2026 ከፖስተራቸው ጋር።" %}
 
 ፖስተሩ ዋና ዋና ውጤቶቹን አቅርቧል። የMeta Llama 3.1 8B Instruct ተማሪ ሞዴል ሆኖ ሲያገለግል D-RPC በአምስት የሒሳብ እና የተለመደ ዕውቀት ማመዛዘን benchmarks ላይ በአማካይ 73.75 በመቶ አስመዝግቧል፣ መደበኛው chain-of-thought distillation 70.16 በመቶ ነበር። እጅግ በሚያንሰው Qwen 3 1.7B ደግሞ በውድድር ደረጃ ባለው MATH benchmark ላይ ትክክለኛነትን ከ49.21 በመቶ ወደ 59.72 በመቶ ከፍ አድርጓል። የጽሑፉ PAC-Bayes ትንተና እንደሚተነብየው መካከለኛ መጠን ያለው ክምችት ምርጡን ውጤት አስገኝቷል።
 
