@@ -4,22 +4,23 @@
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
 - url: /news/2026-jialin-yang-neurips-atlanta/
-  image: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-  alt: Jialin Yang and Jiankun Wang standing on either side of their D-RPC poster at NeurIPS 2026 in Atlanta
-  alt_fr: "Jialin Yang et Jiankun Wang debout de part et d’autre de leur affiche D-RPC à NeurIPS 2026 à Atlanta"
-  alt_zh: "Jialin Yang 与 Jiankun Wang 在亚特兰大 NeurIPS 2026 上分立于 D-RPC 海报两侧"
-  alt_zh-hk: "Jialin Yang 與 Jiankun Wang 在亞特蘭大 NeurIPS 2026 上分立於 D-RPC 海報兩側"
-  alt_ar: "Jialin Yang وJiankun Wang يقفان على جانبي ملصق D-RPC في NeurIPS 2026 في أتلانتا"
-  alt_hi: "अटलांटा में NeurIPS 2026 में अपने D-RPC पोस्टर के दोनों ओर खड़े Jialin Yang और Jiankun Wang"
-  alt_ja: "アトランタの NeurIPS 2026 で D-RPC のポスターの両脇に立つ Jialin Yang と Jiankun Wang"
-  alt_ko: "애틀랜타 NeurIPS 2026에서 D-RPC 포스터 양옆에 서 있는 Jialin Yang과 Jiankun Wang"
-  alt_es: "Jialin Yang y Jiankun Wang de pie a ambos lados de su póster de D-RPC en NeurIPS 2026 en Atlanta"
-  alt_pt: "Jialin Yang e Jiankun Wang em pé, um de cada lado de seu pôster do D-RPC no NeurIPS 2026 em Atlanta"
-  alt_tr: "Jialin Yang ve Jiankun Wang, Atlanta’daki NeurIPS 2026’da D-RPC posterlerinin iki yanında duruyor"
-  alt_vi: "Jialin Yang và Jiankun Wang đứng hai bên tấm poster D-RPC tại NeurIPS 2026 ở Atlanta"
-  alt_fa: "Jialin Yang و Jiankun Wang که در دو سوی پوستر D-RPC در NeurIPS 2026 در آتلانتا ایستاده‌اند"
-  alt_ur: "Jialin Yang اور Jiankun Wang اٹلانٹا میں NeurIPS 2026 میں اپنے D-RPC پوسٹر کے دونوں جانب کھڑے ہیں"
-  alt_am: "Jialin Yang እና Jiankun Wang በአትላንታ በተካሄደው NeurIPS 2026 ከD-RPC ፖስተራቸው ግራና ቀኝ ቆመው"
+  image: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+  image_class: news-feature-img--upper
+  alt: Jialin Yang wearing his NeurIPS badge and standing beside the D-RPC poster, with its pipeline diagram and results tables behind him
+  alt_fr: "Jialin Yang portant son badge NeurIPS, debout à côté de l’affiche D-RPC, avec derrière lui le schéma du pipeline et les tableaux de résultats"
+  alt_zh: "Jialin Yang 佩戴 NeurIPS 参会证站在 D-RPC 海报旁，身后是海报上的流程图与结果表格"
+  alt_zh-hk: "Jialin Yang 佩戴 NeurIPS 參會證站在 D-RPC 海報旁，身後是海報上的流程圖與結果表格"
+  alt_ar: "Jialin Yang يضع شارة NeurIPS ويقف بجانب ملصق D-RPC، ومن خلفه مخطط مراحل الطريقة وجداول النتائج"
+  alt_hi: "अपना NeurIPS बैज पहने D-RPC पोस्टर के पास खड़े Jialin Yang, जिनके पीछे पोस्टर का पाइपलाइन आरेख और परिणाम तालिकाएँ दिख रही हैं"
+  alt_ja: "NeurIPS の参加証を首に下げ、パイプライン図と結果の表が載った D-RPC のポスターの横に立つ Jialin Yang"
+  alt_ko: "NeurIPS 명찰을 목에 걸고 D-RPC 포스터 옆에 서 있는 Jialin Yang, 뒤로 파이프라인 도식과 결과 표가 보인다"
+  alt_es: "Jialin Yang con su acreditación de NeurIPS, de pie junto al póster de D-RPC, con el diagrama del proceso y las tablas de resultados detrás"
+  alt_pt: "Jialin Yang com seu crachá do NeurIPS, em pé ao lado do pôster do D-RPC, com o diagrama do pipeline e as tabelas de resultados ao fundo"
+  alt_tr: "Jialin Yang, NeurIPS yaka kartıyla D-RPC posterinin yanında duruyor, arkasında posterin iş akışı şeması ve sonuç tabloları görülüyor"
+  alt_vi: "Jialin Yang đeo thẻ NeurIPS, đứng cạnh tấm poster D-RPC, phía sau là sơ đồ quy trình và các bảng kết quả"
+  alt_fa: "Jialin Yang با نشان NeurIPS بر گردن که کنار پوستر D-RPC ایستاده است و نمودار مراحل روش و جدول‌های نتایج پشت سر او دیده می‌شود"
+  alt_ur: "Jialin Yang اپنا NeurIPS بیج پہنے D-RPC پوسٹر کے پاس کھڑے ہیں، پیچھے پوسٹر کا پائپ لائن خاکہ اور نتائج کے جدول نظر آ رہے ہیں"
+  alt_am: "Jialin Yang የNeurIPS ባጁን አድርጎ ከD-RPC ፖስተር አጠገብ ቆሞ፣ ከኋላው የፖስተሩ የሥራ ሂደት ሥዕላዊ መግለጫ እና የውጤት ሠንጠረዦች ይታያሉ"
   date: Dec 9, 2026
   title: Jialin Yang presents D-RPC at NeurIPS 2026 in Atlanta
   title_fr: "Jialin Yang présente D-RPC à NeurIPS 2026 à Atlanta"
