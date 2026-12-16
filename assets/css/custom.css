@@ -617,6 +617,8 @@ strong, b { font-weight: 600; }
   border-inline-end: 1px solid var(--line);
 }
 .news-feature-img--logo { object-fit: contain; }
+/* A portrait photo whose subject sits above the middle, so the card crop keeps the face. */
+.news-feature-img--upper { object-position: center 28%; }
 .news-feature-body { padding: 2.8rem; align-self: center; }
 .news-feature-body .news-date { display: block; padding-top: 0; }
 .news-feature-title {
