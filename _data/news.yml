@@ -3,6 +3,57 @@
 # _includes/news-card.html. `url` is a site path unless `external: true`.
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
+- url: /news/2026-jialin-yang-neurips-atlanta/
+  image: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
+  alt: Jialin Yang and Jiankun Wang standing on either side of their D-RPC poster at NeurIPS 2026 in Atlanta
+  alt_fr: "Jialin Yang et Jiankun Wang debout de part et d’autre de leur affiche D-RPC à NeurIPS 2026 à Atlanta"
+  alt_zh: "Jialin Yang 与 Jiankun Wang 在亚特兰大 NeurIPS 2026 上分立于 D-RPC 海报两侧"
+  alt_zh-hk: "Jialin Yang 與 Jiankun Wang 在亞特蘭大 NeurIPS 2026 上分立於 D-RPC 海報兩側"
+  alt_ar: "Jialin Yang وJiankun Wang يقفان على جانبي ملصق D-RPC في NeurIPS 2026 في أتلانتا"
+  alt_hi: "अटलांटा में NeurIPS 2026 में अपने D-RPC पोस्टर के दोनों ओर खड़े Jialin Yang और Jiankun Wang"
+  alt_ja: "アトランタの NeurIPS 2026 で D-RPC のポスターの両脇に立つ Jialin Yang と Jiankun Wang"
+  alt_ko: "애틀랜타 NeurIPS 2026에서 D-RPC 포스터 양옆에 서 있는 Jialin Yang과 Jiankun Wang"
+  alt_es: "Jialin Yang y Jiankun Wang de pie a ambos lados de su póster de D-RPC en NeurIPS 2026 en Atlanta"
+  alt_pt: "Jialin Yang e Jiankun Wang em pé, um de cada lado de seu pôster do D-RPC no NeurIPS 2026 em Atlanta"
+  alt_tr: "Jialin Yang ve Jiankun Wang, Atlanta’daki NeurIPS 2026’da D-RPC posterlerinin iki yanında duruyor"
+  alt_vi: "Jialin Yang và Jiankun Wang đứng hai bên tấm poster D-RPC tại NeurIPS 2026 ở Atlanta"
+  alt_fa: "Jialin Yang و Jiankun Wang که در دو سوی پوستر D-RPC در NeurIPS 2026 در آتلانتا ایستاده‌اند"
+  alt_ur: "Jialin Yang اور Jiankun Wang اٹلانٹا میں NeurIPS 2026 میں اپنے D-RPC پوسٹر کے دونوں جانب کھڑے ہیں"
+  alt_am: "Jialin Yang እና Jiankun Wang በአትላንታ በተካሄደው NeurIPS 2026 ከD-RPC ፖስተራቸው ግራና ቀኝ ቆመው"
+  date: Dec 9, 2026
+  title: Jialin Yang presents D-RPC at NeurIPS 2026 in Atlanta
+  title_fr: "Jialin Yang présente D-RPC à NeurIPS 2026 à Atlanta"
+  title_zh: "Jialin Yang 在亚特兰大 NeurIPS 2026 上展示 D-RPC"
+  title_zh-hk: "Jialin Yang 在亞特蘭大 NeurIPS 2026 上展示 D-RPC"
+  title_ar: "Jialin Yang يعرض D-RPC في NeurIPS 2026 في أتلانتا"
+  title_hi: "Jialin Yang ने अटलांटा में NeurIPS 2026 में D-RPC प्रस्तुत किया"
+  title_ja: "Jialin Yang がアトランタの NeurIPS 2026 で D-RPC を発表"
+  title_ko: "Jialin Yang, 애틀랜타 NeurIPS 2026에서 D-RPC 발표"
+  title_es: "Jialin Yang presenta D-RPC en NeurIPS 2026 en Atlanta"
+  title_pt: "Jialin Yang apresenta o D-RPC no NeurIPS 2026 em Atlanta"
+  title_tr: "Jialin Yang, D-RPC’yi Atlanta’daki NeurIPS 2026’da sundu"
+  title_vi: "Jialin Yang trình bày D-RPC tại NeurIPS 2026 ở Atlanta"
+  title_fa: "Jialin Yang روش D-RPC را در NeurIPS 2026 در آتلانتا ارائه کرد"
+  title_ur: "Jialin Yang نے اٹلانٹا میں NeurIPS 2026 میں D-RPC پیش کیا"
+  title_am: "Jialin Yang D-RPCን በአትላንታ በተካሄደው NeurIPS 2026 አቀረበ"
+  text: >-
+    PhD student Jialin Yang presented Structural Rationale Distillation via Reasoning Space Compression
+    at NeurIPS 2026 in Atlanta with co-first author Jiankun Wang of the University of Michigan, showing
+    how a compact bank of reusable reasoning paths helps a small language model learn to reason from a large one.
+  text_fr: "Le doctorant Jialin Yang a présenté Structural Rationale Distillation via Reasoning Space Compression à NeurIPS 2026 à Atlanta avec Jiankun Wang, de l’Université du Michigan, premier auteur à parts égales, en montrant comment une banque compacte de chemins de raisonnement réutilisables aide un petit modèle de langage à apprendre à raisonner auprès d’un grand."
+  text_zh: "博士研究生 Jialin Yang 与并列第一作者、密歇根大学的 Jiankun Wang 一同在亚特兰大 NeurIPS 2026 上展示了 Structural Rationale Distillation via Reasoning Space Compression，说明一个紧凑的可复用推理路径库如何帮助小语言模型向大模型学习推理。"
+  text_zh-hk: "博士研究生 Jialin Yang 與並列第一作者、密歇根大學的 Jiankun Wang 一同在亞特蘭大 NeurIPS 2026 上展示了 Structural Rationale Distillation via Reasoning Space Compression，說明一個緊湊的可複用推理路徑庫如何幫助小型語言模型向大模型學習推理。"
+  text_ar: "عرض طالب الدكتوراه Jialin Yang ورقة Structural Rationale Distillation via Reasoning Space Compression في NeurIPS 2026 في أتلانتا مع Jiankun Wang من جامعة ميشيغان، الذي يتقاسم معه صفة المؤلف الأول، مبيّنًا كيف يساعد بنك مدمج من مسارات الاستدلال القابلة لإعادة الاستخدام نموذجًا لغويًا صغيرًا على تعلّم الاستدلال من نموذج كبير."
+  text_hi: "PhD छात्र Jialin Yang ने अटलांटा में NeurIPS 2026 में मिशिगन विश्वविद्यालय के संयुक्त प्रथम लेखक Jiankun Wang के साथ Structural Rationale Distillation via Reasoning Space Compression प्रस्तुत किया और दिखाया कि दोबारा इस्तेमाल हो सकने वाले तर्क-पथों का एक सघन भंडार किसी स्मॉल लैंग्वेज मॉडल को बड़े मॉडल से तर्क करना सीखने में कैसे मदद करता है।"
+  text_ja: "博士課程学生 Jialin Yang は、筆頭著者を分け合うミシガン大学の Jiankun Wang とともに、アトランタの NeurIPS 2026 で Structural Rationale Distillation via Reasoning Space Compression を発表し、再利用可能な推論パスからなるコンパクトなバンクが、小規模言語モデルが大規模モデルから推論を学ぶ助けになることを示しました。"
+  text_ko: "박사과정 학생 Jialin Yang이 애틀랜타에서 열린 NeurIPS 2026에서 공동 제1저자인 미시간 대학교의 Jiankun Wang과 함께 Structural Rationale Distillation via Reasoning Space Compression을 발표했습니다. 이 연구는 재사용 가능한 추론 경로로 이루어진 압축된 경로 은행이 소형 언어 모델이 대형 모델로부터 추론을 배우는 데 어떻게 도움이 되는지를 보여 줍니다."
+  text_es: "El estudiante de doctorado Jialin Yang presentó Structural Rationale Distillation via Reasoning Space Compression en NeurIPS 2026 en Atlanta junto con Jiankun Wang, de la Universidad de Míchigan, con quien comparte la primera autoría, y mostró cómo un banco compacto de trayectorias de razonamiento reutilizables ayuda a un modelo de lenguaje pequeño a aprender a razonar de uno grande."
+  text_pt: "O doutorando Jialin Yang apresentou Structural Rationale Distillation via Reasoning Space Compression no NeurIPS 2026, em Atlanta, com Jiankun Wang, da Universidade de Michigan, com quem divide a primeira autoria, mostrando como um banco compacto de caminhos de raciocínio reutilizáveis ajuda um pequeno modelo de linguagem a aprender a raciocinar com um modelo grande."
+  text_tr: "Doktora öğrencisi Jialin Yang, Structural Rationale Distillation via Reasoning Space Compression başlıklı bildiriyi, ilk yazarlığı paylaştığı Michigan Üniversitesi’nden Jiankun Wang ile birlikte Atlanta’daki NeurIPS 2026’da sundu ve yeniden kullanılabilir akıl yürütme yollarından oluşan kompakt bir bankanın, küçük bir dil modelinin akıl yürütmeyi büyük bir modelden öğrenmesine nasıl yardımcı olduğunu gösterdi."
+  text_vi: "Nghiên cứu sinh Jialin Yang đã trình bày Structural Rationale Distillation via Reasoning Space Compression tại NeurIPS 2026 ở Atlanta cùng đồng tác giả chính Jiankun Wang của Đại học Michigan, cho thấy một ngân hàng gọn gồm những lộ trình suy luận có thể tái sử dụng giúp một mô hình ngôn ngữ nhỏ học suy luận từ một mô hình lớn như thế nào."
+  text_fa: "دانشجوی دکتری Jialin Yang مقاله Structural Rationale Distillation via Reasoning Space Compression را همراه با نویسنده اول مشترک Jiankun Wang از دانشگاه میشیگان در NeurIPS 2026 در آتلانتا ارائه کرد و نشان داد چگونه بانکی فشرده از مسیرهای استدلال قابل استفاده مجدد به یک مدل زبانی کوچک کمک می‌کند استدلال را از یک مدل بزرگ بیاموزد."
+  text_ur: "پی ایچ ڈی کے طالب علم Jialin Yang نے یونیورسٹی آف مشی گن کے مشترکہ مصنف اول Jiankun Wang کے ساتھ اٹلانٹا میں NeurIPS 2026 میں Structural Rationale Distillation via Reasoning Space Compression پیش کیا اور دکھایا کہ دوبارہ قابل استعمال ریزننگ پاتھس کا ایک مختصر بینک کس طرح ایک اسمال لینگویج ماڈل کو بڑے ماڈل سے استدلال سیکھنے میں مدد دیتا ہے۔"
+  text_am: "የዶክትሬት ተማሪ Jialin Yang፣ Structural Rationale Distillation via Reasoning Space Compression የተሰኘውን ጽሑፍ ቀዳሚ ጸሐፊነትን ከሚጋራው ከሚሺጋን ዩኒቨርሲቲው Jiankun Wang ጋር በአትላንታ በተካሄደው NeurIPS 2026 አቅርቧል፣ መልሰው ጥቅም ላይ ሊውሉ የሚችሉ የማመዛዘን መንገዶች አጭር ክምችት አንድ ትንሽ የቋንቋ ሞዴል ከትልቅ ሞዴል ማመዛዘንን እንዲማር እንዴት እንደሚረዳም አሳይቷል።"
 - url: /news/2026-hossein-khademsohi-phd-defense/
   image: /images/news/20261126-hossein-phd-defence/defense-committee.jpg
   alt: Hossein KhademSohi smiling beside Dr. Steve Drew and lab members after his PhD defense, with remote examiners on Zoom behind them
