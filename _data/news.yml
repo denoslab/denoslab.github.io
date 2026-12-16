@@ -3,6 +3,57 @@
 # _includes/news-card.html. `url` is a site path unless `external: true`.
 # An entry with `links` renders its title as a link and one call to action per
 # link, instead of making the whole card one link. `text` may hold inline HTML.
+- url: /news/2026-ieee-globecom-macau/
+  image: /images/news/20261210-globecom-macau/fl-maestro-interactive-session.jpg
+  alt: Dr. Steve Drew at the FL-MAESTRO station in the interactive session of IEEE GLOBECOM 2026 in Macau, with the poster on a screen behind him
+  alt_fr: "Le Dr Steve Drew au poste FL-MAESTRO, lors de la séance interactive d’IEEE GLOBECOM 2026 à Macao, avec l’affiche sur un écran derrière lui"
+  alt_zh: "Steve Drew 博士在澳门 IEEE GLOBECOM 2026 互动展示环节的 FL-MAESTRO 展位，身后的屏幕上是海报"
+  alt_zh-hk: "Steve Drew 博士在澳門 IEEE GLOBECOM 2026 互動展示環節的 FL-MAESTRO 展位，身後的屏幕上是海報"
+  alt_ar: "الدكتور Steve Drew عند محطة FL-MAESTRO في الجلسة التفاعلية لمؤتمر IEEE GLOBECOM 2026 في ماكاو، ومن خلفه الملصق على شاشة"
+  alt_hi: "मकाऊ में IEEE GLOBECOM 2026 के इंटरैक्टिव सत्र में FL-MAESTRO स्टेशन पर डॉ. Steve Drew, जिनके पीछे स्क्रीन पर पोस्टर है"
+  alt_ja: "マカオの IEEE GLOBECOM 2026 のインタラクティブセッションで FL-MAESTRO のステーションに立つ Steve Drew 博士、背後のスクリーンにはポスター"
+  alt_ko: "마카오에서 열린 IEEE GLOBECOM 2026 인터랙티브 세션의 FL-MAESTRO 스테이션에 선 Steve Drew 박사와 뒤편 화면의 포스터"
+  alt_es: "El Dr. Steve Drew en el puesto de FL-MAESTRO, en la sesión interactiva de IEEE GLOBECOM 2026 en Macao, con el póster en una pantalla detrás de él"
+  alt_pt: "O Dr. Steve Drew na estação do FL-MAESTRO, na sessão interativa do IEEE GLOBECOM 2026, em Macau, com o pôster em uma tela atrás dele"
+  alt_tr: "Dr. Steve Drew, Makao’daki IEEE GLOBECOM 2026’nın etkileşimli oturumunda FL-MAESTRO istasyonunda, arkasındaki ekranda poster görülüyor"
+  alt_vi: "TS. Steve Drew tại trạm FL-MAESTRO trong phiên tương tác của IEEE GLOBECOM 2026 ở Ma Cao, phía sau là tấm poster trên màn hình"
+  alt_fa: "دکتر Steve Drew در ایستگاه FL-MAESTRO در نشست تعاملی IEEE GLOBECOM 2026 در ماکائو، با پوستر روی نمایشگری در پشت سر او"
+  alt_ur: "ڈاکٹر Steve Drew، مکاؤ میں IEEE GLOBECOM 2026 کے انٹرایکٹو سیشن میں FL-MAESTRO کے اسٹیشن پر، ان کے پیچھے اسکرین پر پوسٹر ہے"
+  alt_am: "ዶ/ር Steve Drew በማካው በተካሄደው IEEE GLOBECOM 2026 የinteractive session ላይ በFL-MAESTRO ጣቢያ፣ ከኋላቸው ፖስተሩ በስክሪን ላይ ይታያል"
+  date: Dec 10, 2026
+  title: DENOS Lab presents FL-MAESTRO at IEEE GLOBECOM 2026 in Macau
+  title_fr: "Le DENOS Lab présente FL-MAESTRO à IEEE GLOBECOM 2026 à Macao"
+  title_zh: "DENOS Lab 在澳门 IEEE GLOBECOM 2026 上展示 FL-MAESTRO"
+  title_zh-hk: "DENOS Lab 在澳門 IEEE GLOBECOM 2026 上展示 FL-MAESTRO"
+  title_ar: "DENOS Lab يعرض FL-MAESTRO في IEEE GLOBECOM 2026 في ماكاو"
+  title_hi: "DENOS Lab ने मकाऊ में IEEE GLOBECOM 2026 में FL-MAESTRO प्रस्तुत किया"
+  title_ja: "DENOS Lab がマカオの IEEE GLOBECOM 2026 で FL-MAESTRO を発表"
+  title_ko: "DENOS Lab, 마카오 IEEE GLOBECOM 2026에서 FL-MAESTRO 발표"
+  title_es: "DENOS Lab presenta FL-MAESTRO en IEEE GLOBECOM 2026 en Macao"
+  title_pt: "DENOS Lab apresenta o FL-MAESTRO no IEEE GLOBECOM 2026 em Macau"
+  title_tr: "DENOS Lab, FL-MAESTRO’yu Makao’daki IEEE GLOBECOM 2026’da sundu"
+  title_vi: "DENOS Lab trình bày FL-MAESTRO tại IEEE GLOBECOM 2026 ở Ma Cao"
+  title_fa: "DENOS Lab روش FL-MAESTRO را در IEEE GLOBECOM 2026 در ماکائو ارائه کرد"
+  title_ur: "DENOS Lab نے مکاؤ میں IEEE GLOBECOM 2026 میں FL-MAESTRO پیش کیا"
+  title_am: "DENOS Lab FL-MAESTROን በማካው በተካሄደው IEEE GLOBECOM 2026 አቀረበ"
+  text: >-
+    Dr. Steve Drew presented FL-MAESTRO at IEEE GLOBECOM 2026 in Macau. Led by Dr. Jiajun Wu, the paper
+    uses three specialist LLM agents to choose the topology, resource allocation, and aggregation rule of
+    each federated learning round together, cutting wasted round energy from over a third to near zero.
+  text_fr: "Le Dr Steve Drew a présenté FL-MAESTRO à IEEE GLOBECOM 2026 à Macao. L’article, dont le Dr Jiajun Wu est l’auteur principal, fait appel à trois agents LLM spécialisés pour choisir ensemble la topologie, l’allocation des ressources et la règle d’agrégation de chaque ronde d’apprentissage fédéré, ce qui ramène l’énergie gaspillée par ronde de plus d’un tiers à presque zéro."
+  text_zh: "Steve Drew 博士在澳门举行的 IEEE GLOBECOM 2026 上展示了 FL-MAESTRO。这篇论文由 Jiajun Wu 博士主导，用三个专职的 LLM 智能体共同决定每一轮联邦学习的拓扑、资源分配与聚合规则，把被浪费的轮次能耗从三分之一以上降到接近于零。"
+  text_zh-hk: "Steve Drew 博士在澳門舉行的 IEEE GLOBECOM 2026 上展示了 FL-MAESTRO。這篇論文由 Jiajun Wu 博士主導，用三個專職的 LLM 智能體共同決定每一輪聯邦學習的拓撲、資源分配與聚合規則，把被浪費的輪次能耗從三分之一以上降到接近於零。"
+  text_ar: "عرض الدكتور Steve Drew ورقة FL-MAESTRO في IEEE GLOBECOM 2026 في ماكاو. وتستخدم الورقة، التي يقودها الدكتور Jiajun Wu، ثلاثة وكلاء متخصصين قائمين على النماذج اللغوية الكبيرة لاختيار بنية الاتصال وتخصيص الموارد وقاعدة الدمج معًا في كل جولة من التعلّم الاتحادي، فتخفض الطاقة المهدرة في الجولة من أكثر من الثلث إلى ما يقارب الصفر."
+  text_hi: "डॉ. Steve Drew ने मकाऊ में IEEE GLOBECOM 2026 में FL-MAESTRO प्रस्तुत किया। डॉ. Jiajun Wu के नेतृत्व वाला यह शोधपत्र तीन विशेषज्ञ LLM एजेंटों की मदद से फ़ेडरेटेड लर्निंग के हर राउंड की टोपोलॉजी, संसाधन आवंटन और एग्रीगेशन नियम एक साथ चुनता है, और राउंड की व्यर्थ ऊर्जा को एक तिहाई से अधिक से घटाकर लगभग शून्य कर देता है।"
+  text_ja: "Steve Drew 博士がマカオの IEEE GLOBECOM 2026 で FL-MAESTRO を発表しました。Jiajun Wu 博士が主導したこの論文は、3 つの専門の LLM エージェントが連合学習の各ラウンドのトポロジー、リソース割り当て、集約規則をまとめて決定し、無駄になるラウンドのエネルギーを 3 分の 1 超からほぼゼロに削減します。"
+  text_ko: "Steve Drew 박사가 마카오에서 열린 IEEE GLOBECOM 2026에서 FL-MAESTRO를 발표했습니다. Jiajun Wu 박사가 주도한 이 논문은 세 개의 전문 LLM 에이전트로 연합 학습 각 라운드의 토폴로지, 자원 할당, 집계 규칙을 함께 결정하여, 낭비되는 라운드 에너지를 3분의 1 이상에서 거의 0으로 줄입니다."
+  text_es: "El Dr. Steve Drew presentó FL-MAESTRO en IEEE GLOBECOM 2026 en Macao. El artículo, liderado por el Dr. Jiajun Wu, usa tres agentes LLM especializados para elegir en conjunto la topología, la asignación de recursos y la regla de agregación de cada ronda de aprendizaje federado, y reduce la energía de ronda desperdiciada de más de un tercio a casi cero."
+  text_pt: "O Dr. Steve Drew apresentou o FL-MAESTRO no IEEE GLOBECOM 2026, em Macau. O artigo, liderado pelo Dr. Jiajun Wu, usa três agentes LLM especialistas para escolher em conjunto a topologia, a alocação de recursos e a regra de agregação de cada rodada de aprendizado federado, reduzindo a energia de rodada desperdiçada de mais de um terço para quase zero."
+  text_tr: "Dr. Steve Drew, FL-MAESTRO’yu Makao’daki IEEE GLOBECOM 2026’da sundu. Dr. Jiajun Wu’nun yürüttüğü bildiri, her federe öğrenme turunun topolojisini, kaynak tahsisini ve birleştirme kuralını uzmanlaşmış üç LLM ajanıyla birlikte seçiyor ve boşa harcanan tur enerjisini üçte birin üzerinden sıfıra yakın bir düzeye indiriyor."
+  text_vi: "TS. Steve Drew đã trình bày FL-MAESTRO tại IEEE GLOBECOM 2026 ở Ma Cao. Do TS. Jiajun Wu chủ trì, bài báo dùng ba tác tử LLM chuyên biệt để cùng lúc chọn tô pô, phân bổ tài nguyên và quy tắc tổng hợp cho mỗi vòng học liên kết, giảm năng lượng lãng phí mỗi vòng từ hơn một phần ba xuống gần bằng không."
+  text_fa: "دکتر Steve Drew مقاله FL-MAESTRO را در IEEE GLOBECOM 2026 در ماکائو ارائه کرد. این مقاله به سرپرستی دکتر Jiajun Wu از سه عامل تخصصی LLM بهره می‌گیرد تا توپولوژی، تخصیص منابع و قاعده تجمیع هر دور یادگیری فدرال را با هم برگزیند و انرژی هدررفته در هر دور را از بیش از یک‌سوم به نزدیک صفر می‌رساند."
+  text_ur: "ڈاکٹر Steve Drew نے مکاؤ میں IEEE GLOBECOM 2026 میں FL-MAESTRO پیش کیا۔ ڈاکٹر Jiajun Wu کی قیادت میں لکھا گیا یہ مقالہ LLM پر مبنی تین ماہر ایجنٹس کے ذریعے فیڈریٹڈ لرننگ کے ہر راؤنڈ کی ٹوپولوجی، وسائل کی تقسیم اور ایگریگیشن اصول کا انتخاب ایک ساتھ کرتا ہے اور راؤنڈ کی ضائع شدہ توانائی کو ایک تہائی سے زیادہ سے گھٹا کر تقریباً صفر تک لے آتا ہے۔"
+  text_am: "ዶ/ር Steve Drew FL-MAESTROን በማካው በተካሄደው IEEE GLOBECOM 2026 አቅርበዋል። በዶ/ር Jiajun Wu የተመራው ጽሑፍ የእያንዳንዱን የfederated learning ዙር ቶፖሎጂ፣ የሀብት ድልድል እና የማዋሃጃ ደንብ በሦስት ልዩ የLLM ኤጀንቶች በአንድነት ይመርጣል፣ በከንቱ የሚባክነውን የዙር ኃይልም ከአንድ ሦስተኛ በላይ ከነበረበት ወደ ዜሮ የቀረበ ደረጃ ያወርዳል።"
 - url: /news/2026-jialin-yang-neurips-atlanta/
   image: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
   image_class: news-feature-img--upper
