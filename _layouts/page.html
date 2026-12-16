@@ -41,12 +41,12 @@
 {% endif %}
 
     <!-- Fonts -->
-    <link rel="stylesheet" href="{{ '/css/fonts.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="{{ '/dist/css/normalize.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/dist/css/skeleton.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/css/custom.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/vendor/normalize.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/vendor/skeleton.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 
     <!-- Favicon -->
     <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
@@ -59,7 +59,7 @@
 
     <!-- Mermaid, loaded only on pages that declare `mermaid: true` in front matter -->
     {% if page.mermaid %}{% include mermaid.html %}{% endif %}
-    <script defer src="{{ '/js/lang-menu.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/lang-menu.js' | relative_url }}"></script>
   </head>
 
   <body>

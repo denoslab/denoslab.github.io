@@ -1,7 +1,7 @@
 {%- comment -%}
   The language menu. Needs i18n.html first. Pass `class`. With `flat=true` it
   renders a plain row of links, used in the mobile drawer, and otherwise a
-  <details> dropdown that works with scripting off. js/lang-menu.js only closes
+  <details> dropdown that works with scripting off. assets/js/lang-menu.js only closes
   it on an outside click or Escape.
 {%- endcomment -%}
 {%- assign current = site.data.languages | where: "code", lang | first -%}
