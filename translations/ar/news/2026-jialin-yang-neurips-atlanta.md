@@ -7,9 +7,10 @@ permalink: /ar/news/2026-jialin-yang-neurips-atlanta/
 date: 2026-12-09
 display_date: "9 ديسمبر 2026"
 description: "عرض Jialin Yang، طالب الدكتوراه في DENOS Lab، ورقة Structural Rationale Distillation via Reasoning Space Compression في NeurIPS 2026 في أتلانتا، برفقة Jiankun Wang من جامعة ميشيغان الذي يتقاسم معه صفة المؤلف الأول."
-hero: /images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg
-hero_alt: "Jialin Yang وJiankun Wang يقفان على جانبي ملصقهما البحثي Structural Rationale Distillation via Reasoning Space Compression على اللوحة A410 في قاعة ملصقات NeurIPS"
-hero_caption: "طالب الدكتوراه Jialin Yang، إلى اليسار، وJiankun Wang من جامعة ميشيغان الذي يتقاسم معه صفة المؤلف الأول، مع ملصقهما في NeurIPS 2026 في أتلانتا."
+hero: /images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg
+hero_alt: "Jialin Yang يضع شارة NeurIPS ويقف بجانب ملصق D-RPC، ومن خلفه مخطط مراحل الطريقة وجداول النتائج"
+hero_caption: "Jialin Yang بجانب ملصق D-RPC."
+hero_class: event-figure--portrait
 ---
 <p class="event-downloads">
   <a class="btn btn--ghost" href="https://arxiv.org/abs/2605.07139" target="_blank" rel="noopener">اقرأ النسخة الأولية من D-RPC على arXiv</a>
@@ -20,7 +21,7 @@ hero_caption: "طالب الدكتوراه Jialin Yang، إلى اليسار، �
 
 وتتناول الورقة، التي [قُبلت في المؤتمر الرئيسي في سبتمبر](/ar/news/2026-neurips-d-rpc/)، كيفية تقطير النماذج اللغوية الكبيرة (LLM) في نماذج مدمجة. فالنموذج الطالب الصغير يُدرَّب عادةً على آلاف الحلول المفصّلة التي يكتبها معلّم كبير، والمعلّم نادرًا ما يحل مسألتين متشابهتين بالطريقة نفسها. أما طريقة الفريق، وهي التقطير عبر ضغط مسارات الاستدلال أو D-RPC، فتضغط بنى استدلال المعلّم في بنك مدمج من مسارات الاستدلال القابلة لإعادة الاستخدام قبل تدريب الطالب. ولكل سؤال جديد يسترجع المعلّم مسارًا ملائمًا ويتبعه، فتحظى المسائل المتشابهة بشروح متشابهة ويتعلم الطالب استراتيجيات يمكنه إعادة استخدامها.
 
-{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/jialin-at-poster.jpg" alt="Jialin Yang يضع شارة NeurIPS ويقف بجانب ملصق D-RPC، ومن خلفه مخطط مراحل الطريقة وجداول النتائج" caption="Jialin Yang بجانب ملصق D-RPC." class="event-figure--portrait" %}
+{% include figure.html src="/images/news/20261209-jialin-neurips-atlanta/poster-jialin-jiankun.jpg" alt="Jialin Yang وJiankun Wang يقفان على جانبي ملصقهما البحثي Structural Rationale Distillation via Reasoning Space Compression على اللوحة A410 في قاعة ملصقات NeurIPS" caption="طالب الدكتوراه Jialin Yang، إلى اليسار، وJiankun Wang من جامعة ميشيغان الذي يتقاسم معه صفة المؤلف الأول، مع ملصقهما في NeurIPS 2026 في أتلانتا." %}
 
 وحمل الملصق أبرز النتائج. فمع Llama 3.1 8B Instruct من Meta طالبًا، بلغ متوسط D-RPC نسبة 73.75 في المئة على خمسة معايير للاستدلال الرياضي والاستدلال المنطقي العام، مقابل 70.16 في المئة للتقطير القياسي بسلسلة الأفكار. ومع Qwen 3 1.7B الأصغر بكثير، رفع الدقة على معيار MATH بمستوى المسابقات إلى 59.72 في المئة من 49.21 في المئة. وكان الحجم المتوسط للبنك هو الأفضل أداءً، كما يتنبأ تحليل PAC-Bayes في الورقة.
 
